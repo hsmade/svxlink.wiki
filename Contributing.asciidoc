@@ -1,6 +1,8 @@
 :star: &#42;
 :hash: &#35;
 
+
+
 [[ContributingtotheSvxLinkproject]]
 == Contributing to the link:SvxLink[SvxLink] project ==
 There are a lot of ways in which you can contribute to the link:SvxLink[SvxLink] project. Even if you are not a programmer, you can still contribute other things.
@@ -47,6 +49,8 @@ svn export svn://svn.code.sf.net/p/svxlink/svn/trunk/src/svxlink/scripts/play_so
 svn export svn://svn.code.sf.net/p/svxlink/svn/trunk/src/svxlink/scripts/filter_sounds.sh
 ....
 
+Make sure that the 'sox' utility is installed on the system since that is used to process the sound clips.
+
 [[Setupalanguagepacktemplatedirectory]]
 ==== Set up a language pack template directory ====
 Now decide what your directory for this translation should be called. The directory should be named "orig-ll_LL-name" where "ll" and "LL" should be replaced with the ISO language codes (e.g. sv_SE for Swedish) and name should be replaced with the voice name. The word "orig" should not be replaced since it just signifies that this is the original, unprocessed sound clip files. The default voice is called en_US-heather since it's US English and the voice is called Heather. To get a template to start from we now use the en_US-heather directory. This is most easily obtained using Subversion to get the latest version.
@@ -72,12 +76,14 @@ The script 'filter_sounds.sh' is used to filter the sound clips to enhance them 
 
 [listing]
 ....
-./filter_sounds.sh orig-ll_LL-name ll_LL-name
+./filter_sounds.sh orig-ll_LL-name ll_LL-name-16k
 ....
 
-This will process the files under the orig-ll_LL-name directory and put them in the ll_LL-name directory. The latter directory will contain the end product, the files that link:SvxLink[SvxLink] can use. A warning will be printed for each missing file.
+This will process the files under the orig-ll_LL-name directory and put them in the ll_LL-name-16k directory. The latter directory will contain the end product, the files that link:SvxLink[SvxLink] can use. A warning will be printed for each missing file. The default sampling rate for the generated sound clips is 16kHz, hence the directory name suffix for the target directory. The filter_sounds.sh script can also generate 8k sound clips if that is needed. Add the "-r 8000" command line switch to the command to achieve that. Remember to rename the target directory.
 
-To try your language pack in link:SvxLink[SvxLink], copy the ll_LL-name directory to the sounds directory configured in link:SvxLink[SvxLink]. See the link:InstallationInstructions[InstallationInstructions] for how to do that. If you only generated the 'online.wav' clip you can trigger a manual identification ({star}) to make it use that clip. Missing sound clips will be printed out.
+A tar archive will also be created with the contents in the target directory. It will be named sounds-ll_LL-name-16k.tar.bz2.
+
+To try your language pack in link:SvxLink[SvxLink], unpack the generated tar archive in the sounds directory configured in link:SvxLink[SvxLink]. See the link:InstallationInstructions[InstallationInstructions] for how to do that. Set the DEFAULT_LANG configuration variable in svxlink.conf to match the language code for the generated language pack. If you only generated the 'online.wav' clip you can trigger a manual identification ({star}) to make it use that clip. Missing sound clips will be printed out.
 
 If everything seem to work, start creating the rest of the sound clips. The most important subdirectories are "Core" and "Default". Then there is one subdirectory for each link:SvxLink[SvxLink] module. If it is desirable to tweak the quality of the sound in some way that is done in the filter_sounds.cfg file. Read the comments above the configuration variables to understand what they do. To choose which sound clips that should be created, edit the subdir.cfg file in each subdirectory. There may be clips that are unnecessary for a certain language and to suppress the error printout they should be removed from the subdir.cfg file.
 

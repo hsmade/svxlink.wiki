@@ -12,7 +12,7 @@ SvxLink is developed mainly under Fedora but it's possible to get it working on 
  * link:FeatureList[FeatureList] -- A compact listing of the most important SvxLink features
  * link:ProjectNews[ProjectNews] -- What's new
  * link:ScreenShots[ScreenShots] -- Some project screen shots
- * link:InstallationInstructions[InstallationInstructions] -- How to install the applications in the link:SvxLink[SvxLink] project
+ * link:InstallationInstructions[InstallationInstructions] -- How to install the applications in the SvxLink project
  * link:QtelUserDocs[QtelUserDocs] -- Usage documentation for the Qtel application
  * link:SvxLinkServerUserDocs[SvxLinkServerUserDocs] -- Usage documentation for the SvxLink Server
  * link:DeveloperDocumentation[DeveloperDocumentation] -- Information for developers

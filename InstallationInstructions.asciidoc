@@ -101,6 +101,8 @@ Further configuration information can be found in the manual page link:http://sv
 
 To set up a remote receiver, have a look at the link:http://svxlink.sourceforge.net/man/man1/remotetrx.1.html[remotetrx] and the link:http://svxlink.sourceforge.net/man/man5/remotetrx.conf.5.html[remotetrx.conf] manual pages.
 
+All manual pages are available on a properly installed link:SvxLink[SvxLink] computer. These should match the version of link:SvxLink[SvxLink] that is installed. Display a manual page by using the "man" command at the command prompt (e.g. man svxlink.conf).
+
 After the configuration has been done, start the server by typing svxlink at the command prompt. It is possible to simulate DTMF input by pressing the 0-9, A-D, {star}, # keys. Have a look at the user documentation to begin testing the server. To get help about command line options, start the svxlink server with the --help switch.
 
 When everything is configured and working, start the SvxLink server using the /etc/init.d/svxlink start script. A logfile will be put in /var/log/svxlink.
