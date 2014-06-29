@@ -1,0 +1,6 @@
+:star: &#42;
+:hash: &#35;
+
+[[EchoLib]]
+== link:EchoLib[EchoLib] ==
+link:EchoLib[EchoLib] is a C{plus}{plus} library that implements the link:EchoLink[EchoLink] protocols.

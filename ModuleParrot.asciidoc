@@ -1,0 +1,6 @@
+:star: &#42;
+:hash: &#35;
+
+[[ModuleParrot]]
+== link:ModuleParrot[ModuleParrot] ==
+The Parrot module plays back everything you say. This can be used as a simplex repeater or just to hear how you sound to the other stations. It also tells you the DTMF digits you press.

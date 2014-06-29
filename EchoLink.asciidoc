@@ -1,0 +1,6 @@
+:star: &#42;
+:hash: &#35;
+
+[[EchoLink]]
+== link:EchoLink[EchoLink] ==
+link:EchoLink[EchoLink] is an amateur radio invention (well actually it is just a modified verison of IP telephony) to link radio transceivers together over the Internet. You must have an amateur radio license to use it. The original link:EchoLink[EchoLink] software can be found at http://www.echolink.org/.

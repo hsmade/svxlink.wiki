@@ -1,0 +1,8 @@
+:star: &#42;
+:hash: &#35;
+
+[[ModuleDtmfRepeater]]
+== link:ModuleDtmfRepeater[ModuleDtmfRepeater] ==
+This module will retransmit all received DTMF digits when active. All received digits will be completely ignored by the SvxLink core. To deactivate the module, send the number sign (#) for at least three seconds.
+
+This module is typically used on a SvxLink repeater to remote control other services via the repeater. The DTMF muting should be enabled so that received DTMF digits are not normally heard on the repeater.

@@ -1,0 +1,9 @@
+:star: &#42;
+:hash: &#35;
+
+[[TheSandbox]]
+== The Sandbox ==
+
+This is just a page to practice and learn link:WikiFormatting[WikiFormatting]. 
+
+Go ahead, edit it freely.

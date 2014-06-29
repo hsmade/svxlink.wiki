@@ -1,0 +1,12 @@
+:star: &#42;
+:hash: &#35;
+
+[[RaspberryPi]]
+== Raspberry Pi ==
+Tips for installing link:SvxLink[SvxLink] on the Raspberry Pi.
+
+[[Compilation]]
+=== Compilation ===
+To make link:SvxLink[SvxLink] run with lower CPU-load on the Raspberry Pi, set RELEASE_FLAGS in makefile.cfg to:
+
+  RELEASE_CFLAGS=-g -O2 -mfloat-abi=softfp -mfpu=vfp -mcpu=native

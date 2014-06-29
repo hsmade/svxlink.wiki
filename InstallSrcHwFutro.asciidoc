@@ -1,0 +1,12 @@
+:star: &#42;
+:hash: &#35;
+
+[[FutroGeode]]
+== Futro (Geode) ==
+Tips for installing link:SvxLink[SvxLink] on a Futro thin client.
+
+[[CompilationforA240]]
+=== Compilation for A240 ===
+To make link:SvxLink[SvxLink] run with lower CPU-load on the Futro A240, set RELEASE_FLAGS in makefile.cfg to:
+
+  RELEASE_CFLAGS = -g -O2 -march=geode -mtune=generic

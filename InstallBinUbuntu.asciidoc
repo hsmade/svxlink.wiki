@@ -1,0 +1,44 @@
+:star: &#42;
+:hash: &#35;
+
+[[InstallationinstructionsforUbuntu1110]]
+== Installation instructions for Ubuntu 11.10 ==
+The SvxLink applications are available in a Personal Package Archive (PPA) on Launchpad.  You can update your system by adding *ppa:felix.lechner/hamradio* to your system's Software Sources.
+
+The packages are provided free of charge and without warranty.
+
+To access the packages using the command line, type
+
+[listing]
+....
+sudo add-apt-repository ppa:felix.lechner/hamradio 
+....
+
+followed by
+
+[listing]
+....
+sudo apt-get update 
+....
+
+The additional packages should now show up in your package manager.
+
+To install SvxLink Server via the command line, type:
+
+[listing]
+....
+apt-get install svxlink-server
+....
+
+To install Qtel via the command line, type:
+
+[listing]
+....
+apt-get install qtel
+....
+
+It may also be helpful to go back to the installation page and read through the link:InstallationInstructions#Postinstallstuff[post install stuff chapter].
+
+[[InstallationinstructionsforUbuntu1004LTS]]
+== Installation instructions for Ubuntu 10.04 (LTS) ==
+The instructions above will also work for the most recent release with long-term support (LTS).

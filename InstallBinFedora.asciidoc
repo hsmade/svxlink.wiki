@@ -1,0 +1,66 @@
+:star: &#42;
+:hash: &#35;
+
+[[InstallationinstructionsforFedora9]]
+== Installation instructions for Fedora >= 9 ==
+The SvxLink applications are available in the official Fedora repository from release 9 and up. To install SvxLink Server type:
+
+[listing]
+....
+yum install svxlink-server
+....
+
+To install Qtel type:
+
+[listing]
+....
+yum install qtel
+....
+
+To make the SvxLink server start on boot type:
+
+[listing]
+....
+chkconfig svxlink on
+....
+
+Now go back to the installation page and read the link:InstallationInstructions#Postinstallstuff[post install stuff chapter].
+
+
+[[InstallationinstructionsforFedora8]]
+== Installation instructions for Fedora 8 ==
+This instruction was written for the 080730 release of SvxLink. *Note*: The latest version of SvxLink is not available for Fedora 8 as binary packages.
+
+The easiest way to install SvxLink is to use the link:install_f8.sh[installation script]. It will only work on Fedora 8. Download the script and run it by typing
+
+[listing]
+....
+sh install_f8.sh
+....
+
+If that fails for some reason, follow the manual description below.
+
+Start by downloading the latest versions of the following SvxLink RPM:s from the link:http://sourceforge.net/project/showfiles.php?group_id=84813[SourceForge download site]: link:http://downloads.sourceforge.net/svxlink/libasync-0.16.1-1.fc8.i386.rpm[libasync], link:http://downloads.sourceforge.net/svxlink/echolib-0.13.0-2.fc8.i386.rpm[echolib], link:http://downloads.sourceforge.net/svxlink/svxlink-server-0.10.1-1.fc8.i386.rpm[svxlink-server] and/or link:http://downloads.sourceforge.net/svxlink/qtel-0.11.1-1.fc8.i386.rpm[qtel].
+
+Import the public key that the SvxLink RPM:s are signed with, if you've not already done so.
+
+[listing]
+....
+rpm --import http://svxlink.sourceforge.net/RPM-GPG-KEY-sm0svx
+....
+
+Install the files by using the "yum localinstall" command or if you already have SvxLink installed, use "yum localupdate" instead. The advantage of using yum to install the RPM:s is that all packages that SvxLink depend on will be automatically downloaded and installed.
+
+[listing]
+....
+yum localinstall libasync-0.16.1-1.fc8.i386.rpm echolib-0.13.0-2.fc8.i386.rpm qtel-0.11.1-1.fc8.i386.rpm svxlink-server-0.10.1-1.fc8.i386.rpm
+....
+
+To make the SvxLink server start on boot, use:
+
+[listing]
+....
+chkconfig svxlink on
+....
+
+Now go back to the installation page and read the link:InstallationInstructions#Postinstallstuff[post install stuff chapter].

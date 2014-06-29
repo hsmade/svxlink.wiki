@@ -1,0 +1,8 @@
+:star: &#42;
+:hash: &#35;
+
+[[Systemexamples]]
+== System examples ==
+This page contain a list of examples of how people are actually using link:SvxLink[SvxLink]. This can give you an idea of how link:SvxLink[SvxLink] can be used. Add your own example here if you feel you have a setup that is not listed here.
+
+ * link:LinkWithLocalMicAndSpeaker[LinkWithLocalMicAndSpeaker] -- A link with local sysop access to the radio using a mic and a speaker.

@@ -1,0 +1,195 @@
+:star: &#42;
+:hash: &#35;
+
+[[reStructuredTextSupportinTrac]]
+== reStructuredText Support in Trac ==
+
+Trac supports using 'reStructuredText' (RST) as an alternative to wiki markup in any context link:WikiFormatting[WikiFormatting] is used.
+
+From the reStucturedText webpage:
+ "'reStructuredText is an easy-to-read, what-you-see-is-what-you-get plaintext markup syntax and parser   system. It is useful for in-line program documentation (such as Python docstrings), for quickly creating  simple web pages, and for standalone documents. reStructuredText is designed for extensibility for  specific application domains. '"
+
+[[Requirements]]
+==== Requirements ====
+Note that to activate RST support in Trac, the python docutils package must be installed. 
+If not already available on your operating system, you can download it at the link:http://docutils.sourceforge.net/rst.html[RST Website].
+
+Install docutils using `easy_install docutils`. Do not use the package manager of your OS (e.g. `apt-get install python-docutils`), because Trac will not find docutils then.
+
+[[MoreinformationonRST]]
+==== More information on RST ====
+
+ * reStructuredText Website -- http://docutils.sourceforge.net/rst.html
+ * RST Quick Reference -- http://docutils.sourceforge.net/docs/rst/quickref.html
+
+
+'''
+
+[[UsingRSTinTrac]]
+=== Using RST in Trac ===
+To specify that a block of text should be parsed using RST, use the 'rst' processor. 
+
+[[TracLinksinreStructuredText]]
+==== link:TracLinks[TracLinks] in reStructuredText ====
+
+ * Trac provides a custom RST reference-directive 'trac' to allow link:TracLinks[TracLinks] from within RST text.
+
+ Example:
+[listing]
+....
+ #!rst
+ This is a reference to |a ticket|
+
+ .. |a ticket| trac:: #42
+....
+
+ For a complete example of all uses of the 'trac'-directive, please see link:WikiRestructuredTextLinks[WikiRestructuredTextLinks]. 
+
+
+ * Trac allows an even easier way of creating link:TracLinks[TracLinks] in RST, using the custom ':trac:' link naming scheme.
+
+ Example:
+[listing]
+....
+ #!rst
+ This is a reference to ticket `#12`:trac:
+
+ To learn how to use Trac, see `TracGuide`:trac:
+....
+
+[[SyntaxhighlightinginreStructuredText]]
+==== Syntax highlighting in reStructuredText ====
+
+There is a directive for doing link:TracSyntaxColoring[TracSyntaxColoring] in ReST as well. The directive is called
+code-block
+
+Example
+
+[listing]
+....
+#!rst
+
+.. code-block:: python
+
+ class Test:
+
+    def TestFunction(self):
+        pass
+
+....
+
+Will result in the below.
+
+[listing]
+....
+#!rst
+
+.. code-block:: python
+
+ class Test:
+
+    def TestFunction(self):
+        pass
+
+....
+
+[[WikiMacrosinreStructuredText]]
+==== Wiki Macros in reStructuredText ====
+
+For doing link:WikiMacros[Wiki Macros] in ReST you use the same directive as for syntax highlighting i.e
+code-block. To work you must use a version of trac that has link:trac:ticket:801[#801] applied. 
+
+[[WikiMacroExample]]
+==== Wiki Macro Example ====
+
+[listing]
+....
+#!rst
+
+.. code-block:: RecentChanges
+
+   Trac,3
+
+....
+
+Will result in the below:
+
+     
+
+Or a more concise Wiki Macro like syntax is also available:
+
+[listing]
+....
+#!rst
+
+:code-block:`RecentChanges:Trac,3`
+....
+
+[[BiggerReSTExample]]
+==== Bigger ReST Example ====
+The example below should be mostly self-explanatory:
+[listing]
+....
+#!html
+<pre class="wiki">{{{
+#!rst
+FooBar Header
+=============
+reStructuredText is **nice**. It has its own webpage_.
+
+A table:
+
+=====  =====  ======
+   Inputs     Output
+------------  ------
+  A      B    A or B
+=====  =====  ======
+False  False  False
+True   False  True
+False  True   True
+True   True   True
+=====  =====  ======
+
+RST TracLinks
+-------------
+
+See also ticket `#42`:trac:.
+
+.. _webpage: http://docutils.sourceforge.net/rst.html
+}}}</pre>
+....
+
+
+Results in:
+[listing]
+....
+#!rst
+FooBar Header
+=============
+reStructuredText is **nice**. It has its own webpage_.
+
+A table:
+
+=====  =====  ======
+   Inputs     Output
+------------  ------
+  A      B    A or B
+=====  =====  ======
+False  False  False
+True   False  True
+False  True   True
+True   True   True
+=====  =====  ======
+
+RST TracLinks
+-------------
+
+See also ticket `#42`:trac:.
+
+.. _webpage: http://docutils.sourceforge.net/rst.html
+....
+
+
+
+'''
+See also: link:WikiRestructuredTextLinks[WikiRestructuredTextLinks], link:WikiProcessors[WikiProcessors], link:WikiFormatting[WikiFormatting]

@@ -1,0 +1,6 @@
+:star: &#42;
+:hash: &#35;
+
+[[RemoteTrx]]
+== link:RemoteTrx[RemoteTrx] ==
+The remotetrx application is the remote receiver/transmitter server that is used to link in receivers and/or transmitters from remote sites.

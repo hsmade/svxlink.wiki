@@ -1,0 +1,8 @@
+:star: &#42;
+:hash: &#35;
+
+[[Configurationexamples]]
+== Configuration examples ==
+This page contain a list of examples of how to configure link:SvxLink[SvxLink] to use different features.
+
+ * link:LinkWithLocalMicAndSpeaker[LinkWithLocalMicAndSpeaker] -- A link with local sysop access to the radio using a microphone and a speaker.

@@ -1,0 +1,12 @@
+:star: &#42;
+:hash: &#35;
+
+[[Screenshots]]
+== Screen shots ==
+
+image:qtel-mainwindow.png[]
+
+image:qtel-settings.png[]
+
+image:qtel-comdialog.png[]
+

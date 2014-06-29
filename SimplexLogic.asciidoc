@@ -1,0 +1,6 @@
+:star: &#42;
+:hash: &#35;
+
+[[Logiccoreforsimplexchannelopeation]]
+== Logic core for simplex channel opeation ==
+A link:SimplexLogic[SimplexLogic] core is used to operate a link on a simplex channel.

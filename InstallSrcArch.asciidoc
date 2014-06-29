@@ -1,0 +1,35 @@
+:star: &#42;
+:hash: &#35;
+
+[[InstallationinstructionsforArchLinux]]
+== Installation instructions for Arch Linux ==
+This instruction was written for the 13.03 release of SvxLink.
+
+There are no binary packages for Arch Linux but it is quite easy to compile SvxLink from source. First, install a couple of packages that SvxLink depend on. In a terminal, type the following commands.
+
+[listing]
+....
+pacman -Sy subversion libsigc++ gsm tcl speex alsa-utils
+....
+
+If you need Qtel you also need the QT development libraries.
+
+[listing]
+....
+pacman -S qt4
+....
+
+Download and compile the source code and then install it:
+
+[listing]
+....
+wget http://sourceforge.net/projects/svxlink/files/svxlink/13.03/svxlink-13.03.tar.gz
+tar xvzf svxlink-13.03.tar.gz
+cd svxlink-13.03
+make
+make install
+....
+
+You also need to download and install the sound files (e.g. sounds-en_US-heather-13.03.tar.bz2) as described in the link:InstallationInstructions#Installationfromsource[main installation instruction] if you want to run SvxLink Server.
+
+Now go back to the installation page and read the link:InstallationInstructions#Postinstallstuff[post install stuff chapter].

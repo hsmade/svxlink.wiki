@@ -1,0 +1,36 @@
+:star: &#42;
+:hash: &#35;
+
+[[InstallationinstructionsforopenSUSE111]]
+== Installation instructions for openSUSE 11.1 ==
+This instruction was written for the 090426 release of SvxLink.
+
+There are no official binary packages for openSUSE but it is quite easy to compile SvxLink from source. First, install a couple of packages that SvxLink depend on. In a terminal, type the following commands as user 'root'.
+
+[listing]
+....
+zypper install make gcc gcc-c++ libsigc++12-devel libgsm-devel popt-devel libgcrypt-devel tcl-devel speex-devel alsa-utils
+....
+
+If you need Qtel you also need the QT development libraries.
+
+[listing]
+....
+zypper install qt3-devel qt3-devel-tools
+....
+
+Download and compile the source code and then install it:
+
+[listing]
+....
+wget  http://downloads.sourceforge.net/svxlink/svxlink-090426.tar.gz
+tar xvzf svxlink-090426.tar.gz
+cd svxlink-090426 
+make
+make install
+....
+
+You also need to download and install the sound files (sounds-090426) as described in the link:InstallationInstructions#Installationfromsource[main installation instruction] if you want to run SvxLink Server.
+
+Now go back to the installation page and read the link:InstallationInstructions#Postinstallstuff[post install stuff chapter].
+

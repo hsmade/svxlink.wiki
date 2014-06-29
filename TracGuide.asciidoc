@@ -1,0 +1,47 @@
+:star: &#42;
+:hash: &#35;
+
+[[TheTracUserandAdministrationGuide]]
+== The Trac User and Administration Guide ==
+
+
+The link:TracGuide[TracGuide] is meant to serve as a starting point for all documentation regarding Trac usage and development. The guide is a free document, a collaborative effort, and a part of the link:http://trac.edgewall.org[Trac Project] itself.
+
+[[TableofContents]]
+=== Table of Contents ===
+Currently available documentation:
+
+ * link:TracGuide[TracGuide] (This page)  -- Documentation starting point.
+ * *Administrator Guide*
+   * link:TracAdmin[TracAdmin] -- Administering a Trac project.
+   * link:TracImport[TracImport] -- Importing tickets from other bug databases.
+   * link:TracIni[TracIni] -- Trac configuration file reference. 
+   * link:TracPermissions[TracPermissions] -- Access control and permissions.
+   * link:TracInterfaceCustomization[TracInterfaceCustomization] -- Customizing the Trac interface.
+   * link:TracPlugins[TracPlugins] -- Installing and managing Trac extensions.
+   * link:TracLogging[TracLogging] -- The Trac logging facility.
+   * link:TracNotification[TracNotification] -- Email notification.
+   * link:TracWorkflow[TracWorkflow] -- Configurable Ticket Workflow.
+ * *User Guide*
+   * link:TracWiki[TracWiki] -- How to use the built-in Wiki.
+   * link:TracTimeline[TracTimeline] -- The timeline provides a historic perspective on a project.
+   * link:TracRss[TracRss] -- RSS content syndication in Trac.
+   * 'The Version Control Subsystem'
+     * link:TracBrowser[TracBrowser] -- Browsing source code with Trac.
+     * link:TracChangeset[TracChangeset] -- Viewing changes to source code.
+     * link:TracRevisionLog[TracRevisionLog] -- Viewing change history.
+   * 'The Ticket Subsystem'
+     * link:TracTickets[TracTickets] -- Using the issue tracker.
+     * link:TracReports[TracReports] -- Writing and using reports.
+     * link:TracQuery[TracQuery] -- Executing custom ticket queries.
+     * link:TracRoadmap[TracRoadmap] -- The roadmap helps tracking project progress.
+ * link:trac:TracFaq[Trac FAQ] - A collection of Frequently Asked Questions (on the project website).
+
+[[SupportandOtherSourcesofInformation]]
+=== Support and Other Sources of Information ===
+If you are looking for a good place to ask a question about Trac, look no further than the link:http://trac.edgewall.org/wiki/MailingList[MailingList]. It provides a friendly environment to discuss openly among Trac users and developers.
+
+See also the link:TracSupport[TracSupport] page for more information resources.
+
+Finally, developer documentation can be found in link:trac:TracDev[TracDev] and its sub-pages.
+

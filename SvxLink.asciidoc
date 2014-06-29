@@ -1,0 +1,15 @@
+:star: &#42;
+:hash: &#35;
+
+[[SvxLink]]
+== link:SvxLink[SvxLink] ==
+link:SvxLink[SvxLink] is the name of a project that develop a number of applications where the two main ones are link:SvxLink[SvxLink] Server and Qtel. link:SvxLink[SvxLink] Server is sometimes also referred to as just link:SvxLink[SvxLink]. link:SvxLink[SvxLink] Server implement a general purpose voice services system for ham radio use. One of the most used voice services is link:EchoLink[EchoLink]. Qtel is a desktop application for making link:EchoLink[EchoLink] connections.
+
+[[History]]
+=== History ===
+The link:SvxLink[SvxLink] project was started in 2003 to bring good link:EchoLink[EchoLink] support to Linux. Qtel was the first application written. When Qtel had the basic functionality for having link:EchoLink[EchoLink] QSO:s from the desktop I wanted to be able to connect a transceiver as well. Rather than implementing this in Qtel I started the development of a new daemon application. A pure link should not need a GUI. One six months later the first version of link:SvxLink[SvxLink] Server was released.
+
+What started out as an link:EchoLink[EchoLink] application for Linux grew into a platform to build voice services on. Today, link:EchoLink[EchoLink] is just one of the available services. The link:SvxLink[SvxLink] Server core know nothing about link:EchoLink[EchoLink]. Other ham IP phone systems should also be able to integrate like IRLP, eQSO or even SIP. Voice services are not limited to just IP phone applications. They can do pretty much anything. Examples of other voice services are: link:ModuleHelp[ModuleHelp] - a help system, link:ModuleParrot[ModuleParrot] - Repeat what you say, link:ModuleTclVoiceMail[ModuleTclVoiceMail] - A simple voice mail system. More services are under development like link:ModulePropagationMonitor[ModulePropagationMonitor] - Announce propagation alerts as received from vhfdx.net, link:ModuleMetarInfo[ModuleMetarInfo] - Read back METAR weather information. There are even some third party services available.
+
+As if that was not enough, link:SvxLink[SvxLink] Server also have a built in full featured repeater controller and support for multiple receivers using a software voter. Remote receivers can be connected through TCP/IP or though RF. Remote transmitters linked via TCP/IP is also supported. Have a look at the link:FeatureList[FeatureList] for a full list of features.
+

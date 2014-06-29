@@ -1,0 +1,6 @@
+:star: &#42;
+:hash: &#35;
+
+[[ModuleHelp]]
+== link:ModuleHelp[ModuleHelp] ==
+The Help module is used to get help about the system as a whole and also help about each specific module.
