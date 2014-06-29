@@ -51,7 +51,7 @@ Specific installation instructions for different distributions:
 
 Notes for specific hardware platforms:
 
-    * link:InstallSrcHwRpi[Raspberyy Pi]
+    * link:InstallSrcHwRpi[Raspberry Pi]
     * link:InstallSrcHwFutro[Futro (Geode)]
 
 Now continue below reading the <<Postinstallstuff,post install stuff chapter>>.
