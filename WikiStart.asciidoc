@@ -13,6 +13,7 @@ SvxLink is developed mainly under Fedora but it's possible to get it working on 
 
  * link:FeatureList[Feature list]
  * link:ScreenShots[Screen shots]
+ * link:QtelUserDocs[Qtel User Docs]
 
 
 [[StartingPointsforlearninghowtouseTrac]]

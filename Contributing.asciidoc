@@ -46,7 +46,7 @@ Some guidelines for contributing code to link:SvxLink[SvxLink]. If these are not
  * Before putting in a lot of time to code a feature, send an e-mail to the svxlink-devel mailing list to see if someone else is working on something similar and that what you are about to do is in compliance with the architecture in link:SvxLink[SvxLink].
 
  * Stick to the coding standards. Just look at existing code and do the same. Examples:
-   * Never ever change the TAB size in your editor. It should always be eight characters.
+   * Never ever change the TAB size in your editor. It should always be eight characters wide.
    * Indentation should be two spaces.
    * No single line of code should exceed 80 characters unless it is impossible to break it up.
    * Variables are always in small caps. Words should be separated using underscore (e.g. my_variable)
@@ -115,7 +115,7 @@ Here are some examples for developers for how to use Subversion in the link:SvxL
 Checking out trunk is probably the first thing you want to do. The checkout can be done on the trunk level but it's often more practical to do it on the src level instead.
 [listing]
 ....
-svn co https://svxlink.svn.sf.net/svnroot/svxlink/trunk/src svxlink
+svn co --username=user svn+ssh://user@svn.code.sf.net/p/svxlink/svn/trunk/src svxlink
 ....
 
 [[Creatingabranch]]
@@ -133,7 +133,7 @@ Choose a good branch name which describes the purpose for it.
 Checking out a branch is just as simple as checking out trunk.
 [listing]
 ....
-svn co https://svxlink.svn.sf.net/svnroot/svxlink/branches/my_branch/src my_branch-svxlink
+svn co --username=user svn+ssh://user@svn.code.sf.net/p/svxlink/svn/my_branch/src my_branch-svxlink
 ....
 
 [[Merginglatestchangesfromtrunk]]

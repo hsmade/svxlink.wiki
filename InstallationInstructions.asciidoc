@@ -47,6 +47,7 @@ Specific installation instructions for different distributions:
     * link:InstallSrcUbuntu[Ubuntu]
     * link:InstallSrcDebian[Debian]
     * link:InstallSrcOpenSuse[openSUSE]
+    * link:InstallSrcArch[Arch Linux]
 
 Now continue below reading the <<Postinstallstuff,post install stuff chapter>>.
 
