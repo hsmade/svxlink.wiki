@@ -13,7 +13,7 @@ This page contain some SvxLink related links.
     * link:http://www.pgo.sytes.net/SvxLink/?SvxLink[SvxLink in Japan] - Information regarding Puppy Linux, and fresh packages.
     * link:ModuleRelay[Relay Module ] - A Module to control relays via the LPT port by EB5EKT/Elias
     * link:http://www.dl8rds.de/index.php/A_SVXLink_Server_based_on_the_BeagleBoard[A SVXLink Server based on the BeagleBoard] - by DL8RDS
-    * link:http://http://svxlink.de/[SvxLink.de] German link:SvxLink[SvxLink] pages - by Adi, DL1HRC
+    * link:http://svxlink.de/[SvxLink.de] German link:SvxLink[SvxLink] pages - by Adi, DL1HRC
 [[SvxLinksystems]]
 
 === link:SvxLink[SvxLink] systems ===

@@ -7,7 +7,7 @@
 == Installation from prebuilt binaries ==
 SvxLink has been developed under Fedora Linux. It should be easy to install under Fedora since there are binary packages available directly in the standard software repository.
 
-SvxLink have a few dependencies. Most of them should be installed by default on a normal Linux workstation. The Qtel application requires X/Qt but the SvxLink server is a pure console application. Other dependencies: libsigc{plus}{plus} (only version 1.2 will work), libgsm, libtcl, libpopt, libgcrypt, libasound and optionally libspeex.
+SvxLink have a few dependencies. Most of them should be installed by default on a normal Linux workstation. The Qtel application requires X/Qt but the SvxLink server is a pure console application. Other dependencies: libsigc{plus}{plus}, libgsm, libtcl, libpopt, libgcrypt, libasound and optionally libspeex.
 
 The only distribution that provides binary packages out of the box right now is Fedora. For Ubuntu, a PPA is available on Launchpad.  Hopefully more distributions will offer binary packages in the future.
 
