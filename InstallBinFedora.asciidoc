@@ -1,6 +1,32 @@
 :star: &#42;
 :hash: &#35;
 
+[[InstallationinstructionsforFedora15andup]]
+== Installation instructions for Fedora 15 and up ==
+The SvxLink applications are available in the official Fedora repository from release 9 and up. To install SvxLink Server type:
+
+[listing]
+....
+yum install svxlink-server
+....
+
+To install Qtel type:
+
+[listing]
+....
+yum install qtel
+....
+
+To make the SvxLink server start on boot type:
+
+[listing]
+....
+chkconfig svxlink on
+....
+
+Now go back to the installation page and read the link:InstallationInstructions#Postinstallstuff[post install stuff chapter].
+
+
 [[InstallationinstructionsforFedora11through14]]
 == Installation instructions for Fedora 11 through 14 ==
 The SvxLink applications are available in the official Fedora repository from release 9 and up. To install SvxLink Server type:

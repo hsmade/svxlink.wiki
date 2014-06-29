@@ -10,7 +10,7 @@ There are no binary packages for Ubuntu but it is quite easy to compile SvxLink 
 [listing]
 ....
 sudo apt-get update
-sudo apt-get install g++ libsigc++-2.0-dev libgsm1-dev libpopt-dev tcl-dev libgcrypt11-dev libspeex-dev libasound2-dev make alsa-utils
+sudo apt-get install g++ make libsigc++-2.0-dev libgsm1-dev libpopt-dev tcl-dev libgcrypt11-dev libspeex-dev libasound2-dev alsa-utils
 ....
 
 If you need Qtel you also need the QT development libraries.

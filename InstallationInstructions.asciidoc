@@ -18,9 +18,9 @@ Now continue below reading the <<Postinstallstuff,post install stuff chapter>>.
 
 [[Installationfromsource]]
 == Installation from source ==
-If you are not running one of the distributions that there are prebuilt binaries for, you will have to build the whole thing from source. You will still need to satisfy the dependencies specified above. That is link:http://ftp.gnome.org/pub/GNOME/sources/libsigc{plus}{plus}/1.2/[libsigc{plus}{plus} 1.2], link:http://kbs.cs.tu-berlin.de/~jutta/toast.html[gsm], link:http://rpm5.org/files/popt/[popt], link:http://www.gnupg.org/[libgcrypt], link:http://www.alsa-project.org/main/index.php/Download[libasound] and link:http://www.speex.org/[speex]. You can probably find prebuilt binaries for these libs for your distribution. Otherwise you will just have to compile them as well.
+If you are not running one of the distributions that there are prebuilt binaries for, you will have to build the whole thing from source. You will still need to satisfy the dependencies specified above. That is link:http://ftp.gnome.org/pub/GNOME/sources/libsigc{plus}{plus}/1.2/[libsigc{plus}{plus} 1.2], link:http://libgsm.sourcearchive.com/[gsm], link:http://rpm5.org/files/popt/[popt], link:http://www.gnupg.org/[libgcrypt], link:http://www.alsa-project.org/main/index.php/Download[libasound] and link:http://www.speex.org/[speex]. You can probably find prebuilt binaries for these libs for your distribution. Otherwise you will just have to compile them as well.
 
-To compile Qtel, version 3 of the link:http://www.trolltech.com/[Qt widget toolkit] and the X window system are needed. There is a good chance that these will already be installed on your system. If Qt is not installed, find a prebuilt package or compile it from source. If the X window system is not installed, you are on your own...
+To compile Qtel, version 3 of the link:http://qt.nokia.com/[Qt widget toolkit] and the X window system are needed. There is a good chance that these will already be installed on your system. If Qt is not installed, find a prebuilt package or compile it from source. If the X window system is not installed, you are on your own...
 
 Now download the sources for SvxLink from the link:https://sourceforge.net/projects/svxlink/files/svxlink/[SourceForge download area]. Find the svxlink-YY.MM.tar.gz with the latest date. If you are going to run the svxlink-server, you will also need the link:https://sourceforge.net/projects/svxlink/files/sounds/[sounds-ll_LL-name-YY.MM.tar.gz] with the matching date and desired language code (en_US for English). "name" can for example be the name of the speech synthesizer that generated the sound files. Find a good spot to unpack and compile the source and cd into that directory. Your home directory will do fine for example. Then do the following (install must be done as user root):
 
@@ -61,7 +61,7 @@ If you are going to run the svxlink server, read on.
 == Hardware ==
 To run the SvxLink server, some kind of hardware is needed to connect the computer to the transceiver. At the moment I am using an link:http://lea.hamradio.si/~s57nan/ham_radio/svx_intf/[interface designed by Aleks, s54s], which is fully isolated with transformers and opto-couplers. For a long time I just used a simple direct, non-isolated, connection between the transceiver and the computer. This also work well but I have actually fried one sound card this way.
 
-WB0RXX/Tim has constructed an interface circuit that he use with his SvxLink system. The schematic can be found link:http://montevideocomputers.com/hacem.org/pdf/Svxlink_interface.pdf[here].
+WB0RXX/Tim has constructed an interface circuit that he use with his SvxLink system. The schematic can be found link:http://hacem.org/pdf/Svxlink_interface.pdf[here].
 
 Typical link:EchoLink[EchoLink] hardware may work with SvxLink as well. Have a look at the link:http://www.echolink.org/interfaces.htm[EchoLink interfaces page]. However, I have not tried any of these so there are no guarantees.
 Please tell me if you get any of the interfaces working or if they are not working.

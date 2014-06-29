@@ -3,7 +3,7 @@
 
 [[WelcometotheTracpagesforSvxLink]]
 == Welcome to the Trac pages for SvxLink ==
-Welcome to the home of SvxLink. The SvxLink project is developing a flexible, general purpose voice services system for ham radio use. The SvxLink Server consists of a core that handles the connection to the transceiver. The core can be configured to act as a repeater controller or to operate on a simplex channel. The voice services are loaded into the core as plugins, or modules as they are called in SvxLink. Some examples of existing voice services are: Help - a help system, Parrot - a module that plays back everything you say, EchoLink - connect to other EchoLink stations and TclVoiceMail - a simple voice mail system. Have a look at the feature list to get a quick overview of what the SvxLink project is all about.
+The SvxLink project is developing a flexible, general purpose voice services system for ham radio use. The SvxLink Server consists of a core that handles the connection to the transceiver. The core can be configured to act as a repeater controller or to operate on a simplex channel. The voice services are loaded into the core as plugins, or modules as they are called in SvxLink. Some examples of existing voice services are: Help - a help system, Parrot - a module that plays back everything you say, EchoLink - connect to other EchoLink stations and TclVoiceMail - a simple voice mail system. Have a look at the feature list to get a quick overview of what the SvxLink project is all about.
 
 The project also includes an EchoLink client GUI application (Qtel). Qtel is only an EchoLink client program. It does not have the sysop mode. That is, it cannot be connected to a transceiver and act as a link. For the latter, use the SvxLink Server.
 

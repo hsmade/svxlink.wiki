@@ -10,10 +10,12 @@ This page contain some SvxLink related links.
     * link:http://cqinet.sourceforge.net/[CQiNet] - Home of the echoLinux and theBridge applications
     * link:http://lea.hamradio.si/~s57nan/ham_radio/[S54S Transceiver to PC interface] - A fully isolated interface featuring a hardware DTMF decoder
     * link:http://warg.org.au/wordpress/?page_id=159[PuppyLink] - A remastered Puppy Linux including link:SvxLink[SvxLink]
+    * link:http://www.pgo.sytes.net/SvxLink/?SvxLink[SvxLink in Japan] - Information regarding Puppy Linux, and fresh packages.
     * link:ModuleRelay[Relay Module ] - A Module to control relays via the LPT port by EB5EKT/Elias
 [[SvxLinksystems]]
 
 === link:SvxLink[SvxLink] systems ===
 
+    * link:http://www.pgo.sytes.net/SvxLink/?SvxLink%20User%20List%20all%20over%20the%20world.[SvxLinkUsers in the world] - by JH1PGO
     * link:http://sk3w.se/?page_id=87[SK3GW Repeater] - Repeater in Gävle, Sweden
 
