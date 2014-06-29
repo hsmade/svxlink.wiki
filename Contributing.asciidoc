@@ -39,7 +39,7 @@ When you are satisfied with your work, send a patch to the mailing list (svxlink
 Creating a patch is very simple. If everything you have changed in the source tree should go into the patch, use the command below.
 [listing]
 ....
-svn diff | gzip > /tmp/my_new_feature.patch
+svn diff | gzip > /tmp/my_new_feature.patch.gz
 ....
 If you don't want to include all changes in the patch, just point out the directories and/or files that you want to include. This should still be done from the top source directory. Don't cd into the subdirectory you want to create a patch for. The command below will for example create a patch of all changes in the async directory and the changes in the file svxlink/svxlink/Logic.cpp.
 [listing]

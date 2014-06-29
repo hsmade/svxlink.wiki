@@ -35,9 +35,9 @@ The "D" key is used to activate a pre programmed macro or short cut. A macro is 
 
 The system is built up of a core system that handles the transceiver interface. The core system can then be extended by loading modules that handles a specific voice service. Each module have a unique ID number associated with it. The association is done during the configuration of the system. To activate a module, press its ID number followed by the number sign. The default configuration specifies the Help module as ID 0, so start by activating that module and listen to the help messages (i.e. send 0# or A0C). Go on to test the other modules. When a module is activated, send the 0# command to get help about that module. To exit a module, just send a # (or AC). Description in more detail for the different modules follow below.
 
- * link:ModuleHelp[ModuleHelp]
- * link:ModuleParrot[ModuleParrot]
- * link:ModuleEchoLink[ModuleEchoLink]
- * link:ModuleTclVoiceMail[ModuleTclVoiceMail]
- * link:ModuleDtmfRepeater[ModuleDtmfRepeater]
+ * link:ModuleHelp[ModuleHelp] -- A simple help system
+ * link:ModuleParrot[ModuleParrot] -- Echo back what the user is saying
+ * link:ModuleEchoLink[ModuleEchoLink] -- Establish link:EchoLink[EchoLink] connections
+ * link:ModuleTclVoiceMail[ModuleTclVoiceMail] -- Send and receive voice mails from local node users
+ * link:ModuleDtmfRepeater[ModuleDtmfRepeater] -- Retransmit received DTMF digits without interpretation
 

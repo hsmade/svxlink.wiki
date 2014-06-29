@@ -71,7 +71,7 @@ These are the most important features of the Qtel application.
     * Use the Qt widget toolkit
     * The EchoLink station list is divided into Conferences, Links, Repeaters and Stations
     * A bookmark system
-    * Support for multiple languages (English, Swedish, German, Spanish, Ukranian, Russian, Hungarian, Japanese and Italian at the moment)
+    * Support for multiple languages (English, Swedish, German, Spanish, Ukranian, Russian, Hungarian, Japanese, French and Italian at the moment)
     * VOX
     * When connecting to a link:SvxLink[SvxLink] node through link:EchoLink[EchoLink], a better audio codec, Speex, is used. This provides a much improved audio quality.
 

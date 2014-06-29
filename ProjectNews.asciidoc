@@ -3,6 +3,32 @@
 
 
 
+[[08Mar2013Version1303released]]
+== 08 Mar 2013: Version 13.03 released ==
+SvxLink 13.03 has been released!
+
+This is the first release of SvxLink that is marked as non-beta. All 
+sofware version numbers have been set to 1.0.0. This release also mark 
+10 years of SvxLink development.
+
+The CTCSS detector have been improved so that it is much quicker and 
+also more reliable. The receiver voter implementation have also been 
+greatly improved. An experimental implementation for APRS statistics has 
+been added. Another useful new feature is an UDP "audio device" which 
+for example can be used to interface with GNU Radio.
+
+And as usual, bugs have been fixed.
+
+Full ChangeLog and source download can be found here:
+
+     http://sourceforge.net/projects/svxlink/files/svxlink/13.03/
+
+Sound files can be found here but they have not changed since the 
+previous release:
+
+     http://sourceforge.net/projects/svxlink/files/sounds/13.03/
+
+
 [[14May2011Version1105released]]
 == 14 May 2011: Version 11.05 released ==
 After over two years a new version of SvxLink have now been released. During the two years a lot of new features have been added and a lot of bugs have been fixed. The most important changes are:

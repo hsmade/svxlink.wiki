@@ -16,21 +16,21 @@ If you need Qtel you also need the QT development libraries.
 
 [listing]
 ....
-zypper install qt3-devel qt3-devel-tools
+zypper install qt4-devel
 ....
 
 Download and compile the source code and then install it:
 
 [listing]
 ....
-wget http://sourceforge.net/projects/svxlink/files/svxlink/11.05/svxlink-11.05.tar.gz
-tar xvzf svxlink-11.05.tar.gz
-cd svxlink-11.05
+wget http://sourceforge.net/projects/svxlink/files/svxlink/11.05/svxlink-11.11.tar.gz
+tar xvzf svxlink-11.11.tar.gz
+cd svxlink-11.11
 make
 make install
 ....
 
-You also need to download and install the sound files (e.g. sounds-en_US-heather-11.05) as described in the link:InstallationInstructions#Installationfromsource[main installation instruction] if you want to run SvxLink Server.
+You also need to download and install the sound files (e.g. sounds-en_US-heather-11.11) as described in the link:InstallationInstructions#Installationfromsource[main installation instruction] if you want to run SvxLink Server.
 
 Now go back to the installation page and read the link:InstallationInstructions#Postinstallstuff[post install stuff chapter].
 

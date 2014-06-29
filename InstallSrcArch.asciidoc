@@ -9,7 +9,7 @@ There are no binary packages for Arch Linux but it is quite easy to compile SvxL
 
 [listing]
 ....
-pacman -Sy libsigc++ gsm tcl speex alsa-utils
+pacman -Sy libsigc++ gsm tcl speex alsa-utils opus
 ....
 
 If you need Qtel you also need the QT development libraries.
@@ -23,13 +23,13 @@ Download and compile the source code and then install it:
 
 [listing]
 ....
-wget http://sourceforge.net/projects/svxlink/files/svxlink/13.03/svxlink-13.03.tar.gz
-tar xvzf svxlink-13.03.tar.gz
-cd svxlink-13.03
+wget http://sourceforge.net/projects/svxlink/files/svxlink/13.03/svxlink-13.12.tar.gz
+tar xvzf svxlink-13.12.tar.gz
+cd svxlink-13.12
 make
 make install
 ....
 
-You also need to download and install the sound files (e.g. sounds-en_US-heather-13.03.tar.bz2) as described in the link:InstallationInstructions#Installationfromsource[main installation instruction] if you want to run SvxLink Server.
+You also need to download and install the sound files (e.g. svxlink-sounds-en_US-heather-13.12.tar.bz2) as described in the link:InstallationInstructions#Installationfromsource[main installation instruction] if you want to run SvxLink Server.
 
 Now go back to the installation page and read the link:InstallationInstructions#Postinstallstuff[post install stuff chapter].

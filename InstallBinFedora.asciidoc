@@ -31,7 +31,7 @@ Now go back to the installation page and read the link:InstallationInstructions#
 == Installation instructions for Fedora 8 ==
 This instruction was written for the 080730 release of SvxLink. *Note*: The latest version of SvxLink is not available for Fedora 8 as binary packages.
 
-The easiest way to install SvxLink is to use the link:attachment:install_f8.sh[installation script]. It will only work on Fedora 8. Download the script and run it by typing
+The easiest way to install SvxLink is to use the link:raw-attachment:install_f8.sh[installation script]. It will only work on Fedora 8. Download the script and run it by typing
 
 [listing]
 ....

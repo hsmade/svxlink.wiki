@@ -22,7 +22,7 @@ To subscribe to the mailing lists go link:https://sourceforge.net/mail/?group_id
 Bugs should be link:https://sourceforge.net/apps/trac/svxlink/newticket[reported in the Trac issue tracking system]. It can be hard filing a good bug report. But I assure you, it is even harder to understand a bad bug report. So, if you find a bug, take the time to go through the steps below to make a good bug report.
 
    1. Search the link:report:1[bug tracker] to see if your bug is already reported.
-   2. Read the documentation thoroughly to verify that you have not misunderstood something. This includes the link:SvxLinkInstallationDocs[SvxLink installation documentation], the link:SvxLinkServerUserDocs[svxlink server docs] and the link:QtelUserDocs[qtel docs], depending on what application you found the bug in.
+   2. Read the documentation thoroughly to verify that you have not misunderstood something. This includes the link:InstallationInstructions[SvxLink installation documentation], the link:SvxLinkServerUserDocs[svxlink server docs] and the link:QtelUserDocs[qtel docs], depending on what application you found the bug in.
    3. If possible, try to reproduce the bug. A way to reproduce the bug makes it much easier for the developer to find and fix the bug. If it is not possible to reproduce it, try to remember what happened right before the bug appeared. Include a detailed step by step instruction in the report of how to reproduce the bug.
    4. Write a bug report in the bug tracker. The bug report should include the following:
           * A detailed description of the bug. Do not just write "this feature does not work". Explain in what way it does not work. There can be many ways for a certain feature to fail.

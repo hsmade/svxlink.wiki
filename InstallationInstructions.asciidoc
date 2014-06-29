@@ -35,7 +35,7 @@ The only distribution that provides binary packages out of the box right now is 
 
     * link:InstallBinFedora[Fedora]
 
-Now continue below reading the post install stuff chapter.
+Now continue below reading the <<Postinstallstuff,post install stuff chapter>>.
 
 
 [[Installationfromsource]]
@@ -64,13 +64,11 @@ tar xvzf /path-to-wherever-you-put-the-tar-file/sounds-YYMMDD.tar.gz
 
 Specific installation instructions for different distributions:
 
-    * link:InstallSrcUbuntu810[Ubuntu 8.10]
-    * link:InstallSrcUbuntu804[Ubuntu 8.04]
-    * link:InstallSrcDebian50[Debian 5.0]
-    * link:InstallSrcDebian40[Debian 4.0]
-    * link:InstallSrcOpenSuse111[openSUSE 11.1]
+    * link:InstallSrcUbuntu[Ubuntu]
+    * link:InstallSrcDebian[Debian]
+    * link:InstallSrcOpenSuse[openSUSE]
 
-Now continue below reading the post install stuff chapter.
+Now continue below reading the <<Postinstallstuff,post install stuff chapter>>.
 
 
 [[Postinstallstuff]]
