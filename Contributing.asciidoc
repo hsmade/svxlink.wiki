@@ -91,6 +91,8 @@ The following guidelines should be followed or your write access may be revoked.
 
  * For now, I (Tobias) want to be the only one checking code into trunk. That includes merging from branches unless I say otherwise.
 
+ * Don't check stuff into other branches than your own unless you have permission from the branch owner/creator.
+
  * Try to keep branches as clean as possible. One branch should contain one new feature, if possible. Try to avoid lumping a lot of new features into one "personal" branch. The risk here is that the branch will grow larger while new features are added but not finished. Creating separate branches for each feature will encourage finishing implementing a feature so that it can be merged to trunk and then merged into other branches that need it.
 
  * When creating a new branch, always do that from trunk and not from a subdirectory: svn cp ^/trunk ^/branches/my_branch, where ^ is an alias for the repository root URL (introduced in Subversion 1.5). This will reduce confusion.
