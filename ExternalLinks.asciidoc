@@ -10,3 +10,9 @@ This page contain some SvxLink related links.
     * link:http://cqinet.sourceforge.net/[CQiNet] - Home of the echoLinux and theBridge applications
     * link:http://lea.hamradio.si/~s57nan/ham_radio/[S54S Transceiver to PC interface] - A fully isolated interface featuring a hardware DTMF decoder
     * link:http://warg.org.au/wordpress/?page_id=159[PuppyLink] - A remastered Puppy Linux including link:SvxLink[SvxLink]
+
+[[SvxLinksystems]]
+=== link:SvxLink[SvxLink] systems ===
+
+    * link:http://sk3w.se/?page_id=87[SK3GW Repeater] - Repeater in Gävle, Sweden
+

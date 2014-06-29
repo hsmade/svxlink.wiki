@@ -3,6 +3,30 @@
 
 
 
+[[06Jun2013Version1306released]]
+== 06 Jun 2013: Version 13.06 released ==
+One of the most notable changes in this release is that the internal sampling
+rate have gone from 8kHz to 16kHz. This will extend the available theoretical
+audio bandwidth from 4kHz to 8kHz. In reality, link:SvxLink[SvxLink] will filter the audio to
+about 5kHz bandwidth. It is also important to use the correct audio clips for
+link:SvxLink[SvxLink] Server. If the old ones are used, the speech will be very fast. The tar
+archive to use is sounds-en_US-heather-16k-13.06.tar.bz2.
+
+The link:EchoLink[EchoLink] module now have an autoconnect feature, which have been requested
+for quite a while by some people.
+
+Lots of smaller improvements and bugfixes.
+
+Full ChangeLog and source download can be found here:
+
+     http://sourceforge.net/projects/svxlink/files/svxlink/13.06/
+
+Sound files can be found here but they have not changed since the 
+previous release:
+
+     http://sourceforge.net/projects/svxlink/files/sounds/13.06/
+
+
 [[08Mar2013Version1303released]]
 == 08 Mar 2013: Version 13.03 released ==
 SvxLink 13.03 has been released!

@@ -31,6 +31,24 @@ svn co https://svxlink.svn.sf.net/svnroot/svxlink/trunk/src svxlink
 
 Have a look at the link:InstallationInstructions[InstallationInstructions] page for information on how to compile and install link:SvxLink[SvxLink] from source code. Start developing!
 
+Some guidelines for contributing code to link:SvxLink[SvxLink]. If these are not followed it will take me longer to accept the patch and if it's really bad it will be rejected all together.
+
+ * Before putting in a lot of time to code a feature, send an e-mail to the svxlink-devel mailing list to see if someone else is working on something similar and that what you are about to do is in compliance with the architecture in link:SvxLink[SvxLink].
+
+ * Stick to the coding standards. Just look at existing code and do the same. Examples:
+   * Never ever change the TAB size in your editor. It should always be eight characters.
+   * Indentation should be two spaces.
+   * No single line of code should exceed 80 characters unless it is impossible to break it up.
+   * Variables are always in small caps. Words should be separated using underscore (e.g. my_variable)
+   * Member variables may be prefixed with "m_" to distinguish them from other variables (e.g. m_my_member_variable).
+   * Type and class definitions are written in upper camel case (e.g. MyClass)
+   * Member and class functions are written in lower camel case (e.g. myFunction)
+   * Macros and static constants are written in all upper case (e.g. MY_CONSTANT)
+
+ * One patch should ideally contain one new feature. If it contains a mix of features it will be harder to review the patch and also harder to accept one feature if another feature is not OK.
+
+ * Update the appropriate manual page if you have added a new feature.
+
 
 [[Creatingapatch]]
 ==== Creating a patch ====

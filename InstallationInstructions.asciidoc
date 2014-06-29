@@ -90,7 +90,8 @@ Or on one line:
 ASYNC_AUDIO_NOTRIGGER=0 qtel &
 ....
 
-The environment variable setting will be lost on logout so the export line is best put into the file ".bash_profile", which can be found in your home directory.
+The environment variable setting will be lost on logout so the export line is best put into the file ".bash_profile", which can be found in your home directory. 
+*Note*: If you are starting the gnome-terminal from a desktop enironment, the .bash_profile file is not sourced. Check the option "Run command as a login shell" to fix this.
 
 Note that setting this environment variable when it is not needed can make SvxLink/Qtel to stop working. Only set it if you have audio problems.
 

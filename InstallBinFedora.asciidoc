@@ -1,8 +1,36 @@
 :star: &#42;
 :hash: &#35;
 
-[[InstallationinstructionsforFedora9]]
-== Installation instructions for Fedora >= 9 ==
+[[InstallationinstructionsforFedora11]]
+== Installation instructions for Fedora  11 ==
+The SvxLink applications are available in the official Fedora repository from release 9 and up. To install SvxLink Server type:
+
+[listing]
+....
+yum install svxlink-server
+....
+
+To install Qtel type:
+
+[listing]
+....
+yum install qtel
+....
+
+To make the SvxLink server start on boot type:
+
+[listing]
+....
+chkconfig svxlink on
+....
+
+In Fedora 11 and onwards, the OSS emulation has been turned off. The SvxLink applications need OSS to work. Enable it again by editing the file `/etc/modprobe.d/dist-oss.conf`. Uncomment the line (remove the #) starting with "install snd-pcm". After a reboot OSS should now work again. *Note*: Enabling OSS emulation will interfere with the link:PulseAudio[PulseAudio] sound system but this should only be a problem when running any of the SvxLink applications.
+
+Now go back to the installation page and read the link:InstallationInstructions#Postinstallstuff[post install stuff chapter].
+
+
+[[InstallationinstructionsforFedora9and10]]
+== Installation instructions for Fedora  9 and 10 ==
 The SvxLink applications are available in the official Fedora repository from release 9 and up. To install SvxLink Server type:
 
 [listing]

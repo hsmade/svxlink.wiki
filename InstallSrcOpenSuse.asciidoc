@@ -3,7 +3,7 @@
 
 [[InstallationinstructionsforopenSUSE114]]
 == Installation instructions for openSUSE 11.4 ==
-This instruction was written for the 11.05 release of SvxLink.
+This instruction was written for the 11.11 release of SvxLink.
 
 There are no official binary packages for openSUSE but it is quite easy to compile SvxLink from source. First, install a couple of packages that SvxLink depend on. In a terminal, type the following commands as user 'root' (or with sudo).
 
@@ -23,7 +23,7 @@ Download and compile the source code and then install it:
 
 [listing]
 ....
-wget http://sourceforge.net/projects/svxlink/files/svxlink/11.05/svxlink-11.11.tar.gz
+wget http://sourceforge.net/projects/svxlink/files/svxlink/11.11/svxlink-11.11.tar.gz
 tar xvzf svxlink-11.11.tar.gz
 cd svxlink-11.11
 make

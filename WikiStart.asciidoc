@@ -17,5 +17,3 @@ These Trac pages will probably replace the web pages some day when I get the tim
 
 For a complete list of local wiki pages, see link:TitleIndex[TitleIndex].
 
-[[SvxLink]]
-==== link:SvxLink[SvxLink] ====

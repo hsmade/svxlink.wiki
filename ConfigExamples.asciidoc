@@ -6,4 +6,4 @@
 This page contain a list of examples of how to configure link:SvxLink[SvxLink] to use different features.
 
  * link:LinkWithLocalMicAndSpeaker[LinkWithLocalMicAndSpeaker] -- A link with local sysop access to the radio using a microphone and a speaker.
- * Remotetrxaudiotransfer -- Simple audio transfer with remotetrx
+ * link:Remotetrxudiotransfer[Remotetrx audio transfer] -- Simple audio transfer with remotetrx

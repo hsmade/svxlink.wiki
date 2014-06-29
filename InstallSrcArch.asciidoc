@@ -3,7 +3,7 @@
 
 [[InstallationinstructionsforArchLinux]]
 == Installation instructions for Arch Linux ==
-This instruction was written for the 13.03 release of SvxLink.
+This instruction was written for the 13.12 release of SvxLink.
 
 There are no binary packages for Arch Linux but it is quite easy to compile SvxLink from source. First, install a couple of packages that SvxLink depend on. In a terminal, type the following commands.
 
