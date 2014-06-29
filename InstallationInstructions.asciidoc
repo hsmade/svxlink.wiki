@@ -95,7 +95,7 @@ As a rule of thumb, try to not pull the sliders over 90%. Most sound cards will 
 == SvxLink server configuration ==
 The default configuration file for SvxLink is /etc/svxlink/svxlink.conf. Module configuration files are placed under /etc/svxlink/svxlink.d. Edit the configuration files to your liking.
 
-There is a voice greeting message sent to connecting echolink stations. This message should be replaced with a personal one. I most often use the audacity application to record sound clips if in a graphical environment. If not, a utility like arecord can be used. Any tool capable of recording raw sound files using 8kHz sampling rate and 16 bit signed samples is ok to use. Another alternative is to record the sound files using your favorite tool and then convert them to the correct format using the sox application. A third way is to use a speech synthesizer to generate the sound clip. The default sound clips for SvxLink have been generated using the link:https://acapela-box.com/AcaBox/index.php[Acapela Box] online speech synthesizer. This is a commercial service though.
+There is a voice greeting message sent to connecting echolink stations. This message should be replaced with a personal one. I most often use the audacity application to record sound clips if in a graphical environment. If not, a utility like arecord can be used. Any tool capable of recording raw sound files using 16kHz sampling rate and 16 bit signed samples is ok to use. Another alternative is to record the sound files using your favorite tool and then convert them to the correct format using the sox application. A third way is to use a speech synthesizer to generate the sound clip. The default sound clips for SvxLink have been generated using the link:https://acapela-box.com/AcaBox/index.php[Acapela Box] online speech synthesizer. This is a commercial service though.
 
 Further configuration information can be found in the manual page link:http://svxlink.sourceforge.net/man/man5/svxlink.conf.5.html[svxlink.conf]. There are also manual pages for the link:http://svxlink.sourceforge.net/man/man1/svxlink.1.html[svxlink application] and its modules (link:http://svxlink.sourceforge.net/man/man5/ModuleHelp.conf.5.html[ModuleHelp], link:http://svxlink.sourceforge.net/man/man5/ModuleParrot.conf.5.html[ModuleParrot], link:http://svxlink.sourceforge.net/man/man5/ModuleEchoLink.conf.5.html[ModuleEchoLink], link:http://svxlink.sourceforge.net/man/man5/ModuleTclVoiceMail.conf.5.html[ModuleTclVoiceMail], link:http://svxlink.sourceforge.net/man/man5/ModuleDtmfRepeater.conf.5.html[ModuleDtmfRepeater], link:http://svxlink.sourceforge.net/man/man5/ModulePropagationMonitor.conf.5.html[ModulePropagationMonitor], link:http://svxlink.sourceforge.net/man/man5/ModuleSelCallEnc.conf.5.html[ModuleSelCallEnc]).
 
@@ -124,7 +124,7 @@ There are a couple of functions that can be used within a TCL function to make t
 
  *playFile* 'filename'::
 
-    Play the file pointed out by filename. The filename may be given with an absolute path or a path relative to the directory where the events.tcl script is at. Supported formats are "raw" (16 bit signed samples 8kHz sampling rate), "wav" (16 bit signed samples 8kHz sampling rate) or "gsm".
+    Play the file pointed out by filename. The filename may be given with an absolute path or a path relative to the directory where the events.tcl script is at. Supported formats are "raw" (16 bit signed samples 16kHz sampling rate), "wav" (16 bit signed samples 16kHz sampling rate) or "gsm".
 
  *playTone* 'fq amplitude length'::
 

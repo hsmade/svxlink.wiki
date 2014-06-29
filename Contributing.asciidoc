@@ -24,7 +24,7 @@ Start translating! Help on using Qt Linguist is available inside that applicatio
 
 When you're done, compress the file (e.g. gzip qtel_xx.ts) and send it to the svxlink-devel@lists.sourceforge.net mailing list.
 
-Language translations already available are: German (de), Spanish (es), Hungarian (hu), Russian (ru), Swedish (sv), Turkish (tr) and Ukrainian (uk).
+Language translations already available are: German (de), Spanish (es), Hungarian (hu), Russian (ru), Swedish (sv), Turkish (tr), Ukrainian (uk), Italian (it), Dutch (nl), French (fr), Hungarian (hu) and Japanese (ja).
 
 
 [[SvxLinkServerlanguagetranslation]]
