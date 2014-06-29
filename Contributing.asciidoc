@@ -5,6 +5,11 @@
 == Contributing to the link:SvxLink[SvxLink] project ==
 There are a lot of ways in which you can contribute to the link:SvxLink[SvxLink] project. Even if you are not a programmer, you can still contribute other things.
 
+[[Contributingdocumentation]]
+=== Contributing documentation ===
+To be written... :-)
+
+
 [[Qtellanguagetranslation]]
 === Qtel language translation ===
 To be written...
@@ -12,11 +17,6 @@ To be written...
 
 [[SvxLinkServerlanguagetranslation]]
 === link:SvxLink[SvxLink] Server language translation ===
-To be written...
-
-
-[[Contributingdocumentation]]
-=== Contributing documentation ===
 To be written...
 
 
@@ -65,7 +65,7 @@ The following guidelines should be followed or your write access may be revoked.
 
  * Try to keep branches as clean as possible. One branch should contain one new feature, if possible. Try to avoid lumping a lot of new features into one "personal" branch. The risk here is that the branch will grow larger while new features are added but not finished. Creating separate branches for each feature will encourage finishing implementing a feature so that it can be merged to trunk and then merged into other branches that need it.
 
- * When creating a new branch, always do that from trunk and not from a subdirectory: svn cp ^/trunk ^/branches/my_branch, where ^ is an alias for the repository root (introduced in Subversion 1.5). This will reduce confusion.
+ * When creating a new branch, always do that from trunk and not from a subdirectory: svn cp ^/trunk ^/branches/my_branch, where ^ is an alias for the repository root URL (introduced in Subversion 1.5). This will reduce confusion.
 
  * You are responsible for keeping your branches in sync with trunk. This is to make later merging easier and of course so that you get the latest features into the branches. It's pretty easy to do as well unless lots of changes conflict. Then it can be a bit of a pain. This should not be a big problem unless we start to have a lot of overlapping features being developed at the same time. Just do a "svn merge ^/trunk" now and then. You may need to modify that path, depending on how you checked out the svxlink source tree (e.g. svn merge ^/trunk/src).
 

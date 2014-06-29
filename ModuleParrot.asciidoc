@@ -3,4 +3,8 @@
 
 [[ModuleParrot]]
 == link:ModuleParrot[ModuleParrot] ==
-The Parrot module plays back everything you say. This can be used as a simplex repeater or just to hear how you sound to the other stations. It also tells you the DTMF digits you press.
+The Parrot module plays back everything you say. This can be used as a simplex repeater or just to hear how you sound to other stations. It also tells you the DTMF digits you press. The latter function can be used to test if the link is correctly receiving your DTMF digits. As always, end all DTMF commands with the number sign.
+
+There is a maximum recording time that the sysop can set in the configuration file. If the squelch is open for a longer time than the maximum time, the oldest audio data will be thrown away.
+
+Exit the module by sending just the number sign.

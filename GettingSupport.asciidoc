@@ -3,7 +3,7 @@
 
 [[GettingSupport]]
 == Getting Support ==
-There is one way to get in contact with the SvxLink "community". That is through the mailing list. The address to the mailing list is svxlink-devel@lists.sourceforge.net. So, whatever your business is, please use the mailing list. *Do NOT use link:EchoLink[EchoLink] or direct e-mail to the author*. The list is usually fairly low volume so don't be afraid to register.
+There is one way to get in contact with the SvxLink "community". That is through the mailing list. The address to the mailing list is svxlink-devel@lists.sourceforge.net . So, whatever your business is, please use the mailing list. *Do NOT use link:EchoLink[EchoLink] or direct e-mail to the author*. The list is usually fairly low volume so don't be afraid to register.
 
 There are a couple of reasons why only the mailing list should be used for support:
 

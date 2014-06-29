@@ -3,10 +3,23 @@
 
 [[Screenshots]]
 == Screen shots ==
+These are some screen shots for applications in the SvxLink project.
 
-image:qtel-mainwindow.png[]
 
-image:qtel-settings.png[]
+'''
+image:source:/trunk/www/images/qtel-mainwindow.png[] +
 
-image:qtel-comdialog.png[]
+Qtel Main Window
+
+
+'''
+image:source:/trunk/www/images/qtel-settings.png[] +
+
+Qtel Settings Dialog
+
+
+'''
+image:source:/trunk/www/images/qtel-comdialog.png[] +
+
+Qtel Communications Dialog
 

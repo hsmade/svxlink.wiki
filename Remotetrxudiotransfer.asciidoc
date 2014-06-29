@@ -8,7 +8,8 @@
 This configuration can be used to transfer audio between two QTHs with remotetrx.
 
 
-
+[[RemotesidewithRX]]
+=== Remote side, with RX ===
 [listing]
 ....
 

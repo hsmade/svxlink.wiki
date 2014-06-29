@@ -13,3 +13,4 @@ Library documentation:
 
  * link:http://svxlink.sourceforge.net/doc/async/html/index.html[Documentation for the Async library]
  * link:http://svxlink.sourceforge.net/doc/echolib/html/index.html[Documentation for the EchoLib library]
+ * link:http://svxlink.sourceforge.net/doc/echolink_proxy_protocol.html[Documentation for the EchoLink Proxy Protocol]

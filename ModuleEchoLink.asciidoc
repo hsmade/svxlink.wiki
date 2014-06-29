@@ -20,12 +20,15 @@ There are a couple of subcommands that can be used when link:ModuleEchoLink[Modu
     * 4 - Reconnect to the last disconnected station
     * 50 - Deactivate listen only mode
     * 51 - Activate listen only mode
+    * 6{star} - Use the connect by callsign feature
+
+Command 2 may also be activated even if the link:EchoLink[EchoLink] module is not active. Just send 22#, and the node id will be read back.
 
 
 [[Connectbycallsign]]
 === Connect by callsign ===
-The "connect by callsign" function make it possible to connect to a station even if the node number is unknown. Callsigns are mapped to digits by using the following method: ABC=2, DEF=3, GHI=4, JKL=5, MNO=6, PQRS=7, TUV=8, WXYZ=9. That is the same mapping as on many phones. Letters are mapped to its corresponding digit and digits are of course mapped to their corresponding number. All other characters are mapped to digit 1.
+The "connect by callsign" feature make it possible to connect to a station even if the node number is unknown. Callsigns are mapped to digits by using the following method: ABC=2, DEF=3, GHI=4, JKL=5, MNO=6, PQRS=7, TUV=8, WXYZ=9. That is the same mapping as on many phones. Letters are mapped to its corresponding digit and digits are of course mapped to their corresponding number. All other characters are mapped to digit 1.
 
 image:500px-Mobile_phone_keyboard.svg.png[]
 
-A search command start with star ({star}) and then the callsign code is entered. So if you want to connect to SM0SVX-L you should enter "{star}76078915#". Since the codes are not unique a list of search hits will be presented to the user to choose from. If the entered code ends with star, a wildcard search will be performed. So if you want to search for all stations starting with SM0 you enter "{star}760{star}#".
+A search command start with six star (6{star}) and then the callsign code is entered. So if you want to connect to SM0SVX-L you should enter "{star}76078915#". Since the codes are not unique a list of search hits will be presented to the user to choose from. If the entered code ends with star, a wildcard search will be performed. So if you want to search for all stations starting with SM0 you enter "6{star}760{star}#".

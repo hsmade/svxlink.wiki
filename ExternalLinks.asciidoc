@@ -7,5 +7,5 @@ This page contain some SvxLink related links.
 
     * link:http://www.echolink.org/[EchoLink] - The original link:EchoLink[EchoLink] software
     * link:http://www.hacem.org/#svxlink[WB0RXX/Tim's SvxLink page] - Extra modules for SvxLink and schematics for a TRX interface
-    * link:http://cqinet.sourceforge.net/[CQiNet] - Home of the link:EchoLinux[EchoLinux] and Thebridge applications
+    * link:http://cqinet.sourceforge.net/[CQiNet] - Home of the echoLinux and theBridge applications
     * link:http://lea.hamradio.si/~s57nan/ham_radio/[S54S Transceiver to PC interface] - A fully isolated interface featuring a hardware DTMF decoder

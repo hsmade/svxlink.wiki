@@ -9,7 +9,7 @@ There are no binary packages for Arch Linux but it is quite easy to compile SvxL
 
 [listing]
 ....
-pacman -Sy subversion libsigc++ gsm tcl speex alsa-utils
+pacman -Sy libsigc++ gsm tcl speex alsa-utils
 ....
 
 If you need Qtel you also need the QT development libraries.

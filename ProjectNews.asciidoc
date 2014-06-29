@@ -3,6 +3,26 @@
 
 
 
+[[14May2011Version1105released]]
+== 14 May 2011: Version 11.05 released ==
+After over two years a new version of SvxLink have now been released. During the two years a lot of new features have been added and a lot of bugs have been fixed. The most important changes are:
+
+ * Support for the Alsa sound system has been added
+ * A better audio codec, Speex, is now used in link:EchoLink[EchoLink] connections between SvxLink nodes, improving the audio quality a lot
+ * A new module, link:PropagationMonitor[PropagationMonitor], will announce propagation alerts sent out from vhfdx.info or gooddx.net.
+ * Slightly improved logic linking: Now possible to link more than two logics together
+ * Some functions can now be controlled by selective calling tones in addition to DTMF
+ * A new module, link:SelCallEnc[SelCallEnc] can be used to send selective calling sequences by issuing a DTMF command
+ * link:RemoteTrx[RemoteTrx] now have a simple fallback repeater mode if the connection to the link:SvxLink[SvxLink] core is lost
+ * SvxLink Server configs are now stored in the /etc/svxlink directory
+ * New directory layout for event handler scripts and language packs
+ * External squelch indication can now be read from an evdev device
+ * Now possible to limit outgoing link:EchoLink[EchoLink] connections to certain callsigns
+ * New Qtel translations: Hungarian, Russian, Ukrainian and Japanese
+
+The complete ChangeLogs are available on the link:https://sourceforge.net/projects/svxlink/files/svxlink/11.05/[download page].
+
+
 [[26Apr2009Version090426released]]
 == 26 Apr 2009: Version 090426 released ==
 SvxLink Server now have a new DTMF decoder and also a new tone detector. The SpanDSP library is no longer required. The link:RemoteTrx[RemoteTrx] protocol have been improved with audio compression and authentication.

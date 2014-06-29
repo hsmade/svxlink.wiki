@@ -3,4 +3,4 @@
 
 [[ModuleHelp]]
 == link:ModuleHelp[ModuleHelp] ==
-The Help module is used to get help about the system as a whole and also help about each specific module.
+The Help module is used to get help about the system as a whole and also help about each specific module. After the module has been activated, usually using 0#, send the ID number of the module to get help about. Choosing to get help about the help module itself will give you some help about how to use SvxLink as a whole. As always, end each command with the number sign.

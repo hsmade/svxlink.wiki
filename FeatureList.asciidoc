@@ -63,3 +63,7 @@ These are the most important features of the Qtel application.
     * A bookmark system
     * Support for multiple languages (English, Swedish, German, Spanish and Italian at the moment)
     * VOX
+
+
+'''
+For Subversion users there is a link:SubversionFeatureList[SubversionFeatureList] which also contain the not yet released features.

@@ -2,7 +2,7 @@
 :hash: &#35;
 
 [[ModuleRelay]]
-===== link:ModuleRelay[ModuleRelay] =====
+== link:ModuleRelay[ModuleRelay] ==
 
 This Module is a contribution by EB5EKT/Elias:
 
