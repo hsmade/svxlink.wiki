@@ -9,7 +9,7 @@ There are a lot of ways in which you can contribute to the link:SvxLink[SvxLink]
 
 [[Contributingdocumentation]]
 === Contributing documentation ===
-To be written... :-)
+If you want to contribute documentation to this wiki, just ask on the svxlink-devel mailing list and I will add you to the editors group.
 
 
 [[Qtellanguagetranslation]]
