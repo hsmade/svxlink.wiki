@@ -5,7 +5,7 @@
 == Installation instructions for Ubuntu 12.04 (LTS) ==
 This instruction was written for the 12.04 release of SvxLink.
 
-There are no binary packages for Ubuntu but it is quite easy to compile SvxLink from source. First, install a couple of packages that SvxLink depend on. In a terminal, type the following commands.
+There are no link:binary[packages for Ubuntu#InstallBinUbuntu] but it is quite easy to compile SvxLink from source. First, install a couple of packages that SvxLink depend on. In a terminal, type the following commands.
 
 [listing]
 ....

@@ -36,7 +36,7 @@ All new features should be developed using the latest code from Subversion. Chec
 
 [listing]
 ....
-svn co https://svxlink.svn.sf.net/svnroot/svxlink/trunk/src svxlink
+svn co svn://svn.code.sf.net/p/svxlink/svn/trunk/src svxlink
 ....
 
 Have a look at the link:InstallationInstructions[InstallationInstructions] page for information on how to compile and install link:SvxLink[SvxLink] from source code. Start developing!

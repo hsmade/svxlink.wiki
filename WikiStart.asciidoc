@@ -11,7 +11,8 @@ EchoLink is an amateur radio invention (well actually it is just a modified veri
 
 SvxLink is developed mainly under Fedora but it's possible to get it working on other distributions as well. However, since SvxLink is a part of the official Fedora distribution it's easier to install it there.
 
- * link:FeatureList[Feature List]
+ * link:FeatureList[Feature list]
+ * link:ScreenShots[Screen shots]
 
 
 [[StartingPointsforlearninghowtouseTrac]]
