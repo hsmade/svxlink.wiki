@@ -23,7 +23,7 @@ Download and compile the source code and then install it:
 
 [listing]
 ....
-wget http://sourceforge.net/projects/svxlink/files/svxlink/13.03/svxlink-13.12.tar.gz
+wget http://sourceforge.net/projects/svxlink/files/svxlink/13.12/svxlink-13.12.tar.gz
 tar xvzf svxlink-13.12.tar.gz
 cd svxlink-13.12
 make

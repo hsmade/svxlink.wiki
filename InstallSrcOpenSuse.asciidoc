@@ -1,36 +1,36 @@
 :star: &#42;
 :hash: &#35;
 
-[[InstallationinstructionsforopenSUSE114]]
-== Installation instructions for openSUSE 11.4 ==
-This instruction was written for the 11.11 release of SvxLink.
+[[InstallationinstructionsforopenSUSE123]]
+== Installation instructions for openSUSE 12.3 ==
+This instruction was written for the 13.03 release of SvxLink.
 
 There are no official binary packages for openSUSE but it is quite easy to compile SvxLink from source. First, install a couple of packages that SvxLink depend on. In a terminal, type the following commands as user 'root' (or with sudo).
 
 [listing]
 ....
-zypper install make gcc gcc-c++ libsigc++12-devel libgsm-devel popt-devel libgcrypt-devel tcl-devel speex-devel alsa-devel alsa-utils
+zypper install make gcc gcc-c++ libsigc++2-devel libgsm-devel popt-devel libgcrypt-devel tcl-devel speex-devel alsa-devel alsa-utils
 ....
 
 If you need Qtel you also need the QT development libraries.
 
 [listing]
 ....
-zypper install qt4-devel
+zypper install libqt4-devel
 ....
 
 Download and compile the source code and then install it:
 
 [listing]
 ....
-wget http://sourceforge.net/projects/svxlink/files/svxlink/11.11/svxlink-11.11.tar.gz
-tar xvzf svxlink-11.11.tar.gz
-cd svxlink-11.11
+wget http://sourceforge.net/projects/svxlink/files/svxlink/13.03/svxlink-13.03.tar.gz
+tar xvzf svxlink-13.03.tar.gz
+cd svxlink-13.03
 make
 make install
 ....
 
-You also need to download and install the sound files (e.g. sounds-en_US-heather-11.11) as described in the link:InstallationInstructions#Installationfromsource[main installation instruction] if you want to run SvxLink Server.
+You also need to download and install the sound files (e.g. sounds-en_US-heather-13.03) as described in the link:InstallationInstructions#Installationfromsource[main installation instruction] if you want to run SvxLink Server.
 
 Now go back to the installation page and read the link:InstallationInstructions#Postinstallstuff[post install stuff chapter].
 

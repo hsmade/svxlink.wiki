@@ -3,6 +3,26 @@
 
 
 
+[[29Jul2013Version1307released]]
+== 29 Jul 2013: Version 13.07 released ==
+The biggest news in this release is support for link:EchoLink[EchoLink] proxy. While
+implementing that, the handling of server specifications were also improved
+so that multiple servers can be configured. These are tried if the currently
+used server is not possible to connect to.
+
+Other additions are support for PTT on GPIO and a transmitter shutdown DTMF
+command.
+
+Full ChangeLog and source download can be found here:
+
+     http://sourceforge.net/projects/svxlink/files/svxlink/13.07/
+
+Sound files can be found here but they have not changed since the 
+previous release. Only the name of the 8k file was changed.
+
+     http://sourceforge.net/projects/svxlink/files/sounds/13.07/
+
+
 [[06Jun2013Version1306released]]
 == 06 Jun 2013: Version 13.06 released ==
 One of the most notable changes in this release is that the internal sampling

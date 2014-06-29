@@ -29,7 +29,7 @@ Exactly the same result as the first example, even though some digits were detec
 
 There is a command timeout of 10 seconds. If no DTMF characters has been received for 10 seconds, the reception buffer will be cleared.
 
-The star key ({star}) is special. It triggers the node to identify itself. However, identification is only performed if the star is entered as the only DTMF character. If digits are received, before or after, it will be considered to be part of a command.
+The star key ({star}) is special. It triggers the node to identify itself. However, identification is only performed if the star is entered as the only DTMF character. If digits are received, before or after, it will be considered to be part of a command. A command prefixed with a star ({star}) will be executed in the idle context even if a module is activated. So, even if for example link:ModuleEchoLink[ModuleEchoLink] is activated you can still check if you have any voice mails by sending something like {star}3123#.
 
 The "D" key is used to activate a pre programmed macro or short cut. A macro is used to reduce the number of DTMF codes that have to be sent. For example if the macro 5 have been defined to connect to the {star}ECHOTEST{star} node only D5# have to be pressed instead of 2#9999#. It is the node sysop that defines the macros. Check with your local node sysop which macros are setup. If you connect to an link:EchoLink[EchoLink] node very often it can be nice to setup a macro for it. Ask your sysop to do that.
 
@@ -40,4 +40,6 @@ The system is built up of a core system that handles the transceiver interface. 
  * link:ModuleEchoLink[ModuleEchoLink] -- Establish link:EchoLink[EchoLink] connections
  * link:ModuleTclVoiceMail[ModuleTclVoiceMail] -- Send and receive voice mails from local node users
  * link:ModuleDtmfRepeater[ModuleDtmfRepeater] -- Retransmit received DTMF digits without interpretation
+ * link:ModulePropagationMonitor[ModulePropagationMonitor] -- Announce received propagation alerts from vhfdx.info and/or gooddx.net
+ * link:ModuleSelCallEnc[ModuleSelCallEnc] -- Send selective calling sequences using DTMF commands
 

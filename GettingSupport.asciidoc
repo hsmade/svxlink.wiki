@@ -14,7 +14,7 @@ There are a couple of reasons why only the mailing list should be used for suppo
 
 There is also another mailing list svxlink-announce@lists.sourceforge.net, which is even lower volume. Just a single mail per SvxLink release, which is not that often. If you join the svxlink-devel list there is no need to join the svxlink-announce list.
 
-To subscribe to the mailing lists go link:https://sourceforge.net/mail/?group_id=84813[here].
+To subscribe to the mailing lists go link:https://sourceforge.net/p/svxlink/mailman[here].
 
 
 [[Reportingbugs]]

@@ -5,31 +5,9 @@
 
 [[Installationfromprebuiltbinaries]]
 == Installation from prebuilt binaries ==
-SvxLink has been developed under Fedora Linux. It should be easy to install under Fedora since there are binary packages available. Also, since the development is done under Fedora SvxLink is most tested under that distribution.
+SvxLink has been developed under Fedora Linux. It should be easy to install under Fedora since there are binary packages available directly in the standard software repository.
 
-SvxLink have a few dependencies. Most of them should be installed by default on a normal Linux workstation. The Qtel application requires X/Qt but the SvxLink server is a pure console application. Other dependencies: libsigc{plus}{plus} (only version 1.2 will work), libgsm, libtcl, libpopt, libgcrypt and optionally libspeex.
-
-The SvxLink distribution contains a couple of RPM:s:
-
- *libasync*::
-
-    Required. Base library functions.
-
- *echolib*::
-
-    Required for link:EchoLink[EchoLink] support
-
- *svxlink-server*::
-
-    The SvxLink server application
-
- *qtel*::
-
-    The Qt link:EchoLink[EchoLink] Client application
-
- *xxx-devel packages*::
-
-    Development packages. Only needed if you are going to develop applications based on the libraries in the SvxLink project. 
+SvxLink have a few dependencies. Most of them should be installed by default on a normal Linux workstation. The Qtel application requires X/Qt but the SvxLink server is a pure console application. Other dependencies: libsigc{plus}{plus} (only version 1.2 will work), libgsm, libtcl, libpopt, libgcrypt, libasound and optionally libspeex.
 
 The only distribution that provides binary packages out of the box right now is Fedora. Hopefully more will follow.
 
@@ -40,26 +18,27 @@ Now continue below reading the <<Postinstallstuff,post install stuff chapter>>.
 
 [[Installationfromsource]]
 == Installation from source ==
-If you are not running one of the distributions that there are prebuilt binaries for, you will have to build the whole thing from source. You will still need to satisfy the dependencies specified above. That is link:http://ftp.gnome.org/pub/GNOME/sources/libsigc{plus}{plus}/1.2/[libsigc{plus}{plus} 1.2], link:http://kbs.cs.tu-berlin.de/~jutta/toast.html[gsm], link:http://rpm5.org/files/popt/[popt], link:http://www.gnupg.org/[libgcrypt] and link:http://www.speex.org/[speex]. You can probably find prebuilt binaries for these libs for your distribution. Otherwise you will just have to compile them as well.
+If you are not running one of the distributions that there are prebuilt binaries for, you will have to build the whole thing from source. You will still need to satisfy the dependencies specified above. That is link:http://ftp.gnome.org/pub/GNOME/sources/libsigc{plus}{plus}/1.2/[libsigc{plus}{plus} 1.2], link:http://kbs.cs.tu-berlin.de/~jutta/toast.html[gsm], link:http://rpm5.org/files/popt/[popt], link:http://www.gnupg.org/[libgcrypt], link:http://www.alsa-project.org/main/index.php/Download[libasound] and link:http://www.speex.org/[speex]. You can probably find prebuilt binaries for these libs for your distribution. Otherwise you will just have to compile them as well.
 
-To compile Qtel, the link:http://www.trolltech.com/[Qt widget toolkit] and the X window system are needed. There is a good chance that these will already be installed on your system. If Qt is not installed, find a prebuilt package or compile it from source. If the X window system is not installed, you are on your own...
+To compile Qtel, version 3 of the link:http://www.trolltech.com/[Qt widget toolkit] and the X window system are needed. There is a good chance that these will already be installed on your system. If Qt is not installed, find a prebuilt package or compile it from source. If the X window system is not installed, you are on your own...
 
-Now download the sources for SvxLink from the link:http://sourceforge.net/project/showfiles.php?group_id=84813&package_id=114319[SourceForge download area]. Find the svxlink-YYMMDD.tar.gz with the latest date. If you are going to run the svxlink-server, you will also need the link:https://sourceforge.net/project/showfiles.php?group_id=84813&package_id=114321[sounds-YYMMDD.tar.gz] with the matching date. Find a good spot to unpack and compile the source and cd into that directory. Then do the following (install must be done as user root):
+Now download the sources for SvxLink from the link:https://sourceforge.net/projects/svxlink/files/svxlink/[SourceForge download area]. Find the svxlink-YY.MM.tar.gz with the latest date. If you are going to run the svxlink-server, you will also need the link:https://sourceforge.net/projects/svxlink/files/sounds/[sounds-ll_LL-name-YY.MM.tar.gz] with the matching date and desired language code (en_US for English). "name" can for example be the name of the speech synthesizer that generated the sound files. Find a good spot to unpack and compile the source and cd into that directory. Your home directory will do fine for example. Then do the following (install must be done as user root):
 
 [listing]
 ....
-tar xvzf svxlink-YYMMDD.tar.gz
-cd svxlink-YYMMDD
+tar xvzf svxlink-YY.DD.tar.gz
+cd svxlink-YY.MM
 make
 make install
 ....
 
-If you are going to run the SvxLink server, unpack the sound files in a good location. A good location could for example be /usr/share/svxlink/. As user root, do the following:
+If you are going to run the SvxLink server, unpack the sound files at a good location. The default location for sound files are /usr/share/svxlink/sounds/. As user root, run the commands below. Adapt the commands to your needs by specifying the correct language code, name and version.
 
 [listing]
 ....
-cd /usr/share/svxlink
-tar xvzf /path-to-wherever-you-put-the-tar-file/sounds-YYMMDD.tar.gz
+cd /usr/share/svxlink/sounds
+tar xvzf /path-to-wherever-you-put-the-tar-file/sounds-ll_LL-name-YY.MM.tar.bz2
+ln -s ll_LL-name ll_LL
 ....
 
 Specific installation instructions for different distributions:
@@ -73,30 +52,6 @@ Now continue below reading the <<Postinstallstuff,post install stuff chapter>>.
 
 [[Postinstallstuff]]
 == Post install stuff ==
-*Note*: For Alsa based systems (like Fedora Core >= 2), the Alsa OSS emulation is used for sound I/O. There is a bug in the emulation layer which will make SvxLink/Qtel fail. To work around this bug, there is an environment variable called ASYNC_AUDIO_NOTRIGGER. This is by default set to 1 to activate the workaround since most modern Linux distributions now use Alsa by default. If you get into trouble with the audio output, try setting it to 0. For the SvxLink server that is done in /etc/sysconfig/svxlink if you are using the provided start script.
-
-For Qtel set it manually on the command line, in a start script or in the login script for your shell. The instructions below assume you are using bash (usually the default).
-
-[listing]
-....
-export ASYNC_AUDIO_NOTRIGGER=0
-qtel &
-....
-
-Or on one line:
-
-[listing]
-....
-ASYNC_AUDIO_NOTRIGGER=0 qtel &
-....
-
-The environment variable setting will be lost on logout so the export line is best put into the file ".bash_profile", which can be found in your home directory. 
-*Note*: If you are starting the gnome-terminal from a desktop enironment, the .bash_profile file is not sourced. Check the option "Run command as a login shell" to fix this.
-
-Note that setting this environment variable when it is not needed can make SvxLink/Qtel to stop working. Only set it if you have audio problems.
-
-*Note*: Make sure that no other audio applications are running at the same time as SvxLink/Qtel. If another application has opened the sound device, SvxLink/Qtel will hang until the device is closed by the other application. Especially, if you are having problems with SvxLink/Qtel hanging, check for sound servers like artsd and the like. However, this is less of a problem now when most distributions are using the Alsa sound layer.
-
 If you only are going to run Qtel, first read the Audio level adjustment chapter and then go directly to the Qtel User Docs.
 
 If you are going to run the svxlink server, read on.
@@ -108,38 +63,34 @@ To run the SvxLink server, some kind of hardware is needed to connect the comput
 
 WB0RXX/Tim has constructed an interface circuit that he use with his SvxLink system. The schematic can be found link:http://montevideocomputers.com/hacem.org/pdf/Svxlink_interface.pdf[here].
 
-Typical link:EchoLink[EchoLink] hardware might work with SvxLink as well. Have a look at the link:http://www.echolink.org/interfaces.htm[EchoLink interfaces page]. However, I have not tried any of these so there are no guarantees.
+Typical link:EchoLink[EchoLink] hardware may work with SvxLink as well. Have a look at the link:http://www.echolink.org/interfaces.htm[EchoLink interfaces page]. However, I have not tried any of these so there are no guarantees.
 Please tell me if you get any of the interfaces working or if they are not working.
 
 
 [[Audioleveladjustment]]
 == Audio level adjustment ==
-There are no audio level controls in SvxLink server nor Qtel. The levels must be adjusted with an external tool like aumix, kmix, alsamixer or whatever your favourite mixer is. Start one of the mixers and locate the controls to use for adjusting the levels. The output level is adjusted using the two sliders Pcm and Vol. The input level is adjusted using the Capture (sometimes called IGain) slider, not the Mic or Input (line-in) slider. The latter two are used to adjust the monitoring level of the two inputs. Set these two to zero. Select to use either the microphone or the line-in input. Set the Pcm, Vol and Mic/Input sliders half way up. Adjust the levels according to the instructions below.
+There are no audio level controls in SvxLink server nor Qtel. The levels must be adjusted with an external tool like aumix, kmix, alsamixer or whatever your favourite mixer is. I usually use the command line alsamixer application. Start one of the mixers and locate the controls to use for adjusting the levels. The output level is adjusted using the two sliders Pcm and Vol. The input level is adjusted using the Capture (sometimes called IGain) slider, not the Mic or Input (line-in) slider. The latter two are used to adjust the monitoring level of the two inputs. Set these two to zero. Select to use either the microphone or the line-in input. Set the Pcm, Vol and Mic/Input sliders half way up. Adjust the levels according to the instructions below.
 
 To adjust the levels in Qtel, start by connecting to the {star}ECHOTEST{star} server. This link:EchoLink[EchoLink] server will echo back everything you send to it. Right after the connection has been established, a greeting message will be played back. Adjust the speaker level to a comfortable level using the Pcm and Vol sliders. Press the PTT and say something and listen how it comes back. Adjust the Capture slider until you are satisfied.
 
-To adjust the levels for the SvxLink server, first set the PEAK_METER configuration variable to 1 in the receiver configuration section. Start the SvxLink server up and press {star}# on the keyboard. This will make the svxlink server identify itself. The # is only needed for the {star}-command when entering commands on the keyboard. When doing it from the radio, a {star} followed by a squelch close will trigger an identification. Do this a couple of times and adjust the Pcm and Vol sliders to the highest volume possible without distorsion.
+To adjust the levels for the SvxLink server, first set the PEAK_METER configuration variable to 1 in the receiver configuration section. Start the SvxLink server up and press {star}# on the keyboard. This will make the svxlink server identify itself. The # is only needed for the {star}-command when entering commands on the keyboard. When doing it from the radio, a {star} followed by a squelch close will trigger an identification. Do this a couple of times and adjust the Pcm and Vol sliders to the highest volume possible without distortion.
 
-To adjust the audio input level, start by opening the squelch on the receiver so that SvxLink just hear noise. Pull the audio input gain sliders up until you see messages about distorion printed on the console. Then lower the audio gain until no distorsion messages are printed. If you cannot make SvxLink print distorsion messages, the input level is too low. You should try to fix this on the analogue side but it is possible to use the PREAMP configuration variable in the receiver section to fix it.
+To adjust the audio input level, start by opening the squelch on the receiver so that SvxLink just hear noise. Pull the audio input gain sliders up until you see messages about distortion printed on the console. Then lower the audio gain until no distortion messages are printed. If you cannot make SvxLink print distortion messages, the input level is too low. You should try to fix this on the analogue side but it is possible to use the PREAMP configuration variable in the receiver section to fix it.
 
-Now, activate the parrot module by pressing 1# on the keyboard. Use another transmitter to make a short transmission. Listen to the recorded audio and make sure it sounds good. Now try to transmit some DTMF digits and see if the digits are detected. If not, try to adjust the input level up or down and try again. Try all 16 digits: 0-9, {star}, #, A, B ,C, D.
+Now, activate the parrot module by pressing 1# on the keyboard. Use another transmitter to make a short transmission. Listen to the recorded audio and make sure it sounds good. Ask someone else to listen to both your original transmission and the repeated transmission from link:SvxLink[SvxLink]. Ideally, the listener should hear no difference. Now try to transmit some DTMF digits and see if the digits are detected. If not, try to adjust the input level up or down and try again. Try all 16 digits: 0-9, {star}, #, A, B ,C, D. Digit A is often the hardest to detect.
 
 As a rule of thumb, try to not pull the sliders over 90%. Most sound cards will distort the signal if the level is set too high. Instead, use the PREAMP configuration variable if received audio is too low.
+
+*Note:* It is VERY important NOT to distort the input signal. This will significantly lower the performance of the signal processing code in SvxLink. You may experience that DTMF digits are not detected, CTCSS squelch is clipping etc.
 
 
 [[SvxLinkserverconfiguration]]
 == SvxLink server configuration ==
-During the svxlink-server package installation the /etc/svxlink.conf default configuration file is installed. Module configuration files are placed under /etc/svxlink.d. Edit the configuration files to your liking.
+The default configuration file for SvxLink is /etc/svxlink/svxlink.conf. Module configuration files are placed under /etc/svxlink/svxlink.d. Edit the configuration files to your liking.
 
-There is a voice greeting message sent to connecting echolink stations. This message should be replaced with a personal one. I have used the rec application that is included in the sox package to record the sounds. Lately I have started using audacity to record sound clips. Any tool capable of recording raw sound files using 8kHz sampling rate and 16 bit signed samples is ok to use. Another alternative is to record the sound files using your favorite tool and then convert them to the correct format using the sox application. The rec application should be used as shown below.
+There is a voice greeting message sent to connecting echolink stations. This message should be replaced with a personal one. I most often use the audacity application to record sound clips if in a graphical environment. If not, a utility like arecord can be used. Any tool capable of recording raw sound files using 8kHz sampling rate and 16 bit signed samples is ok to use. Another alternative is to record the sound files using your favorite tool and then convert them to the correct format using the sox application. A third way is to use a speech synthesizer to generate the sound clip. The default sound clips for SvxLink have been generated using the link:https://acapela-box.com/AcaBox/index.php[Acapela Box] online speech synthesizer. This is a commercial service though.
 
-[listing]
-....
-rec -r8000 -sw /usr/share/svxlink/sounds/EchoLink/greeting.raw
-play -r8000 -sw /usr/share/svxlink/sounds/EchoLink/greeting.raw
-....
-
-Further configuration information can be found in the manual page link:http://svxlink.sourceforge.net/man/man5/svxlink.conf.5.html[svxlink.conf]. There are also manual pages for the link:http://svxlink.sourceforge.net/man/man1/svxlink.1.html[svxlink application] and its modules (link:http://svxlink.sourceforge.net/man/man5/ModuleHelp.conf.5.html[ModuleHelp], link:http://svxlink.sourceforge.net/man/man5/ModuleParrot.conf.5.html[ModuleParrot], link:http://svxlink.sourceforge.net/man/man5/ModuleEchoLink.conf.5.html[ModuleEchoLink] and link:http://svxlink.sourceforge.net/man/man5/ModuleDtmfRepeater.conf.5.html[ModuleDtmfRepeater]).
+Further configuration information can be found in the manual page link:http://svxlink.sourceforge.net/man/man5/svxlink.conf.5.html[svxlink.conf]. There are also manual pages for the link:http://svxlink.sourceforge.net/man/man1/svxlink.1.html[svxlink application] and its modules (link:http://svxlink.sourceforge.net/man/man5/ModuleHelp.conf.5.html[ModuleHelp], link:http://svxlink.sourceforge.net/man/man5/ModuleParrot.conf.5.html[ModuleParrot], link:http://svxlink.sourceforge.net/man/man5/ModuleEchoLink.conf.5.html[ModuleEchoLink], link:http://svxlink.sourceforge.net/man/man5/ModuleTclVoiceMail.conf.5.html[ModuleTclVoiceMail], link:http://svxlink.sourceforge.net/man/man5/ModuleDtmfRepeater.conf.5.html[ModuleDtmfRepeater], link:http://svxlink.sourceforge.net/man/man5/ModulePropagationMonitor.conf.5.html[ModulePropagationMonitor]).
 
 To set up a remote receiver, have a look at the link:http://svxlink.sourceforge.net/man/man1/remotetrx.1.html[remotetrx] and the link:http://svxlink.sourceforge.net/man/man5/remotetrx.conf.5.html[remotetrx.conf] manual pages.
 
@@ -156,15 +107,15 @@ This chapter can be skipped on the first reading. Come back here to read this ch
 
 There are a lot of sounds that should be played as a response to an event in the SvxLink system. To make these sounds as configurable as possible there is a programmable event handling subsystem. The programming language chosen for this is link:http://www.tcl.tk/[TCL (Tool Command Language)]. For each event in SvxLink there is a corresponding TCL function that is called when the event occurs. In this function the normal action is to play a sound or a couple of sound clips. It is of course also possible to use the full power of TCL to make all sorts of things happen. For example execution of an external application, reading files with information (e.g. DX, weather data etc), time based events (e.g. only do this when the time is...).
 
-The TCL event scripts are located under /usr/share/svxlink/sounds. The main script is called events.tcl. When this script is loaded by the SvxLink server at startup, it looks in a subdirectory called events.d. Any file that ends in ".tcl" in this directory will be read and should contain a TCL script. If you have a look in this directory you will find files like: Logic.tcl (common events for logic cores), link:RepeaterLogic[RepeaterLogic].tcl (repeater logic events), link:SimplexLogic[SimplexLogic].tcl (simplex logic events), Module.tcl (common module events), Help.tcl (help module events), Parrot.tcl (parrot module events), link:EchoLink[EchoLink].tcl (echolink module events). There is a comment above each function that says what it does so have a look in these files and let your imagination flow.
+The main TCL script can be found at /usr/share/svxlink/events.tcl. When this script is loaded by the SvxLink server at startup, it looks in a subdirectory called events.d. Any file that ends in ".tcl" in this directory will be read and should contain a TCL script. If you have a look in this directory you will find files like: Logic.tcl (common events for logic cores), RepeaterLogic.tcl (repeater logic events), SimplexLogic.tcl (simplex logic events), Module.tcl (common module events), Help.tcl (help module events), Parrot.tcl (parrot module events), EchoLink.tcl (echolink module events). There is a comment above each function that says what it does so have a look in these files and let your imagination flow.
+
+You should not change these files directly but rather create a subdirectory under the events.d directory called "local". If you for example want to change something in the RepeaterLogic.tcl file, copy the RepeaterLogic.tcl file to the "local" directory. Then edit that file. All functions in this file will override functions in the original file. Remove all functions that you have NOT modified. Then the original version will be used and future updates will be less painful.
 
 There are a couple of functions that can be used within a TCL function to make things happen in the SvxLink core.
 
  *playFile* 'filename'::
 
-    Play the file pointed out by filename. The filename may be given with an absolute path or a path relative to the directory where the events.tcl script is at. The format of the file must be 16 bit signed samples 8kHz sampling rate. A wav-file can be converted to the correct format by using the "sox" application:
-
-    `sox filename.wav -r8000 -sw filename.wav`
+    Play the file pointed out by filename. The filename may be given with an absolute path or a path relative to the directory where the events.tcl script is at. Supported formats are "raw" (16 bit signed samples 8kHz sampling rate), "wav" (16 bit signed samples 8kHz sampling rate) or "gsm".
 
  *playTone* 'fq amplitude length'::
 
@@ -186,20 +137,32 @@ There are also a couple of convenience functions implemented in TCL:
 
  *playMsg* 'context name'::
 
-    This function also play a file. It actually use the playFile function to play the file. The path to the file to play is formed as follows: event.tcl directory/context/name.raw. If no matching sound clip is found in the directory specified by "context", the Default directory will be searched.
+    This function also play a file. It actually use the playFile function to play the file. The path to the file to play is formed as follows: event.tcl directory/sounds/language/context/name.\{raw,wav,gsm}. If no matching sound clip is found in the directory specified by "context", the Default directory will be searched.
+
+ *playSubcommands* 'context basename header'::
+
+    Play a range of subcommand description files. The file names must be on the format <basename><command number>link:ABCD{star}#[ABCD{star}#]. The last characters are optional. Each matching sound clip will be played in sub command number order, prefixed with the command number. context - The context to look for the sound files in (e.g Default, Parrot etc). basename - The common basename for the sound clips to find. header - A header sound clip to play first.
 
  *spellWord* 'word'::
 
     Spell the specified word using a phonetic alphabet.
 
+ *playTwoDigitNumber* 'number'::
+
+    Say the specified two digit number (00 - 99).
+
+ *playThreeDigitNumber* 'number'::
+
+    Say the specified three digit number (000 - 999).
+
+ *spellNumber* 'number'::
+
+    Spell the specified number digit for digit.
+
  *playNumber* 'number'::
 
-    Spell the specified number digit by digit.
-
- *playTwoDigitNumber* 'numbe'::
-
-    Play a number consisting of two digits from 00-99.
+    Say a number as intelligent as posible.
 
  *playTime* 'hour minute'::
 
-    Play the specified time. For example "playTime 13 35" will produce "One Thirtyfive PM".
+    Play the specified time. For example "playTime 13 35" will produce "One Thirtyfive PM", when using an English language pack and "tretton trettiofem" with a Swedish language pack.

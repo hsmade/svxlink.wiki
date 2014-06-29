@@ -93,3 +93,80 @@ The following guidelines should be followed or your write access may be revoked.
 
  * Don't check multiple changes in together that don't directly belong together. One may later want to remove something that was checked in earlier. That will be much harder if multiple unrelated changes are lumped in the same checkin.
 
+
+[[Subversionexamples]]
+==== Subversion examples ====
+Here are some examples for developers for how to use Subversion in the link:SvxLink[SvxLink] project.
+
+[[Checkingouttrunk]]
+===== Checking out trunk =====
+Checking out trunk is probably the first thing you want to do. The checkout can be done on the trunk level but it's often more practical to do it on the src level instead.
+[listing]
+....
+svn co https://svxlink.svn.sf.net/svnroot/svxlink/trunk/src svxlink
+....
+
+[[Creatingabranch]]
+===== Creating a branch =====
+Creating a branch is simple. There is no separate branch command in Subversion. Instead, the copy command is used. It's easiest if you are standing in an already checked out source tree, for example trunk. Then the full URL:s does not have to be written.
+[listing]
+....
+svn cp ^/trunk ^/branches/my_branch -m "Created new branch my_branch"
+....
+
+Choose a good branch name which describes the purpose for it.
+
+[[Checkingoutabranch]]
+===== Checking out a branch =====
+Checking out a branch is just as simple as checking out trunk.
+[listing]
+....
+svn co https://svxlink.svn.sf.net/svnroot/svxlink/branches/my_branch/src my_branch-svxlink
+....
+
+[[Merginglatestchangesfromtrunk]]
+===== Merging latest changes from trunk =====
+Merging trunk into branches should be done by the branch maintainer regularly so that trunk and the branch don't drift too far apart.
+
+Merging has been made much simpler in Subversion since version 1.5 when merge tracking was introduced. Before that, one had to manually keep track of which revisions had been merged previously. Now it's quite simple if you follow the guidelines below. Merging always have to be done in a clean source tree to not risk checking stuff in that has nothing to do with the merge. If your normal working copy is not clean, just check out a new clean copy.
+
+Start by making sure that the source tree is up to date.
+[listing]
+....
+svn up
+....
+Then make sure it's clean. Only the current revision should be printed.
+[listing]
+....
+svn st
+....
+Merge the latest changes from trunk.
+[listing]
+....
+svn merge ^/trunk/src
+....
+Now fix any conflicts that was encountered. Files that have status "C" have a conflict. The files that have conflicts can be found using the following command.
+[listing]
+....
+svn st | grep ^C
+....
+When a conflict has been fixed, Subversion must be told so.
+[listing]
+....
+svn resolved path/to/file.cpp
+....
+Now make sure everything looks good and that it compiles. Always check the diff so that nothing unintentional will be checked in.
+[listing]
+....
+svn diff
+....
+If you're in a graphical environment, the diff can be piped to a graphical diff application, for example "kompare".
+[listing]
+....
+svn diff | kompare -
+....
+If everything looks good you are now ready to check the merge in. The checkin message should contain the word "Merge" so that the merge points can be easily found in the log later. Also include the branch name. A good template look like this:
+[listing]
+....
+svn ci -m "Merged latest changes from ^/trunk/src into the my_branch branch"
+....

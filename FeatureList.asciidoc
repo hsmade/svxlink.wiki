@@ -53,11 +53,12 @@ These are the most important features of the SvxLink server application.
           * APRS node info announcement support
           * If two link:SvxLink[SvxLink] nodes connect, a better audio codec, Speex, is used instead of the GSM codec. This will provide much improved audio quality.
           * Possible to limit both incoming and outgoing connections to specified stations using regular expressions
+          * link:EchoLink[EchoLink] Proxy support
     * A voice mail module
           * Record voice mail for local users
     * A DTMF repeater module that retransmits received DTMF digits.
           * Control other DTMF controlled stations on the same frequency
-    * A propagation monitor module that read back propagation warnings from VHFDX or DX-Robot alert emails.
+    * A propagation monitor module that read back propagation warnings from DXMAPS (www.dxmaps.com) alert emails.
     * A selective calling encoder module that use DTMF commands to make link:SvxLink[SvxLink] send out selective calling sequences.
     * Possible to write new modules in the TCL scripting language
 
@@ -74,6 +75,7 @@ These are the most important features of the Qtel application.
     * Support for multiple languages (English, Swedish, German, Spanish, Ukranian, Russian, Hungarian, Japanese, French and Italian at the moment)
     * VOX
     * When connecting to a link:SvxLink[SvxLink] node through link:EchoLink[EchoLink], a better audio codec, Speex, is used. This provides a much improved audio quality.
+    * link:EchoLink[EchoLink] Proxy support
 
 
 '''

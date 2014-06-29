@@ -1,8 +1,8 @@
 :star: &#42;
 :hash: &#35;
 
-[[InstallationinstructionsforFedora11]]
-== Installation instructions for Fedora  11 ==
+[[InstallationinstructionsforFedora11through14]]
+== Installation instructions for Fedora 11 through 14 ==
 The SvxLink applications are available in the official Fedora repository from release 9 and up. To install SvxLink Server type:
 
 [listing]

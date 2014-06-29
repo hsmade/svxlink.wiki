@@ -7,3 +7,8 @@ This page contain a list of examples of how to configure link:SvxLink[SvxLink] t
 
  * link:LinkWithLocalMicAndSpeaker[LinkWithLocalMicAndSpeaker] -- A link with local sysop access to the radio using a microphone and a speaker.
  * link:Remotetrxudiotransfer[Remotetrx audio transfer] -- Simple audio transfer with remotetrx
+
+[[Tclscriptexamples]]
+=== Tcl script examples ===
+
+ * link:CwTclconfig[Howto use CW id] -- Example how to use CW identification

@@ -34,3 +34,8 @@ make install
 You also need to download and install the sound files (e.g. sounds-en_US-heather-13.03.tar.bz2) as described in the link:InstallationInstructions#Installationfromsource[main installation instruction] if you want to run SvxLink Server.
 
 Now go back to the installation page and read the link:InstallationInstructions#Postinstallstuff[post install stuff chapter].
+
+[[InstallationinstructionsforDebian6Squeeze]]
+== Installation instructions for Debian 6 (Squeeze) ==
+
+The instructions above will also work for Debian 6.

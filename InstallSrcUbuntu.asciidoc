@@ -24,13 +24,13 @@ Download and compile the source code and then install it:
 
 [listing]
 ....
-wget http://sourceforge.net/projects/svxlink/files/svxlink/13.04/svxlink-13.04.tar.gz
-tar xvzf svxlink-13.04.tar.gz
-cd svxlink-13.04
+wget http://sourceforge.net/projects/svxlink/files/svxlink/13.03/svxlink-13.03.tar.gz
+tar xvzf svxlink-13.03.tar.gz
+cd svxlink-13.03
 make
 sudo make install
 ....
 
-You also need to download and install the sound files (e.g. sounds-en_US-heather-13.04.tar.bz2) as described in the link:InstallationInstructions#Installationfromsource[main installation instruction] if you want to run SvxLink Server.
+You also need to download and install the sound files (e.g. sounds-en_US-heather-13.03.tar.bz2) as described in the link:InstallationInstructions#Installationfromsource[main installation instruction] if you want to run SvxLink Server.
 
 Now go back to the installation page and read the link:InstallationInstructions#Postinstallstuff[post install stuff chapter].
