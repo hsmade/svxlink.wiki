@@ -5,9 +5,9 @@
 
 [[Installationfromprebuiltbinaries]]
 == Installation from prebuilt binaries ==
-SvxLink has been developed under Fedora Linux. It should be easy to install under Fedora since there are binary packages available directly in the standard software repository.
+SvxLink has been developed under multiple Linux distributions so it should run fine on many distributions. In Fedora there is a package in the core distribution so it's very easy to install there. However, the package seem to be poorly maintained and is very old. In Ubuntu there is a PPA where link:SvxLink[SvxLink] can be installed from so using Ubuntu is probably the easiest way to get up and running with a newer release. Have a look below for detailed installation instructions for different linux distributions.
 
-SvxLink have a few dependencies. Most of them should be installed by default on a normal Linux workstation. The Qtel application requires X/Qt but the SvxLink server is a pure console application. Other dependencies: libsigc{plus}{plus}, libgsm, libtcl, libpopt, libgcrypt, libasound and optionally libspeex.
+SvxLink have a few dependencies. Most of them should be installed by default on a normal Linux workstation. The Qtel application requires X/Qt but the SvxLink server is a pure console application. Other dependencies: libsigc{plus}{plus}, libgsm, libtcl, libpopt, libgcrypt, libasound and optionally libspeex and libopus.
 
 The only distribution that provides binary packages out of the box right now is Fedora. For Ubuntu, a PPA is available on Launchpad.  Hopefully more distributions will offer binary packages in the future.
 
@@ -38,8 +38,8 @@ If you are going to run the SvxLink server, unpack the sound files at a good loc
 [listing]
 ....
 cd /usr/share/svxlink/sounds
-tar xvzf /path-to-wherever-you-put-the-tar-file/sounds-ll_LL-name-YY.MM.tar.bz2
-ln -s ll_LL-name ll_LL
+tar xvzf /path-to-wherever-you-put-the-tar-file/svxlink-sounds-ll_LL-name-16k-YY.MM.tar.bz2
+ln -s ll_LL-name-16k ll_LL
 ....
 
 Specific installation instructions for different distributions:

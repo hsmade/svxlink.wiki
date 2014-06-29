@@ -21,6 +21,7 @@ SvxLink is developed mainly under Fedora but it's possible to get it working on 
  * link:ExternalLinks[ExternalLinks] -- Some useful external links
  * link:SystemExamples[SystemExamples] -- Examples of different system setups that people out there are using
  * link:ConfigExamples[ConfigExamples] -- Examples of how to configure specific setups
+ * link:Contributing[Contributing] -- Have a look here if you want to contribute to the project
  * link:http://sourceforge.net/projects/svxlink/[SourceForge Summary] -- The SourceForge summary page
 
 
