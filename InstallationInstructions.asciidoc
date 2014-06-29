@@ -49,6 +49,11 @@ Specific installation instructions for different distributions:
     * link:InstallSrcOpenSuse[openSUSE]
     * link:InstallSrcArch[Arch Linux]
 
+Notes for specific hardware platforms:
+
+    * link:InstallSrcHwRpi[Raspberyy Pi]
+    * link:InstallSrcHwFutro[Futro (Geode)]
+
 Now continue below reading the <<Postinstallstuff,post install stuff chapter>>.
 
 

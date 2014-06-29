@@ -14,6 +14,7 @@ This page contain some SvxLink related links.
     * link:ModuleRelay[Relay Module ] - A Module to control relays via the LPT port by EB5EKT/Elias
     * link:http://www.dl8rds.de/index.php/A_SVXLink_Server_based_on_the_BeagleBoard[A SVXLink Server based on the BeagleBoard] - by DL8RDS
     * link:http://svxlink.de/[SvxLink.de] German link:SvxLink[SvxLink] pages - by Adi, DL1HRC
+    * link:http://f1smf.free.fr/articles.php?lng=fr&pg=20[F1SMF SvxLink installation] - link:SvxLink[SvxLink] installation by Pascal, written in french
 [[SvxLinksystems]]
 
 === link:SvxLink[SvxLink] systems ===

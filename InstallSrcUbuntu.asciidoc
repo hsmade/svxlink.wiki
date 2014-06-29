@@ -3,7 +3,7 @@
 
 [[InstallationinstructionsforUbuntu1204LTS]]
 == Installation instructions for Ubuntu 12.04 (LTS) ==
-This instruction was written for the 12.04 release of SvxLink.
+This instruction was written for the 13.03 release of SvxLink.
 
 There are link:InstallBinUbuntu#binary[packages for Ubuntu] but it is quite easy to compile SvxLink from source. First, install a couple of packages that SvxLink depend on. In a terminal, type the following commands.
 

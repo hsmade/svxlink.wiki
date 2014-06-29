@@ -9,9 +9,16 @@ The project also includes an link:EchoLink[EchoLink] client GUI application (Qte
 
 SvxLink is developed mainly under Fedora but it's possible to get it working on other distributions as well. However, since SvxLink is a part of the official Fedora distribution it's easier to install it there.
 
- * link:FeatureList[Feature list]
- * link:ScreenShots[Screen shots]
- * link:QtelUserDocs[Qtel User Docs]
+ * link:FeatureList[FeatureList] -- A compact listing of the most important SvxLink features
+ * link:ProjectNews[ProjectNews] -- What's new
+ * link:ScreenShots[ScreenShots] -- Some project screen shots
+ * link:QtelUserDocs[QtelUserDocs] -- Usage documentation for the Qtel application
+ * link:SvxLinkServerUserDocs[SvxLinkServerUserDocs] -- Usage documentation for the SvxLink Server
+ * link:DeveloperDocumentation[DeveloperDocumentation] -- Information for developers
+ * link:http://sourceforge.net/project/showfiles.php?group_id=84813[Software Downloads] -- The SourceForge download page for SvxLink
+ * link:GettingSupport[GettingSupport] -- How to get support, report bus and submit feature requests
+ * link:ExternalLinks[ExternalLinks] -- Some useful external links
+ * link:http://sourceforge.net/projects/svxlink/[SourceForge Summary] -- The SourceForge summary page
 
 
 [[StartingPointsforlearninghowtouseTrac]]
