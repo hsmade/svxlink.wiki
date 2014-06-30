@@ -1,8 +1,8 @@
 :star: &#42;
 :hash: &#35;
 
-[[WelcometotheTracpagesforSvxLink]]
-== Welcome to the Trac pages for SvxLink ==
+[[WelcometotheWikipagesforSvxLink]]
+== Welcome to the Wiki pages for SvxLink ==
 The SvxLink project is developing a flexible, general purpose voice services system for ham radio use. The SvxLink Server consists of a core that handles the connection to the transceiver. The core can be configured to act as a repeater controller or to operate on a simplex channel. The voice services are loaded into the core as plugins, or modules as they are called in SvxLink. Some examples of existing voice services are: Help - a help system, Parrot - a module that plays back everything you say, link:EchoLink[EchoLink] - connect to other link:EchoLink[EchoLink] stations and TclVoiceMail - a simple voice mail system. Have a look at the feature list to get a quick overview of what the SvxLink project is all about.
 
 The project also includes an link:EchoLink[EchoLink] client GUI application (Qtel). Qtel is only an link:EchoLink[EchoLink] client program. It does not have the sysop mode. That is, it cannot be connected to a transceiver and act as a link. For the latter, use the SvxLink Server.
@@ -23,16 +23,3 @@ SvxLink is developed mainly under Fedora but it's possible to get it working on 
  * link:ConfigExamples[ConfigExamples] -- Examples of how to configure specific setups
  * link:Contributing[Contributing] -- Have a look here if you want to contribute to the project
  * link:http://sourceforge.net/projects/svxlink/[SourceForge Summary] -- The SourceForge summary page
-
-
-[[StartingPointsforlearninghowtouseTrac]]
-=== Starting Points for learning how to use Trac ===
-The Trac system have, among other things, a Wiki engine that can be used by anyone to write documentation for SvxLink. To get access to write in the Wiki you first need to register a SourceForge account. Then send an e-mail to the svxlink-devel mailing list to ask for addition to the wiki_editors group. Learn more of how to use Trac by following the links below.
-
- * link:TracGuide[TracGuide] --  Built-in Documentation
- * link:http://trac.edgewall.org/[The Trac project] -- Trac Open Source Project
- * link:http://trac.edgewall.org/wiki/TracFaq[Trac FAQ] -- Frequently Asked Questions
- * link:TracSupport[TracSupport] --  Trac Support
-
-For a complete list of local wiki pages, see link:TitleIndex[TitleIndex].
-
