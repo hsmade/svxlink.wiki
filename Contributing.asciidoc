@@ -161,7 +161,7 @@ The following guidelines should be followed or your write access may be revoked.
 
  * You are responsible for keeping your branches in sync with trunk. This is to make later merging easier and of course so that you get the latest features into the branches. It's pretty easy to do as well unless lots of changes conflict. Then it can be a bit of a pain. This should not be a big problem unless we start to have a lot of overlapping features being developed at the same time. Just do a "svn merge ^/trunk" now and then. You may need to modify that path, depending on how you checked out the svxlink source tree (e.g. svn merge ^/trunk/src).
 
- * All checkins should have a meaningful comment. This is very important. The checkin comment will be shown on the link:timeline:now["Trac Timeline"] so it serves as information to other users of what is going on. It is also very important to have a good comment if one want to go back to check when something specific was changed. Maybe a bug was introduced at some point. It will be easier to find if a good comment is used.
+ * All checkins should have a meaningful comment. This is very important. The checkin comment will be shown on the link:https://github.com/sm0svx/svxlink/commits/master["GitHub Commits"] page so it serves as information to other users of what is going on. It is also very important to have a good comment if one want to go back to check when something specific was changed. Maybe a bug was introduced at some point. It will be easier to find if a good comment is used.
 
  * Try to check stuff in together that belong together in one go. Don't check it in file by file.
 

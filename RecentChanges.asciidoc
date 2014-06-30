@@ -1,6 +1,0 @@
-:star: &#42;
-:hash: &#35;
-
-* link:TitleIndex[Index by Title] * | * Index by Date *
-
-
