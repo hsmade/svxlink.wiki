@@ -16,4 +16,4 @@ Library documentation:
 
 Protocol documentation:
 
- * link:doc/echolink_proxy_protocol.html[Documentation for the EchoLink Proxy Protocol]
+ * link:http://svxlink.org/doc/echolink_proxy_protocol.html[Documentation for the EchoLink Proxy Protocol]
