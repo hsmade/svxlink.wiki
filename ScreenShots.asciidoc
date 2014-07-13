@@ -7,19 +7,19 @@ These are some screen shots for applications in the SvxLink project.
 
 
 '''
-image:source:/trunk/www/images/qtel-mainwindow.png[] +
+image:qtel-mainwindow.png[Qtel Main Window] +
 
 Qtel Main Window
 
 
 '''
-image:source:/trunk/www/images/qtel-settings.png[] +
+image:qtel-settings.png[Qtel Setting Dialog] +
 
 Qtel Settings Dialog
 
 
 '''
-image:source:/trunk/www/images/qtel-comdialog.png[] +
+image:qtel-comdialog.png[Qtel Communications Dialog] +
 
 Qtel Communications Dialog
 
