@@ -79,4 +79,4 @@ These are the most important features of the Qtel application.
 
 
 '''
-For Subversion users there is a link:SubversionFeatureList[SubversionFeatureList] which also contain the not yet released features.
+For users of the latest development version there is a link:DevFeatureList[DevFeatureList] which also contain the not yet released features.
