@@ -3,23 +3,44 @@
 
 [[Linkwithlocalmicrophoneandspeaker]]
 == Link with local microphone and speaker ==
-So, you have setup a shiny new link:SvxLink[SvxLink] node on a simplex frequency and everything is working fine. What if you want to have a local QSO?  The transceiver is connected to the node. What to do?  You could just pick up the rig mike, if it even have one, and use it like that. The problem with this is that link:SvxLink[SvxLink] is not aware that you are using the transceiver so it may interfere with your QSO. You could turn the software off or pull the interface cable whenever having a local QSO but that's annoying and also disables the link.
+So, you have setup a shiny new link:SvxLink[SvxLink] node on a simplex
+frequency and everything is working fine. What if you want to have a local QSO?
+The transceiver is connected to the node. What to do?  You could just pick up
+the rig mike, if it even have one, and use it like that. The problem with this
+is that link:SvxLink[SvxLink] is not aware that you are using the transceiver
+so it may interfere with your QSO. You could turn the software off or pull the
+interface cable whenever having a local QSO but that's annoying and also
+disables the link.
 
-An even bigger problem arises if you want to simultaneously have a QSO with a local station and a connected link:EchoLink[EchoLink] station at the same time. If speaking directly into the rig mike all local stations will hear you but stations connected through link:EchoLink[EchoLink] will not. If using a hand held to send into your link you will be heard on link:EchoLink[EchoLink] but all local stations will probably not hear you.
+An even bigger problem arises if you want to simultaneously have a QSO with a
+local station and a connected link:EchoLink[EchoLink] station at the same time.
+If speaking directly into the rig mike all local stations will hear you but
+stations connected through link:EchoLink[EchoLink] will not. If using a hand
+held to send into your link you will be heard on link:EchoLink[EchoLink] but
+all local stations will probably not hear you.
 
-The solution is to configure two logics. One for the normal link and one for your personal use. Connect a speaker and a mike to the audio channels not used by the transceiver. You could use a separate sound card or the unused left or right channel of the existing sound card. The PTT switch can for example be connected between the DCD and GND pins in the serial port.
+The solution is to configure two logics. One for the normal link and one for
+your personal use. Connect a speaker and a mike to the audio channels not used
+by the transceiver. You could use a separate sound card or the unused left or
+right channel of the existing sound card. The PTT switch can for example be
+connected between the DCD and GND pins in the serial port.
 
-*Note*: There currently is a caveat with this configuration. There is no way to activate a link on link:SvxLink[SvxLink] startup so the link have to be activated manually after each restart. The logic linking code should be rewritten to handle both multiple links and links that  should always be active. It's on the TODO-list...
-
-Now for the configuration. I assume you already have a link:SimplexLogic[SimplexLogic] link setup and working so I'll only show what's needed to be added. To start with you need two logics to be loaded. If you are running link:SvxLink[SvxLink] in a console and want to activate the link from there, make sure the MicSpkrLogic is the first one listed.
+Now for the configuration. I assume you already have a
+link:SimplexLogic[SimplexLogic] link setup and working so I'll only show what's
+needed to be added. To start with, you need two logics to be loaded. If you are
+running link:SvxLink[SvxLink] in a console and want to activate the link from
+there, make sure the MicSpkrLogic is the first one listed.
 
 [listing]
 ....
 [GLOBAL]
 LOGICS=MicSpkrLogic,SimplexLogic
+LINKS=MicSpkrLink
 ....
 
-Now for the actual logic configuration. We want as few features as possible enabled here. Especially identification is annoying to have enabled. We don't need any modules either.
+Now for the actual logic configuration. We want as few features as possible
+enabled here. Especially identification is annoying to have enabled. We don't
+need any modules either.
 
 [listing]
 ....
@@ -29,7 +50,6 @@ RX=RxMike
 TX=TxSpkr
 CALLSIGN=SM0SVX
 EVENT_HANDLER=/usr/share/svxlink/sounds/events.tcl
-LINKS=MicSpkrLink
 ....
 
 A section is needed to define the link between the two logics:
@@ -37,19 +57,18 @@ A section is needed to define the link between the two logics:
 [listing]
 ....
 [MicSpkrLink]
-LOGIC1=SimplexLogic
-LOGIC2=MicSpkrLogic
-COMMAND=99
-NAME=SM0SVX
+CONNECT_LOGICS=SimplexLogic,MicSpkrLogic:99
+DEFAULT_ACTIVE=1
 ....
 
-Now for the "RX" definition. We use serial "squelch" here since we connected the PTT switch to the DCD line.
+Now for the "RX" definition. We use serial "squelch" here since we connected
+the PTT switch to the DCD line.
 
 [listing]
 ....
 [RxMike]
 TYPE=Local
-AUDIO_DEV=/dev/dsp
+AUDIO_DEV=alsa:plughw:0
 AUDIO_CHANNEL=1
 SQL_DET=SERIAL
 SERIAL_PORT=/dev/ttyS0
@@ -66,17 +85,13 @@ TYPE=Local
 AUDIO_DEV=/dev/dsp
 AUDIO_CHANNEL=1
 PTT_PORT=NONE
-PTT_PIN=!DTRRTS
 ....
 
-Since you have defined a new logic core, a corresponding TCL event handler need to be added as well. In the default installation the event handler files are located in `/usr/share/svxlink/sounds/events.d/`. Copy `SimplexLogic.tcl` to `MicSpkrLogic.tcl`. Edit `MicSpkrLogic.tcl` and change "namespace eval SimplexLogic" to "namespace eval MicSpkrLogic".
+Since you have defined a new logic core, a corresponding TCL event handler need
+to be added as well. In the default installation the event handler files are
+located in `/usr/share/svxlink/sounds/events.d/`. Copy `SimplexLogic.tcl` to
+`MicSpkrLogic.tcl`. Edit `MicSpkrLogic.tcl` and change "namespace eval
+SimplexLogic" to "namespace eval MicSpkrLogic".
 
-Now you should be able to activate the link when running link:SvxLink[SvxLink] in a console by typing "991#". Deactivate it using "990#". If you are running link:SvxLink[SvxLink] as a daemon the only option is to activate the link using DTMF commands through the link. To be able to do that the following configuration must be added to the link:SimplexLogic[SimplexLogic] section.
-
-[listing]
-....
-[SimplexLogic]
-LINKS=MicSpkrLink
-....
-
-Now you should be able to activate it via the radio by sending DTMF "991#".
+After restarting SvxLink, the link between the logics should activate
+automatically. Deactivate the link in a console by typing "990#". Activate it again using "991#".
