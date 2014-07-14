@@ -1,0 +1,6 @@
+== Installation on Gentoo Linux using emerge ==
+To be written...
+
+Roughly:
+
+  emerge svxlink
