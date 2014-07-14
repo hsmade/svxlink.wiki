@@ -1,2 +1,13 @@
 link:Home[] +
+link:FeatureList[] +
+link:ProjectNews[] +
+link:ScreenShots[] +
+link:InstallationInstructions[] +
+link:QtelUserDocs[] +
+link:SvxLinkServerUserDocs[] +
+link:DeveloperDocumentation[] +
+link:GettingSupport[] +
+link:ExternalLinks[] +
+link:SystemExamples[] +
+link:ConfigExamples[] +
 link:Contributing[] +
