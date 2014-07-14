@@ -1,13 +1,13 @@
 link:Home[] +
-link:FeatureList[] +
-link:ProjectNews[] +
-link:ScreenShots[] +
-link:InstallationInstructions[] +
-link:QtelUserDocs[] +
-link:SvxLinkServerUserDocs[] +
-link:DeveloperDocumentation[] +
-link:GettingSupport[] +
-link:ExternalLinks[] +
-link:SystemExamples[] +
-link:ConfigExamples[] +
+link:FeatureList[Feature List] +
+link:ProjectNews[Project News] +
+link:ScreenShots[Schreenshots] +
+link:InstallationInstructions[Installation Instructions] +
+link:QtelUserDocs[Qtel User Docs] +
+link:SvxLinkServerUserDocs[SvxLink Server User Docs] +
+link:DeveloperDocumentation[Developer Documentation] +
+link:GettingSupport[Getting Support] +
+link:ExternalLinks[External Links] +
+link:SystemExamples[System Examples] +
+link:ConfigExamples[Config Examples] +
 link:Contributing[] +
