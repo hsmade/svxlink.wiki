@@ -21,13 +21,14 @@ This page contain some SvxLink related links.
   SVXLink Server based on the BeagleBoard] - by DL8RDS
 * http://svxlink.de/[SvxLink.de] German link:SvxLink[SvxLink] pages - by Adi,
   DL1HRC
+
 //* http://f1smf.free.fr/articles.php?lng=fr&pg=20[F1SMF SvxLink installation] -
 //  link:SvxLink[SvxLink] installation by Pascal, written in french
 
 [[SvxLinksystems]]
 === SvxLink systems ===
 
-* http://www.pgo.chiba.jp/SvxLink/?SvxLink+User+List+all+over+the+world.[
+* link:http://www.pgo.chiba.jp/SvxLink/?SvxLink+User+List+all+over+the+world.[
   SvxLinkUsers in the world] - by JH1PGO
 * http://sk3w.se/?page_id=87[SK3GW Repeater] - Repeater in Gävle, Sweden
 
