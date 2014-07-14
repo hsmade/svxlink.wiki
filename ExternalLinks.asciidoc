@@ -5,20 +5,29 @@
 == External Links ==
 This page contain some SvxLink related links.
 
-    * link:http://www.echolink.org/[EchoLink] - The original link:EchoLink[EchoLink] software
-    * link:http://www.hacem.org/#svxlink[WB0RXX/Tim's SvxLink page] - Extra modules for SvxLink and schematics for a TRX interface
-    * link:http://cqinet.sourceforge.net/[CQiNet] - Home of the echoLinux and theBridge applications
-    * link:http://lea.hamradio.si/~s57nan/ham_radio/[S54S Transceiver to PC interface] - A fully isolated interface featuring a hardware DTMF decoder
-    * link:http://warg.org.au/wordpress/?page_id=159[PuppyLink] - A remastered Puppy Linux including link:SvxLink[SvxLink]
-    * link:http://www.pgo.sytes.net/SvxLink/?SvxLink[SvxLink in Japan] - Information regarding Puppy Linux, and fresh packages.
-    * link:ModuleRelay[Relay Module ] - A Module to control relays via the LPT port by EB5EKT/Elias
-    * link:http://www.dl8rds.de/index.php/A_SVXLink_Server_based_on_the_BeagleBoard[A SVXLink Server based on the BeagleBoard] - by DL8RDS
-    * link:http://svxlink.de/[SvxLink.de] German link:SvxLink[SvxLink] pages - by Adi, DL1HRC
-    * link:http://f1smf.free.fr/articles.php?lng=fr&pg=20[F1SMF SvxLink installation] - link:SvxLink[SvxLink] installation by Pascal, written in french
+* http://www.echolink.org/[EchoLink] - The original link:EchoLink[EchoLink]
+  software
+* http://www.hacem.org/svxlink.html[WB0RXX/Tim's SvxLink page] - Extra modules
+  for SvxLink and schematics for a TRX interface
+* http://cqinet.sourceforge.net/[CQiNet] - Home of the echoLinux and theBridge
+  applications
+* http://lea.hamradio.si/~s57nan/ham_radio/[S54S Transceiver to PC interface] -
+  A fully isolated interface featuring a hardware DTMF decoder
+* http://www.pgo.chiba.jp/SvxLink/?SvxLink[SvxLink in Japan] - Information
+  regarding Puppy Linux, and fresh packages.
+* link:ModuleRelay[Relay Module] - A Module to control relays via the LPT port
+  by EB5EKT/Elias
+* http://www.dl8rds.de/index.php/A_SVXLink_Server_based_on_the_BeagleBoard[A
+  SVXLink Server based on the BeagleBoard] - by DL8RDS
+* http://svxlink.de/[SvxLink.de] German link:SvxLink[SvxLink] pages - by Adi,
+  DL1HRC
+//* http://f1smf.free.fr/articles.php?lng=fr&pg=20[F1SMF SvxLink installation] -
+//  link:SvxLink[SvxLink] installation by Pascal, written in french
+
 [[SvxLinksystems]]
+=== SvxLink systems ===
 
-=== link:SvxLink[SvxLink] systems ===
-
-    * link:http://www.pgo.sytes.net/SvxLink/?SvxLink%20User%20List%20all%20over%20the%20world.[SvxLinkUsers in the world] - by JH1PGO
-    * link:http://sk3w.se/?page_id=87[SK3GW Repeater] - Repeater in Gävle, Sweden
+* http://www.pgo.chiba.jp/SvxLink/?SvxLink+User+List+all+over+the+world.[
+  SvxLinkUsers in the world] - by JH1PGO
+* http://sk3w.se/?page_id=87[SK3GW Repeater] - Repeater in Gävle, Sweden
 
