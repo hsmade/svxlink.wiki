@@ -3,17 +3,26 @@
 
 [[DeveloperDocumentation]]
 == Developer Documentation ==
-This page contains some more technical information about the SvxLink project and its associated libraries.
+This page contains some more technical information about the SvxLink project
+and its associated libraries.
 
-The link:EchoLink[EchoLink] protocols are implemented in the link:EchoLib[EchoLib] library (libecholib). It is a C{plus}{plus} library that was written at the same time as the Qtel GUI. The goal is to make link:EchoLib[EchoLib] platform independent and easy to use. The API is fairly well documented. link:EchoLib[EchoLib] can be used to write both GUI application (in Qt) and server applications with no Qt dependency.
+The link:EchoLink[EchoLink] protocols are implemented in the
+link:EchoLib[EchoLib] library (libecholib). It is a C{plus}{plus} library that
+was written at the same time as the Qtel GUI. The goal is to make
+link:EchoLib[EchoLib] platform independent and easy to use. The API is fairly
+well documented. link:EchoLib[EchoLib] can be used to write both GUI
+application (in Qt) and server applications with no Qt dependency.
 
-The link:EchoLib[EchoLib] library use the Async library as its application framework. This is a library that also was written during the development of Qtel. For more information about this library, check out the documentation below.
+The link:EchoLib[EchoLib] library use the Async library as its application
+framework. This is a library that also was written during the development of
+Qtel. For more information about this library, check out the documentation
+below.
 
 Library documentation:
 
- * link:http://sm0svx.github.io/svxlink/doxygen/async/index.html[Documentation for the Async library]
- * link:http://sm0svx.github.io/svxlink/doxygen/echolib/index.html[Documentation for the EchoLib library]
+* http://svxlink.org/doxygen/async/index.html[Documentation for the Async library]
+* http://svxlink.org/doxygen/echolib/index.html[Documentation for the EchoLib library]
 
 Protocol documentation:
 
- * link:http://svxlink.org/doc/echolink_proxy_protocol.html[Documentation for the EchoLink Proxy Protocol]
+* http://svxlink.org/doc/echolink_proxy_protocol.html[Documentation for the EchoLink Proxy Protocol]
