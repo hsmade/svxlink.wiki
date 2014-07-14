@@ -3,11 +3,21 @@
 
 [[WelcometotheWikipagesforSvxLink]]
 == Welcome to the Wiki pages for SvxLink ==
-The SvxLink project is developing a flexible, general purpose voice services system for ham radio use. The SvxLink Server consists of a core that handles the connection to the transceiver. The core can be configured to act as a repeater controller or to operate on a simplex channel. The voice services are loaded into the core as plugins, or modules as they are called in SvxLink. Some examples of existing voice services are: Help - a help system, Parrot - a module that plays back everything you say, link:EchoLink[EchoLink] - connect to other link:EchoLink[EchoLink] stations and TclVoiceMail - a simple voice mail system. Have a look at the feature list to get a quick overview of what the SvxLink project is all about.
+The SvxLink project is developing a flexible, general purpose voice services
+system for ham radio use. The SvxLink Server consists of a core that handles
+the connection to the transceiver. The core can be configured to act as a
+repeater controller or to operate on a simplex channel. The voice services are
+loaded into the core as plugins, or modules as they are called in SvxLink. Some
+examples of existing voice services are: Help - a help system, Parrot - a
+module that plays back everything you say, link:EchoLink[EchoLink] - connect to
+other link:EchoLink[EchoLink] stations and TclVoiceMail - a simple voice mail
+system. Have a look at the feature list to get a quick overview of what the
+SvxLink project is all about.
 
-The project also includes an link:EchoLink[EchoLink] client GUI application (Qtel). Qtel is only an link:EchoLink[EchoLink] client program. It does not have the sysop mode. That is, it cannot be connected to a transceiver and act as a link. For the latter, use the SvxLink Server.
-
-SvxLink is developed mainly under Fedora but it's possible to get it working on other distributions as well. However, since SvxLink is a part of the official Fedora distribution it's easier to install it there.
+The project also includes an link:EchoLink[EchoLink] client GUI application
+(Qtel). Qtel is only an link:EchoLink[EchoLink] client program. It does not
+have the sysop mode. That is, it cannot be connected to a transceiver and act
+as a link. For the latter, use the SvxLink Server.
 
  * link:FeatureList[FeatureList] -- A compact listing of the most important SvxLink features
  * link:ProjectNews[ProjectNews] -- What's new
@@ -16,10 +26,10 @@ SvxLink is developed mainly under Fedora but it's possible to get it working on 
  * link:QtelUserDocs[QtelUserDocs] -- Usage documentation for the Qtel application
  * link:SvxLinkServerUserDocs[SvxLinkServerUserDocs] -- Usage documentation for the SvxLink Server
  * link:DeveloperDocumentation[DeveloperDocumentation] -- Information for developers
- * link:http://sourceforge.net/project/showfiles.php?group_id=84813[Software Downloads] -- The SourceForge download page for SvxLink
  * link:GettingSupport[GettingSupport] -- How to get support, report bugs and submit feature requests
  * link:ExternalLinks[ExternalLinks] -- Some useful external links
  * link:SystemExamples[SystemExamples] -- Examples of different system setups that people out there are using
  * link:ConfigExamples[ConfigExamples] -- Examples of how to configure specific setups
  * link:Contributing[Contributing] -- Have a look here if you want to contribute to the project
+ * https://sourceforge.net/projects/svxlink/files/sounds/[Soundclip Downloads] -- The SourceForge download page for SvxLink Server soundclips
  * link:http://sourceforge.net/projects/svxlink/[SourceForge Summary] -- The SourceForge summary page
