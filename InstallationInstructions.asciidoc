@@ -47,23 +47,30 @@ are on your own...
 Now download the link:https://github.com/sm0svx/svxlink/releases/latest[latest
 sources] for SvxLink. If you are going to run the svxlink-server, you will also
 need the
-link:https://sourceforge.net/projects/svxlink/files/sounds/[sounds-ll_LL-name-YY.MM.tar.gz]
+link:https://github.com/sm0svx/svxlink-sounds-en_US-heather/releases[sounds-ll_LL-name-ss-YY.MM.tar.gz]
 with the matching date and desired language code (en_US for English). "name"
 can for example be the name of the speech synthesizer that generated the sound
-files. Find a good spot to unpack and compile the source and cd into that
+files. "ss" is the sampling rate. 16k is the normal sampling rate to use in
+SvxLink. Find a good spot to unpack and compile the source and cd into that
 directory. Your home directory will do fine for example. Then do the following
-(install must be done as user root):
+(install must be done as user root but the rest should be done as an ordinary
+user). The example below will install the SvxLink files in /usr, /etc and /var.
 
 [listing]
 ....
 tar xvzf svxlink-YY.MM.tar.gz
-cd svxlink-YY.MM
+cd svxlink-YY.MM/src
+mkdir build
+cd build
+cmake -DCMAKE_INSTALL_PREFIX=/usr -DSYSCONF_INSTALL_DIR=/etc \
+      -DLOCAL_STATE_DIR=/var..
 make
+make doc
 make install
 ....
 
 If you are going to run the SvxLink server, unpack the sound files at a good
-location. The default location for sound files are /usr/share/svxlink/sounds/.
+location. The normal location for sound files is /usr/share/svxlink/sounds/.
 As user root, run the commands below. Adapt the commands to your needs by
 specifying the correct language code, name and version.
 
