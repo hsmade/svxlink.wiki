@@ -249,6 +249,7 @@ $ cd svxlink
 
 The new clone will be associated with your fork on GitHub. This is called the
 origin. We will also need to associate it with the original SvxLink repository.
+That is called the upstream repository.
 
 ----
 git remote add upstream https://github.com/sm0svx/svxlink.git
@@ -363,8 +364,9 @@ $ git commit
 Now this is only committed locally. Nothing has been sent to GitHub yet. This
 is good since it's possible to use the full power of Git even if no network
 is available. Also it's possible to discard the whole branch if it did not
-turn out to be useful and no trance will be left of it. A tip is to commit
-often to avoid large diffs.
+turn out to be useful and no trance will be left of it. It's also possible to
+undo/change the commit if something went wrong with a specific commit.
+A tip is to commit often to avoid large diffs.
 
 To publish this branch on GitHub, use the following command the first time:
 
@@ -392,6 +394,11 @@ Total 3 (delta 0), reused 0 (delta 0)
 To git@github.com:USERNAME/svxlink
    671b23a..8b3c43a  my_new_feature -> my_new_feature
 ----
+
+After a commit has been pushed to GitHub it must not be changed. That will
+cause confusion for other users possibly using your repository. It is possible
+to do but should be done with great care after reading all the proper documentation
+so that all side-effects are well understood.
 
 When you are done with your branch and want to contribute it back to the
 SvxLink main distribution, go to the GitHub web page for your repository. There
@@ -429,7 +436,8 @@ GitHub] for how to contribute to a project.
 If a branch live for a long time it will deviate from the master branch. The
 bigger the deviation, the harder it will be to merge. This is a good reason
 to keep branches up-to-date with the master branch. There are a couple of
-ways of doing this, rebase and merge. Merge is what is shown here.
+ways of doing this, rebase and merge. Rebase should not be used if a branch
+has already been pushed to GitHub so merge is the safe thing to do.
 
 ----
 $ git checkout master
@@ -439,7 +447,7 @@ $ git checkout my_new_feature
 $ git merge master
 ----
 
-==== Guidelines ====
+==== Coding Guidelines ====
 Here are some guidelines for contributing code to link:SvxLink[SvxLink]. If
 these are not followed it will take me longer to accept the patch and if it's
 really bad it will be rejected all together.
