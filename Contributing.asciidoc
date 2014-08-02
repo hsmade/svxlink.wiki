@@ -223,7 +223,7 @@ forking workflow should be used on GitHub to contribute to the project.
 To be able to contribute you must have a GitHub account. Head over to
 http://github.com[GitHub] to create an account if you don't already have one.
 
-Then you need to configure git locally on your systemn. The
+Then you need to configure git locally on your system. The
 https://help.github.com/articles/set-up-git[documentation at GitHub] says it
 all so there is no meaning in repeating it here
 
