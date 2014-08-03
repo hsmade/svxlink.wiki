@@ -18,11 +18,12 @@ framework. This is a library that also was written during the development of
 Qtel. For more information about this library, check out the documentation
 below.
 
-Library documentation:
+=== Library documentation ===
 
 * http://svxlink.org/doxygen/async/index.html[Documentation for the Async library]
 * http://svxlink.org/doxygen/echolib/index.html[Documentation for the EchoLib library]
 
-Protocol documentation:
+
+=== Protocol documentation ===
 
 * http://svxlink.org/doc/echolink_proxy_protocol.html[Documentation for the EchoLink Proxy Protocol]
