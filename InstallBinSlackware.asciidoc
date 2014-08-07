@@ -1,2 +1,13 @@
 == Installation instructions for Slackware ==
-Soon...
+
+Slackbuilds for svxlink and svxlink-sounds can be found at http://slackbuids.org
+
+Generic slackbuild usage instructions: http://www.slackbuilds.org/howto/
+
+Svxlink slackbuild page: http://www.slackbuilds.org/repository/14.1/ham/svxlink/
+
+Sounds slackbuild page: http://www.slackbuilds.org/repository/14.1/ham/svxlink-sounds/
+
+Please have in mind that you must install the dependencies before building svxlink or the build will fail.  They are listed in the svxlink slackbuilds.org page and can also be found at that site.
+
+The packages created by this method can be easily converted for other distros originated in Slackware, for example Porteus or Slax, by means of the utilities txz2xzm and other included in these distros.
