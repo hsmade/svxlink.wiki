@@ -1,6 +1,6 @@
 == Installation instructions for Slackware ==
 
-Slackbuilds for svxlink and svxlink-sounds can be found at http://slackbuids.org
+Slackbuilds for svxlink and svxlink-sounds can be found at http://slackbuilds.org
 
 Generic slackbuild usage instructions: http://www.slackbuilds.org/howto/
 
