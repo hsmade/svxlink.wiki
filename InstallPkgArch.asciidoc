@@ -1,15 +1,4 @@
 == Installing SvxLink on Arch Linux using the AUR ==
-Install sounds
-[listing]
-....
-mkdir ~/build; cd ~/build
-wget https://aur.archlinux.org/packages/sv/svxlink-sounds-en_us-heather-16k/svxlink-sounds-en_us-heather-16k.tar.gz
-tar -xf svxlink-sounds-en_us-heather-16k.tar.gz
-cd svxlink-sounds-en_us-heather-16k
-makepkg -s
-sudo pacman -U svxlink-sounds-en_us-heather-16k-13.12-2-any.pkg.tar.xz
-....
-
 Install svxlink
 [listing]
 ....
@@ -19,6 +8,17 @@ tar -xf svxlink.tar.gz
 cd svxlink
 makepkg  -s
 sudo pacman -U svxlink-13.12-1-x86_64.pkg.tar.xz
+....
+
+Install sounds
+[listing]
+....
+mkdir ~/build; cd ~/build
+wget https://aur.archlinux.org/packages/sv/svxlink-sounds-en_us-heather-16k/svxlink-sounds-en_us-heather-16k.tar.gz
+tar -xf svxlink-sounds-en_us-heather-16k.tar.gz
+cd svxlink-sounds-en_us-heather-16k
+makepkg -s
+sudo pacman -U svxlink-sounds-en_us-heather-16k-13.12-2-any.pkg.tar.xz
 ....
 
 ////
