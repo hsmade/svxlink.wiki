@@ -14,7 +14,6 @@ Here are some distributions where packages exist in one or another form:
   * link:InstallPkgGentoo[Gentoo] -- SvxLink is available in the core distribution. Sounds not packaged.
   * link:InstallBinUbuntu[Ubuntu] -- Packages provided through a PPA which is not maintained anymore. Latest version is 13.07 from 30 jul 2013.
   * link:InstallBinFedora[Fedora] -- Packages in core distribution but are very old. Latest version is 11.11.1 from 27 nov 2011.
-  * link:InstallBinSlackware[Slackware] -- Recent packages available at Slackbuilds
 
 So which distribution is the best one for SvxLink?  Unfortunately the most
 up-to-date distributions, Arch and Gentoo, I would not recommend to beginners
@@ -88,6 +87,7 @@ Specific installation instructions for different distributions:
     * link:InstallSrcDebian[Debian]
     * link:InstallSrcOpenSuse[openSUSE]
     * link:InstallSrcArch[Arch Linux]
+    * link:InstallSrcSlackware[Slackware]
 
 Notes for specific hardware platforms:
 
