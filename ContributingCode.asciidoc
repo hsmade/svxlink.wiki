@@ -157,7 +157,7 @@ $ git commit
 Now this is only committed locally. Nothing has been sent to GitHub yet. This
 is good since it's possible to use the full power of Git even if no network
 is available. Also it's possible to discard the whole branch if it did not
-turn out to be useful and no trance will be left of it. It's also possible to
+turn out to be useful and no trace will be left of it. It's also possible to
 undo/change the commit if something went wrong with a specific commit.
 A tip is to commit often to avoid large diffs.
 
@@ -230,14 +230,13 @@ If a branch live for a long time it will deviate from the master branch. The
 bigger the deviation, the harder it will be to merge. This is a good reason
 to keep branches up-to-date with the master branch. There are a couple of
 ways of doing this, rebase and merge. Rebase should not be used if a branch
-has already been pushed to GitHub so merge is the safe thing to do.
+has already been pushed to GitHub so merge is the safe thing to do. The
+following commands will update your branch with the latest changes from
+upstream/master.
 
 ----
-$ git checkout master
 $ git fetch upstream
 $ git merge upstream/master
-$ git checkout my_new_feature
-$ git merge master
 ----
 
 === Coding Guidelines ===
