@@ -26,6 +26,7 @@ https://github.com/sm0svx/svxlink/fork[create a fork of the SvxLink Git
 repository]. Creating a fork means that you get your own repository of SvxLink
 that is connected to your GitHub user account.
 
+==== Clone your fork ====
 Next clone your fork. Cloning in Git will get you a local copy of the
 repository on your harddrive.
 
@@ -41,13 +42,17 @@ $ cd svxlink
 ----
 
 The new clone will be associated with your fork on GitHub. This is called the
-origin. We will also need to associate it with the original SvxLink repository.
+origin.
+
+==== Associate your clone with the official repository ====
+We will also need to associate the clone with the original SvxLink repository.
 That is called the upstream repository.
 
 ----
 git remote add upstream https://github.com/sm0svx/svxlink.git
 ----
 
+==== Create a feature branch ====
 The main branch in Git is called "master". Never change anything without first
 creating a branch. Contributions directly from the master branch will not be
 accepted. Also, never use a branch to implement more than one feature. A branch
@@ -75,6 +80,7 @@ On branch my_new_feature
 nothing to commit, working directory clean
 ----
 
+==== Implement the feature ====
 Now you can start developing the new feature. Committing changes in Git is a
 two step process. First both new and changed files will have to be added to
 something called the index or staging area. It's the files added to the index
@@ -154,12 +160,11 @@ $ git commit
  create mode 100644 README
 ----
 
-Now this is only committed locally. Nothing has been sent to GitHub yet. This
-is good since it's possible to use the full power of Git even if no network
-is available. Also it's possible to discard the whole branch if it did not
-turn out to be useful and no trace will be left of it. It's also possible to
-undo/change the commit if something went wrong with a specific commit.
-A tip is to commit often to avoid large diffs.
+==== Push the feature branch to your fork on GitHub ====
+Your changes are only committed locally right now. Nothing has been sent to
+GitHub yet. Before pushing the branch for the first time, commits can be
+changed or removed if needed. Also it's possible to discard the whole branch if
+it did not turn out to be useful and no trace will be left of it.
 
 To publish this branch on GitHub, use the following command the first time:
 
@@ -190,29 +195,66 @@ To git@github.com:USERNAME/svxlink
 
 After a commit has been pushed to GitHub it must not be changed. That will
 cause confusion for other users possibly using your repository. It is possible
-to do but should be done with great care after reading all the proper documentation
-so that all side-effects are well understood.
+to do but should be done with great care after reading all the proper
+documentation so that all side-effects are well understood. It is of course ok
+to add new commits but just don't change already existing ones.
 
+==== Create a pull request ====
 When you are done with your branch and want to contribute it back to the
 SvxLink main distribution, go to the GitHub web page for your repository. There
 you will find your recently pushed branches and a button next to it saying
 "Compare & pull request". Push that button to start creating a pull request.
 Enter detailed information describing the changes. A notification will now be
-sent to the original repository owner and the changes can be discussed in the
-pull request (PR). Changes can be done to the branch until its quality is
-satisfactory. The original repository owner can now merge the branch into
-the main SvxLink distribution.
+sent to the original repository owner.
 
-When the PR has been accepted and fully merged, pull the changes from the
-original SvxLink repository and look it over so that everything look good.
+==== Work on the pull request ====
+Changes can be discussed in the pull request (PR). Changes can be done to the
+branch until its quality is satisfactory.
+
+If a branch live for a long time it will deviate from the master branch. The
+bigger the deviation, the harder it will be to merge. This is a good reason
+to keep branches up-to-date with the master branch. There are a couple of
+ways of doing that, rebase and merge. Rebase should not be used if a branch
+has already been pushed to GitHub so merge is the safe thing to do. The
+following commands will update your branch with the latest changes from
+upstream/master.
+
+NOTE: Make sure that you have set up the 'upstream' remote as described above
+before continuing.
+
+----
+$ git fetch upstream
+$ git merge upstream/master
+$ git push
+----
+
+If it's a more complicated patch that need to be worked on by both the SvxLink
+maintainer and the original contributor, a few more steps need to be done to
+keep the branches synchronized. The SvxLink maintainer will typically create a
+branch in the official repository called 'your_username-my_new_feature'.
+Keeping in synch is easy:
+
+----
+git fetch upstream
+git merge upstream/your_username-my_new_feature
+git push
+----
+
+==== Finishing up ====
+When the patch has reached acceptable quality, the SvxLink maintainer can merge
+the branch into the main SvxLink distribution master branch.  When the PR has
+been accepted and fully merged, pull the changes from the original SvxLink
+repository and push it to your own master on GitHub.
 
 ----
 $ git checkout master
 Switched to branch 'master'
 $ git fetch upstream
 $ git merge upstream/master
+$ git push
 ----
 
+==== Clean up ====
 If it looks good, the branch can now be deleted. That have to be done both on
 GitHub and locally. On GitHub there is a button to press at the end of the PR.
 Locally, delete the branch using the following command:
@@ -224,20 +266,6 @@ Deleted branch my_new_feature (was ce2b61e).
 
 Also read the https://help.github.com/articles/fork-a-repo[documentation on
 GitHub] for how to contribute to a project.
-
-=== Keeping a branch up-to-date with master ===
-If a branch live for a long time it will deviate from the master branch. The
-bigger the deviation, the harder it will be to merge. This is a good reason
-to keep branches up-to-date with the master branch. There are a couple of
-ways of doing this, rebase and merge. Rebase should not be used if a branch
-has already been pushed to GitHub so merge is the safe thing to do. The
-following commands will update your branch with the latest changes from
-upstream/master.
-
-----
-$ git fetch upstream
-$ git merge upstream/master
-----
 
 === Coding Guidelines ===
 Here are some guidelines for contributing code to link:SvxLink[SvxLink]. If
