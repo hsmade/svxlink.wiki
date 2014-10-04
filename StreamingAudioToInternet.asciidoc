@@ -63,16 +63,18 @@ parameters.
 
 Basically, to connect some extra software to svxlink you do a setup like
 this:
+
+[source,ini]
 ----
 [RepeaterLogic]
 TYPE=Repeater
 TX=MultiTx
-(i.e. use the MultiTx instead of connecting the Tx directly here)
+# (i.e. use the MultiTx instead of connecting the Tx directly here)
 
 [MultiTx]
 TYPE=Multi
 TRANSMITTERS=Tx1,TxStream
-(these are our multi transmitters, both the main Tx1 and our stream Tx)
+# (these are our multi transmitters, both the main Tx1 and our stream Tx)
 
 [TxStream]
 TYPE=Local
@@ -82,7 +84,7 @@ PTT_TYPE=NONE
 TIMEOUT=7200
 TX_DELAY=0
 PREEMPHASIS=0
-(use Loopback,0,2 as output towards the Loopback soundcard)
+# (use Loopback,0,2 as output towards the Loopback soundcard)
 ----
 
 Note that you can omit CTCSS on this Tx even when you have it on your
@@ -115,6 +117,7 @@ above will force the 'Loopback,1,2' to be configured with parameters that
 SvxLink likes, and the explicit wiring of only the left channel.
 The darkice config will then be like this:
 
+[source,ini]
 ----
 [general]
 duration        = 0         # duration of encoding, in seconds. 0 means forever
