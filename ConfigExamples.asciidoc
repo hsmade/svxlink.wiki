@@ -7,6 +7,7 @@ This page contain a list of examples of how to configure link:SvxLink[SvxLink] t
 
  * link:LinkWithLocalMicAndSpeaker[LinkWithLocalMicAndSpeaker] -- A link with local sysop access to the radio using a microphone and a speaker.
  * link:Remotetrxudiotransfer[Remotetrx audio transfer] -- Simple audio transfer with remotetrx
+ * link:StreamingAudioToInternet[Streaming audio to Internet] -- Set up an audio streaming server for streaming SvxLink audio to the Internet
 
 [[Tclscriptexamples]]
 === Tcl script examples ===
