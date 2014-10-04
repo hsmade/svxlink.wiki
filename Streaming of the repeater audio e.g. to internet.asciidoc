@@ -143,13 +143,12 @@ AlsaDspSource :: open before the line u = getBufferTime(); insert this fragment:
 
 [source,C]
 ----
-   snd_pcm_uframes_t f = 4096;
-   if (snd_pcm_hw_params_set_buffer_size_near(captureHandle, hwParams, &f)
-                                                                         < 0) {
-       snd_pcm_hw_params_free(hwParams);
-       close();
-       throw Exception( __FILE__, __LINE__, "can't set buffer size", f);
-   }
+snd_pcm_uframes_t f = 4096;
+if (snd_pcm_hw_params_set_buffer_size_near(captureHandle, hwParams, &f) < 0) {
+    snd_pcm_hw_params_free(hwParams);
+    close();
+    throw Exception( __FILE__, __LINE__, "can't set buffer size", f);
+}
 ----
 
 This will no longer be required when SvxLink issue #96 has been solved.
