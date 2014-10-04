@@ -91,6 +91,13 @@ Note that you can omit CTCSS on this Tx even when you have it on your
 main Tx.  This means the CTCSS is not sent to the stream listeners, where
 it will be annoying when they have good loudspeakers connected.
 
+Install the Loopback soundcard at boottime by adding this line to +/etc/modules+:
+----
+snd-aloop
+----
+
+You can load the module in your running system using 'modprobe snd-aloop'.
+
 At the other end of the Loopback, we will connect darkice as a streamer.
 Put the following in +/etc/asound.conf+:
 
