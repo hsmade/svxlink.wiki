@@ -1,3 +1,4 @@
+= Streaming of the repeater audio e.g. to internet =
 Sometimes it is useful to have the output of the repeater available as
 a stream on internet.  For example, player applet can be put on the website
 of the repeater to invite visitors to listen.  It can also be useful during
