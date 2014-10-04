@@ -58,24 +58,24 @@ parameters.
 
 Basically, to connect some extra software to svxlink you do a setup like
 this:
-> [RepeaterLogic]
-> TYPE=Repeater
-> TX=MultiTx
+[RepeaterLogic]
+TYPE=Repeater
+TX=MultiTx
 (i.e. use the MultiTx instead of connecting the Tx directly here)
 
-> [MultiTx]
-> TYPE=Multi
-> TRANSMITTERS=Tx1,TxStream
+[MultiTx]
+TYPE=Multi
+TRANSMITTERS=Tx1,TxStream
 (these are our multi transmitters, both the main Tx1 and our stream Tx)
 
-> [TxStream]
-> TYPE=Local
-> AUDIO_DEV=alsa:hw:Loopback,0,2
-> AUDIO_CHANNEL=0
-> PTT_TYPE=NONE
-> TIMEOUT=7200
-> TX_DELAY=0
-> PREEMPHASIS=0
+[TxStream]
+TYPE=Local
+AUDIO_DEV=alsa:hw:Loopback,0,2
+AUDIO_CHANNEL=0
+PTT_TYPE=NONE
+TIMEOUT=7200
+TX_DELAY=0
+PREEMPHASIS=0
 (use Loopback,0,2 as output towards the Loopback soundcard)
 
 Note that you can omit CTCSS on this Tx even when you have it on your
@@ -85,40 +85,40 @@ it will be annoying when they have good loudspeakers connected.
 At the other end of the Loopback, we will connect darkice as a streamer.
 Put the following in /etc/asound.conf:
 
-> pcm_slave.hw_Loopback_1_2 {
->   pcm "hw:Loopback,1,2"
->   format S16_LE
->   channels 2
->   rate 48000
-> }
+pcm_slave.hw_Loopback_1_2 {
+  pcm "hw:Loopback,1,2"
+  format S16_LE
+  channels 2
+  rate 48000
+}
 
-> pcm.plug_Loopback_1_2 {
->   type plug
->   slave hw_Loopback_1_2
->   ttable {
->     0.0 = 1 
->     0.1 = 1
->   }
-> }
+pcm.plug_Loopback_1_2 {
+  type plug
+  slave hw_Loopback_1_2
+  ttable {
+    0.0 = 1 
+    0.1 = 1
+  }
+}
 
 Now, when you open the device plug_Loopback_1_2 in an application, the
 above will force the Loopback,1,2 to be configured with parameters that
 svxlink likes, and the explicit wiring of only the left channel.
 The darkice config will then be like this:
 
-> [general]
-> duration        = 0         # duration of encoding, in seconds. 0 means forever
-> bufferSecs      = 1         # size of internal slip buffer, in seconds
-> reconnect       = yes       # reconnect to the server(s) if disconnected
-> realtime        = no        # run the encoder with POSIX realtime priority
-> rtprio          = 3         # scheduling priority for the realtime threads
+[general]
+duration        = 0         # duration of encoding, in seconds. 0 means forever
+bufferSecs      = 1         # size of internal slip buffer, in seconds
+reconnect       = yes       # reconnect to the server(s) if disconnected
+realtime        = no        # run the encoder with POSIX realtime priority
+rtprio          = 3         # scheduling priority for the realtime threads
 
-> # this section describes the audio input that will be streamed
-> [input]
-> device          = plug_Loopback_1_2 # ALSA soundcard device for the audio input
-> sampleRate      = 22050     # sample rate in Hz. try 11025, 22050 or 44100
-> bitsPerSample   = 16        # bits per sample. try 16
-> channel         = 1         # channels. 1 = mono, 2 = stereo
+# this section describes the audio input that will be streamed
+[input]
+device          = plug_Loopback_1_2 # ALSA soundcard device for the audio input
+sampleRate      = 22050     # sample rate in Hz. try 11025, 22050 or 44100
+bitsPerSample   = 16        # bits per sample. try 16
+channel         = 1         # channels. 1 = mono, 2 = stereo
 
 Note we use 22050 samples/s here to save on bandwith towards the listeners,
 but the "plug" configuration and the hardwired 48000 samples/s defined for
@@ -131,12 +131,12 @@ the repeater is transmitting.
 For automatic startup this is inconvenient, but this can be fixed with a small
 change in the darkice sourcefile src/AlsaDspSource.cpp.  In the function
 AlsaDspSource :: open before the line u = getBufferTime(); insert this fragment:
->    snd_pcm_uframes_t f = 4096;
->    if (snd_pcm_hw_params_set_buffer_size_near(captureHandle, hwParams, &f)
->                                                                          < 0) {
->        snd_pcm_hw_params_free(hwParams);
->        close();
->        throw Exception( __FILE__, __LINE__, "can't set buffer size", f);
->    }
+   snd_pcm_uframes_t f = 4096;
+   if (snd_pcm_hw_params_set_buffer_size_near(captureHandle, hwParams, &f)
+                                                                         < 0) {
+       snd_pcm_hw_params_free(hwParams);
+       close();
+       throw Exception( __FILE__, __LINE__, "can't set buffer size", f);
+   }
 
 This will no longer be required when svxlink issue #96 has been solved.
