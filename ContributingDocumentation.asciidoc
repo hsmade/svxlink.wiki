@@ -1,10 +1,10 @@
 [[Contributingdocumentation]]
 == Contributing documentation ==
-If you want to contribute documentation to this wiki, just start typing.
+If you want to contribute documentation to this wiki, just press the 'Edit' button and start typing.
 The Wiki is open for all logged in GitHub users to write in.
 
 There are a lot of markup formats to choose from when editing a page. The one that is selected by default is Markdown but the SvxLink Wiki use AsciiDoc so the first thing to do after creating a new page is to change the format. That is done using the drop down box called 'Edit mode' above the edit box.
 
 To actually write the text it is good to have some knowledge of the AsciiDoc syntax. A quick reference can be found http://asciidoctor.org/docs/asciidoc-syntax-quick-reference[here].
 
-If you feel unsure about the syntax, just write the text and ask for help from the SvxLink community on wither the mailing list 'svxlink-devel' or on the https://github.com/sm0svx/svxlink/issues[issue tracker].
+If you feel unsure about the syntax, just write the text and ask for help from the SvxLink community on either the mailing list 'svxlink-devel' or on the https://github.com/sm0svx/svxlink/issues[issue tracker].
