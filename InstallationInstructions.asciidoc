@@ -52,9 +52,13 @@ with the matching date and desired language code (en_US for English). "name"
 can for example be the name of the speech synthesizer that generated the sound
 files. "ss" is the sampling rate. 16k is the normal sampling rate to use in
 SvxLink. Find a good spot to unpack and compile the source and cd into that
-directory. Your home directory will do fine for example. Then do the following
-(install must be done as user root but the rest should be done as an ordinary
-user). The example below will install the SvxLink files in /usr, /etc and /var.
+directory. Your home directory will do fine for example.
+
+The install step must be done as user root but the rest should be done as an ordinary
+user. The example below will install the SvxLink files in /usr, /etc and /var. You
+will also need to create a system user called ''svxlink'' before installing if it
+does not already exist. The ''daemon'' group is also needed so if that does not exist
+it must also be created.
 
 [listing]
 ....
