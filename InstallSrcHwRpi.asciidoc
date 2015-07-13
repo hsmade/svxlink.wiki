@@ -20,10 +20,10 @@ The specific hardware being used is: +
     http://www.amazon.com/Syba-SD-CM-UAUD-Adapter-C-Media-Chipset/dp/B001MSS6CS/ref=sr_1_sc_1?ie=UTF8&qid=1436801525&sr=8-1-spell&keywords=syban+usb+soundcard[USB Soundcard (chipset CM108)] +
     Motorola PM400 mobile radio
 
-1. Basic raspbian setup
-    a. write image to SD card
-    b. enable ssh
-        i. connect to serial port https://learn.adafruit.com/adafruits-raspberry-pi-lesson-5-using-a-console-cable/overview
+.Basic raspbian setup
+. write image to SD card
+. enable ssh
+.. connect to serial port https://learn.adafruit.com/adafruits-raspberry-pi-lesson-5-using-a-console-cable/overview
         ii. use raspi-config to turn on ssh
     c. basic RPi setup
         i. raspi-config
