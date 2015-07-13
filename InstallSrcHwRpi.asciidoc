@@ -10,3 +10,111 @@ Tips for installing link:SvxLink[SvxLink] on the Raspberry Pi.
 To make link:SvxLink[SvxLink] run with lower CPU-load on the Raspberry Pi, set RELEASE_FLAGS in makefile.cfg to:
 
   RELEASE_CFLAGS=-g -O2 -mfloat-abi=softfp -mfpu=vfp -mcpu=native
+
+[[K9DWR simplex GPIO setup steps]]
+This is an outline of the configuration I used to set up a Simplex node that I'm using as a remote link to a repeater.  Hopefully I can clean this up more.
+
+The specific hardware being used is:
+Raspberry Pi B (rev 2) 
+http://www.ebay.com/itm/EASY-DIGI-Digital-Sound-Card-Interface-PSK-RTTY-SSTV-NBEMS-JT-65-HF-VHF-UH5-/220896968460[Easy-Digi sound interface] 
+http://www.amazon.com/Syba-SD-CM-UAUD-Adapter-C-Media-Chipset/dp/B001MSS6CS/ref=sr_1_sc_1?ie=UTF8&qid=1436801525&sr=8-1-spell&keywords=syban+usb+soundcard[USB Soundcard (chipset CM108)] 
+Motorola PM400 mobile radio
+
+1. Basic raspbian setup
+    a. write image to SD card
+    b. enable ssh
+        i. connect to serial port https://learn.adafruit.com/adafruits-raspberry-pi-lesson-5-using-a-console-cable/overview
+        ii. use raspi-config to turn on ssh
+    c. basic RPi setup
+        i. raspi-config
+            a. expand filesystem
+            b. set locale, timezone and keyboard
+            c. GPU memory split = 16
+            d. set hostname
+    d. apt-get update && apt-get upgrade
+    e. install vim and screen
+    f. max_usb_current=1 in /boot/config.txt
+    g. Set up tmpfs partitions - edit /etc/fstab
+        i. edit /etc/fstab
+            #temp filesystems for all the logging and stuff to keep it out of the SD card
+            tmpfs    /tmp    tmpfs    defaults,noatime,nosuid,size=100m    0 0
+            tmpfs    /var/tmp    tmpfs    defaults,noatime,nosuid,size=30m    0 0
+            tmpfs    /var/log    tmpfs    defaults,noatime,nosuid,mode=0755,size=100m    0 0
+            tmpfs    /var/spool/svxlink    tmpfs    defaults,noatime,nosuid,size=100m    0 0
+        ii. rm files from mount locations
+        iii. disable swap
+            a. sudo swapoff --all
+            b. sudo apt-get remove dphys-swapfile
+        iv. reboot
+    h. run rpi-update for firmware updates - This is crucial for USB soundcard support
+        i. noticed a funky problem with rpi-update.  It will try to update the tool when it runs.
+            This could be a problem, so tell it not to update itself when it runs:
+            sudo UPDATE_SELF=0 rpi-update
+            precheck (on my Pi B rev 2):
+                /opt/vc/bin/vcgencmd version
+                Feb 14 2015 22:17:16
+                Copyright (c) 2012 Broadcom
+                version 7789db485409720b0e523a3d6b86b12ed56fd152 (clean) (release)
+            post check:
+                pi@echolink1 ~ $ /opt/vc/bin/vcgencmd version
+                Apr  6 2015 13:26:19
+                Copyright (c) 2012 Broadcom
+                version 52e98d667b8b6ef27a2df8d817807701057bb30d (clean) (release)
+
+2. svxlink software setup
+    READ ALL THE INSTALL DOCS FIRST: https://github.com/sm0svx/svxlink/wiki/InstallationInstructions
+    a. add svxlink user: sudo useradd -c "Echolink user" -G gpio,audio -d /home/svxlink -m -s /sbin/nologin svxlink
+    b. install needed libs (for debian-specific example see https://github.com/sm0svx/svxlink/wiki/InstallSrcDebian)
+        sudo apt-get install cmake libsigc++-2.0-dev libasound2-dev \
+                            libpopt-dev libgcrypt11-dev tk-dev libgsm1-dev libspeex-dev libopus-dev groff
+    c. grab source from GitHub
+        i. download svxlink-master.zip from main Git Repo page
+            A. There are actually a few options for this:
+                1. Latest stable (but old): https://github.com/sm0svx/svxlink/releases/tag/14.08
+                2. Latest zip/tgz from the main page: http://www.svxlink.org
+                3. Latest master from Git tree (what I used): https://github.com/sm0svx/svxlink
+        ii. expand in /tmp
+        iii. follow INSTALL docs with the following cmake options:
+            cmake -DCMAKE_INSTALL_PREFIX=/usr \
+                    -DSYSCONF_INSTALL_DIR=/etc \
+                    -DLOCAL_STATE_DIR=/var -DUSE_OSS=NO -DUSE_QT=NO ..
+        iv. make && make doc
+        v. as root:  ldconfig && make install
+    d. under /var/spool, tar up the svxlink directory since this is in memory and the contents will be removed on a reboot
+        tar zcvf svxlink.tgz svxlink
+        we will add stuff to rc.local to put it back at boot time
+    e. configure /etc/svxlink/svxlink.conf
+        [GLOBAL] Section
+        LOGICS=SimplexLogic
+
+        [SimplexLogic] Section
+        CALLSIGN
+
+        [Rx1] Section
+        AUDIO_DEV=alsa:plughw:1
+
+        [Tx1] Section
+        AUDIO_DEV=alsa:plughw:1
+        PTT_TYPE=GPIO
+        PTT_PORT=gpio17
+
+    f. configure /etc/svxlink/svxlink.d/ModuleEchoLink.conf
+        CALLSIGN
+        PASSWORD
+
+    g. set up /etc/rc.local to set gpio pin for PTT
+        # Echolink GPIO settings
+        # PTT GPIO17 (pin 11) -- I like using pin 11 because pin 9 is GND (and next to 11)
+        echo 17 > /sys/class/gpio/export
+        echo 'out' > /sys/class/gpio/gpio17/direction
+        echo 0 > /sys/class/gpio/gpio17/value
+
+        #replace /var/spool/svxlink since we put it in tmpfs.
+        cd /var/spool
+        tar zxvf svxlink.tgz
+
+    h. install language pack
+        i. You want the 16k sounds - https://github.com/sm0svx/svxlink-sounds-en_US-heather/releases
+
+
+
