@@ -11,7 +11,7 @@ To make link:SvxLink[SvxLink] run with lower CPU-load on the Raspberry Pi, set R
 
   RELEASE_CFLAGS=-g -O2 -mfloat-abi=softfp -mfpu=vfp -mcpu=native
 
-[[K9DWR simplex GPIO setup steps]]
+====K9DWR simplex GPIO setup steps====
 This is an outline of the configuration I used to set up a Simplex node that I'm using as a remote link to a repeater.  Hopefully I can clean this up more.
 
 The specific hardware being used is:
