@@ -36,11 +36,13 @@ The specific hardware being used is: +
 . max_usb_current=1 in /boot/config.txt
 . Set up tmpfs partitions - edit /etc/fstab
 .. edit /etc/fstab
-            #temp filesystems for all the logging and stuff to keep it out of the SD card
-            tmpfs    /tmp    tmpfs    defaults,noatime,nosuid,size=100m    0 0
-            tmpfs    /var/tmp    tmpfs    defaults,noatime,nosuid,size=30m    0 0
-            tmpfs    /var/log    tmpfs    defaults,noatime,nosuid,mode=0755,size=100m    0 0
-            tmpfs    /var/spool/svxlink    tmpfs    defaults,noatime,nosuid,size=100m    0 0
+----
+#temp filesystems for all the logging and stuff to keep it out of the SD card
+tmpfs    /tmp    tmpfs    defaults,noatime,nosuid,size=100m    0 0
+tmpfs    /var/tmp    tmpfs    defaults,noatime,nosuid,size=30m    0 0
+tmpfs    /var/log    tmpfs    defaults,noatime,nosuid,mode=0755,size=100m    0 0
+tmpfs    /var/spool/svxlink    tmpfs    defaults,noatime,nosuid,size=100m    0 0
+----
 .. rm files from mount locations
 .. disable swap
 ... sudo swapoff --all
