@@ -31,20 +31,20 @@ The specific hardware being used is: +
 ... set locale, timezone and keyboard
 ... GPU memory split = 16
 ... set hostname
-    d. apt-get update && apt-get upgrade
-    e. install vim and screen
-    f. max_usb_current=1 in /boot/config.txt
-    g. Set up tmpfs partitions - edit /etc/fstab
-        i. edit /etc/fstab
+.. apt-get update && apt-get upgrade
+.. install vim and screen
+.. max_usb_current=1 in /boot/config.txt
+.. Set up tmpfs partitions - edit /etc/fstab
+... edit /etc/fstab
             #temp filesystems for all the logging and stuff to keep it out of the SD card
             tmpfs    /tmp    tmpfs    defaults,noatime,nosuid,size=100m    0 0
             tmpfs    /var/tmp    tmpfs    defaults,noatime,nosuid,size=30m    0 0
             tmpfs    /var/log    tmpfs    defaults,noatime,nosuid,mode=0755,size=100m    0 0
             tmpfs    /var/spool/svxlink    tmpfs    defaults,noatime,nosuid,size=100m    0 0
-        ii. rm files from mount locations
-        iii. disable swap
-            a. sudo swapoff --all
-            b. sudo apt-get remove dphys-swapfile
+... rm files from mount locations
+... disable swap
+.... sudo swapoff --all
+.... sudo apt-get remove dphys-swapfile
         iv. reboot
     h. run rpi-update for firmware updates - This is crucial for USB soundcard support
         i. noticed a funky problem with rpi-update.  It will try to update the tool when it runs.
