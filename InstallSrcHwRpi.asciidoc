@@ -24,13 +24,13 @@ The specific hardware being used is: +
 . write image to SD card
 . enable ssh
 .. connect to serial port https://learn.adafruit.com/adafruits-raspberry-pi-lesson-5-using-a-console-cable/overview
-        ii. use raspi-config to turn on ssh
-    c. basic RPi setup
-        i. raspi-config
-            a. expand filesystem
-            b. set locale, timezone and keyboard
-            c. GPU memory split = 16
-            d. set hostname
+.. use raspi-config to turn on ssh
+. basic RPi setup
+.. raspi-config
+... expand filesystem
+... set locale, timezone and keyboard
+... GPU memory split = 16
+... set hostname
     d. apt-get update && apt-get upgrade
     e. install vim and screen
     f. max_usb_current=1 in /boot/config.txt
