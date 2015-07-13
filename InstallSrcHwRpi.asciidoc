@@ -15,10 +15,10 @@ To make link:SvxLink[SvxLink] run with lower CPU-load on the Raspberry Pi, set R
 This is an outline of the configuration I used to set up a Simplex node that I'm using as a remote link to a repeater.  Hopefully I can clean this up more.
 
 The specific hardware being used is:
-  Raspberry Pi B (rev 2) 
-  http://www.ebay.com/itm/EASY-DIGI-Digital-Sound-Card-Interface-PSK-RTTY-SSTV-NBEMS-JT-65-HF-VHF-UH5-/220896968460[Easy-Digi sound interface] 
-  http://www.amazon.com/Syba-SD-CM-UAUD-Adapter-C-Media-Chipset/dp/B001MSS6CS/ref=sr_1_sc_1?ie=UTF8&qid=1436801525&sr=8-1-spell&keywords=syban+usb+soundcard[USB Soundcard (chipset CM108)] 
-  Motorola PM400 mobile radio
+* Raspberry Pi B (rev 2) 
+* http://www.ebay.com/itm/EASY-DIGI-Digital-Sound-Card-Interface-PSK-RTTY-SSTV-NBEMS-JT-65-HF-VHF-UH5-/220896968460[Easy-Digi sound interface] 
+* http://www.amazon.com/Syba-SD-CM-UAUD-Adapter-C-Media-Chipset/dp/B001MSS6CS/ref=sr_1_sc_1?ie=UTF8&qid=1436801525&sr=8-1-spell&keywords=syban+usb+soundcard[USB Soundcard (chipset CM108)] 
+* Motorola PM400 mobile radio
 
 1. Basic raspbian setup
     a. write image to SD card
