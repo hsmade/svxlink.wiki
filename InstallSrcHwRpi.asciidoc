@@ -79,7 +79,8 @@ version 52e98d667b8b6ef27a2df8d817807701057bb30d (clean) (release)
 READ ALL THE INSTALL DOCS FIRST: link:InstallationInstructions[Installation Instructions]
 
 .svxlink software setup
-. add svxlink user: 
+. add svxlink user: +
+The svxlink user needs to have access to gip and audio, and I also created mine so that it was not possible to log in (as a security item).  You can still su - svxlink once you have logged into the Pi if you need to do things as the svxlink user.
 +
 ----
 sudo useradd -c "Echolink user" -G gpio,audio -d /home/svxlink -m -s /sbin/nologin svxlink
