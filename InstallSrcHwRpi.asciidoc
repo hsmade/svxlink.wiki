@@ -18,7 +18,8 @@ The specific hardware being used is: +
     Raspberry Pi B (rev 2) +
     http://www.ebay.com/itm/EASY-DIGI-Digital-Sound-Card-Interface-PSK-RTTY-SSTV-NBEMS-JT-65-HF-VHF-UH5-/220896968460[Easy-Digi sound interface] +
     http://www.amazon.com/Syba-SD-CM-UAUD-Adapter-C-Media-Chipset/dp/B001MSS6CS/ref=sr_1_sc_1?ie=UTF8&qid=1436801525&sr=8-1-spell&keywords=syban+usb+soundcard[USB Soundcard (chipset CM108)] +
-    Motorola PM400 mobile radio
+    Motorola PM400 mobile radio +
+    http://www.powerswitchtail.com/Pages/default.aspx[Powerswitch Tail II]
 
 .**Basic raspbian setup**
 . write image to SD card
@@ -153,13 +154,9 @@ tar zxvf svxlink.tgz
 . install language pack
 .. You want the 16k sounds - https://github.com/sm0svx/svxlink-sounds-en_US-heather/releases
 
-
-
 ==== Hardware setup ====
 
-++++++++++++++
-Pinouts
-++++++++++++++
+**Pinouts**
 
 Pi Power Button/LED
 ----
@@ -169,6 +166,7 @@ Power C1      -> P1-6 (GND)    - Black
 Power NO1     -> P1-5 (GPIO3)  - Blue
 Power NC1     -> Not Used
 ----
+
 Audio connections (polarity doesn't matter at the Easy Digi end):
 ----
 Mic
@@ -180,12 +178,16 @@ Headphone
   Bottom Ring -> Easy Digi "Audio to PC" - red
   Middle Ring -> Not Used
 ----
+
 Line connections:
 ----
 P1-11 (GPIO17) -> Easy Digi RTS - Yellow
 P1-13 (GPIO27) -> CSQ Enable    - Red (see note #1)
 P1-14 (GND)    -> Easy Digi GND - Black
+P1-22 (GPIO25) -> Powerswitch Tail II + - Orange
+P1-20 (GND)    -> Powerswitch Tail II - - Black
 ----
+
 Radio Pinout:
 ----
 Pin2 - Ext Mic Audio - White      -> Easy Digi Mic In
@@ -535,10 +537,11 @@ the source that more gracefully handle if the disk does fill up.
 
 **Using GPIO has its own challenges:**
     You need to enable the port, set the direction of flow and match it on the
-    svxlink config side:
+    svxlink config side (the useradd -G gpio takes care of this):
         add svxlink user to the gpio group
 
     /etc/rc.local entries:
+----
         # Echolink GPIO settings
         # PTT GPIO17 (pin 11) -- I like using pin 11 because pin 9 is GND
         echo 17 > /sys/class/gpio/export
@@ -554,31 +557,33 @@ the source that more gracefully handle if the disk does fill up.
         tar zxvf svxlink.tgz
 
         # enable Powerswitch Tail II for radio power control
-        # GPIO18 (pin 12)
-        echo 18 > /sys/class/gpio/export
-        echo 'out' > /sys/class/gpio/gpio18/direction
-        echo 1 > /sys/class/gpio/gpio18/value
+        # The PST II is a Hardware AC interrupt device that can be used to
+        # remove power to the radio.  I put this in place as a failsafe
+        # way to kill runaway transmissions.
+        # GPIO25 (pin P1-22)
+        echo 25 > /sys/class/gpio/export
+        echo 'out' > /sys/class/gpio/gpio25/direction
+        echo 1 > /sys/class/gpio/gpio25/value
 
         # Enable the button monitor for graceful shutdown
         /root/button-monitor &
 
         # Start svxlink
         /root/el.sh
-
+----
     /etc/svxlink/svxlink.conf
         PTT_TYPE=GPIO
         PTT_PIN=gpio17
 
-    I actually prefer using GPIO because you have better control over the PTT
-    (see System goes into endless TX when svxlink is shut down)
+I actually prefer using GPIO because you have better control over the PTT
+(see System goes into endless TX when svxlink is shut down)
 
--------------
-    Apparently, the default svxlink.conf has an incorrect variable that the
-    system complains about on startup:
-        *** WARNING: The DTMF_TONE_AMP configuration variable set in transmitter
-        Tx1 is deprecated. Use DTMF_DIGIT_PWR instead. To get the same output level
-        uing the new configuration variable, add 3dB to the old value.
-    This has been reported to the developer and updated in the build
-    info
+The default svxlink.conf has an incorrect variable that the system complains about on startup:
+----
+*** WARNING: The DTMF_TONE_AMP configuration variable set in transmitter
+Tx1 is deprecated. Use DTMF_DIGIT_PWR instead. To get the same output level
+using the new configuration variable, add 3dB to the old value.
+This has been reported to the developer and updated in the build info
 
-    FIXED: The current master branch has this updated
+FIXED: The current master branch has this updated
+----
