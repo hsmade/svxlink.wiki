@@ -11,7 +11,7 @@ To make link:SvxLink[SvxLink] run with lower CPU-load on the Raspberry Pi, set R
 
   RELEASE_CFLAGS=-g -O2 -mfloat-abi=softfp -mfpu=vfp -mcpu=native
 
-==== K9DWR simplex GPIO setup steps ====
+=== K9DWR simplex GPIO setup steps ===
 This is an outline of the configuration I used to set up a Simplex node that I'm using as a remote link to a repeater.  Hopefully I can clean this up more.  The formatting is currently a real mess
 
 The specific hardware being used is: +
@@ -80,7 +80,7 @@ READ ALL THE INSTALL DOCS FIRST: link:InstallationInstructions[Installation Inst
 
 .svxlink software setup
 . add svxlink user: +
-The svxlink user needs to have access to gip and audio, and I also created mine so that it was not possible to log in (as a security item).  You can still su - svxlink once you have logged into the Pi if you need to do things as the svxlink user.
+The svxlink user needs to have access to gpio and audio, and I also created mine so that it was not possible to log in (as a security item).  You can still su - svxlink once you have logged into the Pi if you need to do things as the svxlink user.
 +
 ----
 sudo useradd -c "Echolink user" -G gpio,audio -d /home/svxlink -m -s /sbin/nologin svxlink
@@ -131,14 +131,17 @@ we will add stuff to rc.local to put it back at boot time
 ----
 +
 . configure /etc/svxlink/svxlink.d/ModuleEchoLink.conf
++
+----
 CALLSIGN
 PASSWORD
-
+----
 . set up /etc/rc.local to set gpio pin for PTT
 +
 ----
         # Echolink GPIO settings
-        # PTT GPIO17 (pin 11) -- I like using pin 11 because pin 9 is GND (and next to 11)
+        # PTT GPIO17 (pin 11) -- I like using pin 11 
+        # because pin 9 is GND (and next to 11)
         echo 17 > /sys/class/gpio/export
         echo 'out' > /sys/class/gpio/gpio17/direction
         echo 0 > /sys/class/gpio/gpio17/value
@@ -151,22 +154,22 @@ PASSWORD
 .. You want the 16k sounds - https://github.com/sm0svx/svxlink-sounds-en_US-heather/releases
 
 
-=============
-Hardware setup
-=============
 
+==== Hardware setup ====
 
 ++++++++++++++
 Pinouts
 ++++++++++++++
 
+----
 Pi Power Button/LED
     LED Plus (+)  -> P1-8 (GPIO14) - Red
     LED Minus (-) -> P1-9 (GND)    - Black
     Power C1      -> P1-6 (GND)    - Black
     Power NO1     -> P1-5 (GPIO3)  - Blue
     Power NC1     -> Not Used
-
+----
+----
 Audio connections (polarity doesn't matter at the Easy Digi end):
     Mic
         Tip         -> Easy Digi "Audio from PC" - green
@@ -176,14 +179,16 @@ Audio connections (polarity doesn't matter at the Easy Digi end):
         Tip         -> Easy Digi "Audio to PC" - blue
         Bottom Ring -> Easy Digi "Audio to PC" - red
         Middle Ring -> Not Used
-
+----
+----
 Line connections:
     P1-11 (GPIO17) -> Easy Digi RTS - Yellow
     P1-13 (GPIO27) -> CSQ Enable    - Red (see note #1)
     P5-7  (GND)    -> Easy Digi GND - Black (see note #2)
     P1-12 (GPIO18) -> Powerswitch Tail II + - Orange
     P1-14 (GND)    -> Powerswitch Tail II - - Black
-
+----
+----
 Radio Pinout:
     Pin2 - Ext Mic Audio - White      -> Easy Digi Mic In
     Pin3 - Ext Mic PTT   - Brown/Blue -> Easy Digi PTT Hi
@@ -198,7 +203,7 @@ Radio Pinout:
         available on the Pi B (rev 2) only as a soldered extra.  Most Pis do not
         have this as an option.  You will have to double-up on another ground
         pin or use a different unused one (e.g., P1-20).
-
+----
 =============
 Software setup
 =============
