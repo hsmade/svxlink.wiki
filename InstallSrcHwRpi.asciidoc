@@ -201,14 +201,9 @@ NOTE #1: This is a passthru on Red from the radio directly to the
 
 ==== Software setup ====
 
-The power button was inspired by the need to gracefully shut down +
-the Pi to avoid corrupting the SD card, and have a visual indicator to +
-know if it was turned on or not.  To that end, I borrowed from +
-the Adafruit retrocade project; specifically an adaptation I found on +
-philtopia.com: http://www.philtopia.com/?p=1823
+The power button was inspired by the need to gracefully shut down the Pi to avoid corrupting the SD card, and have a visual indicator to know if it was turned on or not.  To that end, I borrowed from the Adafruit retrocade project; specifically an adaptation I found on philtopia.com: http://www.philtopia.com/?p=1823
 
-I have the retrocade code (renamed to button-monitor) loading in +
-rc.local and monitoring GPIO3:
+I have the retrocade code (renamed to button-monitor) loading in rc.local and monitoring GPIO3:
 
 ----
 # Enable the button monitor for graceful shutdown
@@ -246,9 +241,9 @@ done
 shutdown -h now
 ----
 
-**A few notes about finding hardware info and testing:**
-    First off, figuring out the actual HW.  If you want to list the output devices, use aplay; if
-    you want the input devices, use arecord:
+**A few notes about finding hardware info and testing:** +
+First off, figuring out the actual HW.  If you want to list the output devices, use aplay; if
+you want the input devices, use arecord:
 
         root@echolink1:/tmp# aplay -l
         **** List of PLAYBACK Hardware Devices ****
@@ -275,27 +270,28 @@ shutdown -h now
           Subdevices: 1/1
           Subdevice #0: subdevice #0
 
-    The important part is the card # and the device #. In this case, 1 and 0.  That's where the -D
-    value for arecord comes from (eg, -D hw:1,0).  Since it's the default capture, just hw:1 is also
-    sufficient.  A different sub-device would be necessary only if the sound card had more than one
-    mic input.  For another example, card 0 in my config has two output devices and NO capture
-    devices.  hw:0,0 is the 3.5mm jack and hw:0,1 is the HDMI audio output on the Raspberry Pi.  Card 1
-    is the USB soundcard that we are using for in/out.
+The important part is the card # and the device #. In this case, 1 and 0.  That's where the -D
+value for arecord comes from (eg, -D hw:1,0).  Since it's the default capture, just hw:1 is also
+sufficient.  A different sub-device would be necessary only if the sound card had more than one
+mic input.  For another example, card 0 in my config has two output devices and NO capture
+devices.  hw:0,0 is the 3.5mm jack and hw:0,1 is the HDMI audio output on the Raspberry Pi.  Card 1
+is the USB soundcard that we are using for in/out.
 
-    Using arecord, I was finally able to figure out an incantation to test that audio is making it into
-    the device.  All three of these will produce the same output:
+Using arecord, I was finally able to figure out an incantation to test that audio is making it into
+the device.  All three of these will produce the same output:
 
         arecord -vv -fdat -c1 -D hw:1,0 /tmp/test.wav
         arecord -vv -fdat -c1 -D hw:1 /tmp/test.wav
         arecord -vv -f S16_LE -r48000 -D hw:1 /tmp/test.wav
 
-    -vv - make the display very verbose and include a VU meter at the bottom of the screen
-    -fdat - sets the format. shorthad for [-f S16_LE -c2 -r48000] (16 bit little endian, 48000, stereo)
-    -c1 - sets number of channels to 1 (mono instead of stereo). Overriding the -fdat
-    -D hw:1 or hw:1,0 - uses the default capture device on card 1
-    -r48000 - bitrate of 48,000Hz
+-vv - make the display very verbose and include a VU meter at the bottom of the screen +
+-fdat - sets the format. shorthad for [-f S16_LE -c2 -r48000] (16 bit little endian, 48000, stereo) +
+-c1 - sets number of channels to 1 (mono instead of stereo). Overriding the -fdat+ +
+-D hw:1 or hw:1,0 - uses the default capture device on card 1 +
+-r48000 - bitrate of 48,000Hz +
 
-    Any of these lines will result in the following recording settings:
+Any of these lines will result in the following recording settings:
+
         Recording WAVE '/tmp/test.wav' : Signed 16 bit Little Endian, Rate 48000 Hz, Mono
         Hardware PCM card 1 'C-Media USB Audio Device' device 0 subdevice 0
         Its setup is:
@@ -322,8 +318,8 @@ shutdown -h now
           appl_ptr     : 0
           hw_ptr       : 0
 
-    svxlink can't be running while you are testing because the sound device will be busy and
-    arecord will fail: "arecord: main:682: audio open error: Device or resource busy"
+svxlink can't be running while you are testing because the sound device will be busy and
+arecord will fail: "arecord: main:682: audio open error: Device or resource busy"
 
 =============
 Problems (and fixes) along the way.
