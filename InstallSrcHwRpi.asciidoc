@@ -321,18 +321,23 @@ Any of these lines will result in the following recording settings:
 svxlink can't be running while you are testing because the sound device will be busy and
 arecord will fail: "arecord: main:682: audio open error: Device or resource busy"
 
-=============
-Problems (and fixes) along the way.
-=============
-Compile Problems:
-    NOTE: Most of these are not an issue if you READ THE INSTALL DOCS COMPLETELY FIRST.
 
-    it puts everything in /usr/local - if this isn't what you want (probably not), then change cmake:
+**Problems (and fixes) along the way.** +
+This is a collection of issues that I hit during the setup process.  I tried to document the specific issue and also the fix to the issue.
+
+Compile Problems: +
+**NOTE: Most of these are not an issue if you READ THE INSTALL DOCS COMPLETELY FIRST.**
+
+it puts everything in /usr/local - if this isn't what you want (probably not), then change cmake:
+
     cmake -DCMAKE_INSTALL_PREFIX=/usr -DSYSCONF_INSTALL_DIR=/etc -DLOCAL_STATE_DIR=/var -DUSE_QT=NO ..
 
-    missing libs - svxlink: error while loading shared libraries: libasynccpp.so.1.3:
+missing libs - svxlink: error while loading shared libraries: libasynccpp.so.1.3:
+
             cannot open shared object file: No such file or directory
-    checking with ldd:
+
+checking with ldd:
+
         root@echolink1:/usr/local/bin# ldd ./svxlink
         /usr/lib/arm-linux-gnueabihf/libcofi_rpi.so (0xb6ef4000)
         libsigc-2.0.so.0 => /usr/lib/arm-linux-gnueabihf/libsigc-2.0.so.0 (0xb6ed8000)
@@ -355,7 +360,7 @@ Compile Problems:
         /lib/ld-linux-armhf.so.3 (0xb6f01000)
         libgpg-error.so.0 => /lib/arm-linux-gnueabihf/libgpg-error.so.0 (0xb6978000)
 
-    a simple ldconfig after the compile fixed this one
+a simple ldconfig after the compile fixed this one
 
     missing QT - You have two options for this one, install qt4-dev-tools if you need it, or
     add -DUSE_QT=NO to your cmake flags if you don't.  If you aren't going to use the GUI
