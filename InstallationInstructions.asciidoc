@@ -55,10 +55,10 @@ SvxLink. Find a good spot to unpack and compile the source and cd into that
 directory. Your home directory will do fine for example.
 
 The install step must be done as user root but the rest should be done as an ordinary
-user. The example below will install the SvxLink files in /usr, /etc and /var. You
-will also need to create a system user called 'svxlink' before installing if it
+user. The example below will install the SvxLink files in /usr, /etc and /var. 
+**You will also need to create a system user called 'svxlink' before installing if it
 does not already exist. The 'daemon' group is also needed so if that does not exist
-it must also be created.
+it must also be created.**
 
 [listing]
 ....
