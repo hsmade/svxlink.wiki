@@ -20,7 +20,7 @@ The specific hardware being used is: +
     http://www.amazon.com/Syba-SD-CM-UAUD-Adapter-C-Media-Chipset/dp/B001MSS6CS/ref=sr_1_sc_1?ie=UTF8&qid=1436801525&sr=8-1-spell&keywords=syban+usb+soundcard[USB Soundcard (chipset CM108)] +
     Motorola PM400 mobile radio
 
-.Basic raspbian setup
+.**Basic raspbian setup**
 . write image to SD card
 . enable ssh
 .. connect to serial port https://learn.adafruit.com/adafruits-raspberry-pi-lesson-5-using-a-console-cable/overview
@@ -78,7 +78,7 @@ version 52e98d667b8b6ef27a2df8d817807701057bb30d (clean) (release)
 
 READ ALL THE INSTALL DOCS FIRST: link:InstallationInstructions[Installation Instructions]
 
-.svxlink software setup
+.**svxlink software setup**
 . add svxlink user: +
 The svxlink user needs to have access to gpio and audio, and I also created mine so that it was not possible to log in (as a security item).  You can still su - svxlink once you have logged into the Pi if you need to do things as the svxlink user.
 +
@@ -115,19 +115,19 @@ we will add stuff to rc.local to put it back at boot time
 . configure /etc/svxlink/svxlink.conf
 +
 ----
-        [GLOBAL] Section
-        LOGICS=SimplexLogic
+[GLOBAL] Section
+LOGICS=SimplexLogic
 
-        [SimplexLogic] Section
-        CALLSIGN
+[SimplexLogic] Section
+CALLSIGN
 
-        [Rx1] Section
-        AUDIO_DEV=alsa:plughw:1
+[Rx1] Section
+AUDIO_DEV=alsa:plughw:1
 
-        [Tx1] Section
-        AUDIO_DEV=alsa:plughw:1
-        PTT_TYPE=GPIO
-        PTT_PORT=gpio17
+[Tx1] Section
+AUDIO_DEV=alsa:plughw:1
+PTT_TYPE=GPIO
+PTT_PORT=gpio17
 ----
 +
 . configure /etc/svxlink/svxlink.d/ModuleEchoLink.conf
@@ -139,16 +139,16 @@ PASSWORD
 . set up /etc/rc.local to set gpio pin for PTT
 +
 ----
-        # Echolink GPIO settings
-        # PTT GPIO17 (pin 11) -- I like using pin 11 
-        # because pin 9 is GND (and next to 11)
-        echo 17 > /sys/class/gpio/export
-        echo 'out' > /sys/class/gpio/gpio17/direction
-        echo 0 > /sys/class/gpio/gpio17/value
+# Echolink GPIO settings
+# PTT GPIO17 (pin 11) -- I like using pin 11 
+# because pin 9 is GND (and next to 11)
+echo 17 > /sys/class/gpio/export
+echo 'out' > /sys/class/gpio/gpio17/direction
+echo 0 > /sys/class/gpio/gpio17/value
 
-        #replace /var/spool/svxlink since we put it in tmpfs.
-        cd /var/spool
-        tar zxvf svxlink.tgz
+#replace /var/spool/svxlink since we put it in tmpfs.
+cd /var/spool
+tar zxvf svxlink.tgz
 ----
 . install language pack
 .. You want the 16k sounds - https://github.com/sm0svx/svxlink-sounds-en_US-heather/releases
@@ -161,60 +161,53 @@ PASSWORD
 Pinouts
 ++++++++++++++
 
-----
 Pi Power Button/LED
-    LED Plus (+)  -> P1-8 (GPIO14) - Red
-    LED Minus (-) -> P1-9 (GND)    - Black
-    Power C1      -> P1-6 (GND)    - Black
-    Power NO1     -> P1-5 (GPIO3)  - Blue
-    Power NC1     -> Not Used
 ----
+LED Plus (+)  -> P1-8 (GPIO14) - Red
+LED Minus (-) -> P1-9 (GND)    - Black
+Power C1      -> P1-6 (GND)    - Black
+Power NO1     -> P1-5 (GPIO3)  - Blue
+Power NC1     -> Not Used
 ----
 Audio connections (polarity doesn't matter at the Easy Digi end):
-    Mic
-        Tip         -> Easy Digi "Audio from PC" - green
-        Bottom Ring -> Easy Digi "Audio from PC" - white
-        Middle Ring -> Not Used
-    Headphone
-        Tip         -> Easy Digi "Audio to PC" - blue
-        Bottom Ring -> Easy Digi "Audio to PC" - red
-        Middle Ring -> Not Used
 ----
+Mic
+  Tip         -> Easy Digi "Audio from PC" - green
+  Bottom Ring -> Easy Digi "Audio from PC" - white
+  Middle Ring -> Not Used
+Headphone
+  Tip         -> Easy Digi "Audio to PC" - blue
+  Bottom Ring -> Easy Digi "Audio to PC" - red
+  Middle Ring -> Not Used
 ----
 Line connections:
-    P1-11 (GPIO17) -> Easy Digi RTS - Yellow
-    P1-13 (GPIO27) -> CSQ Enable    - Red (see note #1)
-    P5-7  (GND)    -> Easy Digi GND - Black (see note #2)
-    P1-12 (GPIO18) -> Powerswitch Tail II + - Orange
-    P1-14 (GND)    -> Powerswitch Tail II - - Black
 ----
+P1-11 (GPIO17) -> Easy Digi RTS - Yellow
+P1-13 (GPIO27) -> CSQ Enable    - Red (see note #1)
+P1-14 (GND)    -> Easy Digi GND - Black
 ----
 Radio Pinout:
-    Pin2 - Ext Mic Audio - White      -> Easy Digi Mic In
-    Pin3 - Ext Mic PTT   - Brown/Blue -> Easy Digi PTT Hi
-    Pin7 - Ground        - Black      -> Easy Digi GND
-    Pin11 - RX Audio out - Green      -> Easy Digi Rx Audio
-    Pin14 - CSQ Enable   - Red        -> Pi P1-13 (GPIO27) (see note #1)
-
-    NOTE #1: This is a passthru on Red from the radio directly to the
-        RPi through the Easy Digi.  It's not actually connected to anything
-        inside the Easy Digi.  It's purely for cleanliness of the wires.
-    NOTE #2: This is a special case of using the P5 header that is
-        available on the Pi B (rev 2) only as a soldered extra.  Most Pis do not
-        have this as an option.  You will have to double-up on another ground
-        pin or use a different unused one (e.g., P1-20).
 ----
-=============
-Software setup
-=============
+Pin2 - Ext Mic Audio - White      -> Easy Digi Mic In
+Pin3 - Ext Mic PTT   - Brown/Blue -> Easy Digi PTT Hi
+Pin7 - Ground        - Black      -> Easy Digi GND
+Pin11 - RX Audio out - Green      -> Easy Digi Rx Audio
+Pin14 - CSQ Enable   - Red        -> Pi P1-13 (GPIO27) (see note #1)
 
-    The power button was inspired by the need to gracefully shut down
-    the Pi to avoid corrupting the SD card, and have a visual indicator to
-    know if it was turned on or not.  To that end, I borrowed from
-    the Adafruit retrocade project; specifically an adaptation I found on
+NOTE #1: This is a passthru on Red from the radio directly to the
+    RPi through the Easy Digi.  It's not actually connected to anything
+    inside the Easy Digi.  It's purely for cleanliness of the wires.
+----
+
+==== Software setup ====
+
+    The power button was inspired by the need to gracefully shut down +
+    the Pi to avoid corrupting the SD card, and have a visual indicator to +
+    know if it was turned on or not.  To that end, I borrowed from +
+    the Adafruit retrocade project; specifically an adaptation I found on +
     philtopia.com: http://www.philtopia.com/?p=1823
 
-    I have the retrocade code (renamed to button-monitor) loading in
+    I have the retrocade code (renamed to button-monitor) loading in +
     rc.local and monitoring GPIO3:
 
         # Enable the button monitor for graceful shutdown
