@@ -158,7 +158,7 @@ tar zxvf svxlink.tgz
 
 **Pinouts**
 
-Pi Power Button/LED
+Pi https://www.adafruit.com/products/560[Power Button/LED]
 ----
 LED Plus (+)  -> P1-8 (GPIO14) - Red
 LED Minus (-) -> P1-9 (GND)    - Black
