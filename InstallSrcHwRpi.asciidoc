@@ -322,11 +322,12 @@ svxlink can't be running while you are testing because the sound device will be 
 arecord will fail: "arecord: main:682: audio open error: Device or resource busy"
 
 
-**Problems (and fixes) along the way.** +
+==== Problems (and fixes) along the way. ====
+
 This is a collection of issues that I hit during the setup process.  I tried to document the specific issue and also the fix to the issue.
 
-Compile Problems: +
-**NOTE: Most of these are not an issue if you READ THE INSTALL DOCS COMPLETELY FIRST.**
+**Compile Problems: +
+NOTE: Most of these are not an issue if you READ THE INSTALL DOCS COMPLETELY FIRST.
 
 it puts everything in /usr/local - if this isn't what you want (probably not), then change cmake:
 
@@ -362,17 +363,17 @@ checking with ldd:
 
 a simple ldconfig after the compile fixed this one
 
-    missing QT - You have two options for this one, install qt4-dev-tools if you need it, or
-    add -DUSE_QT=NO to your cmake flags if you don't.  If you aren't going to use the GUI
-    client Qtel, you don't need it.  Removing it will probably save some compile time, too.
+missing QT - You have two options for this one, install qt4-dev-tools if you need it, or
+add -DUSE_QT=NO to your cmake flags if you don't.  If you aren't going to use the GUI
+client Qtel, you don't need it.  Removing it will probably save some compile time, too.
 
-    make doc fails - install groff first.  Might need Doxygen too, but it compiles without it
+make doc fails - install groff first.  Might need Doxygen too, but it compiles without it
                     (and Doxygen is 1GB of crap you don't need on disk)
 
-    TK errors - cmake generates the following.  It's unclear if it's a problem (it compiles fine).
-                This shouldn't happen if you install the tcl-dev and tk-dev packages
-        -- Could NOT find TCLTK (missing:  TK_LIBRARY TK_INCLUDE_PATH)
-        -- Could NOT find TK (missing:  TK_LIBRARY TK_INCLUDE_PATH)
+TK errors - cmake generates the following.  It's unclear if it's a problem (it compiles fine).
+This shouldn't happen if you install the tcl-dev and tk-dev packages +
+        -- Could NOT find TCLTK (missing:  TK_LIBRARY TK_INCLUDE_PATH) +
+        -- Could NOT find TK (missing:  TK_LIBRARY TK_INCLUDE_PATH) +
 
 -------------
     Audio HISS in repeater RF audio - This one is really making me nuts.
