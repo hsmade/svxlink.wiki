@@ -201,56 +201,52 @@ NOTE #1: This is a passthru on Red from the radio directly to the
 
 ==== Software setup ====
 
-    The power button was inspired by the need to gracefully shut down +
-    the Pi to avoid corrupting the SD card, and have a visual indicator to +
-    know if it was turned on or not.  To that end, I borrowed from +
-    the Adafruit retrocade project; specifically an adaptation I found on +
-    philtopia.com: http://www.philtopia.com/?p=1823
+The power button was inspired by the need to gracefully shut down +
+the Pi to avoid corrupting the SD card, and have a visual indicator to +
+know if it was turned on or not.  To that end, I borrowed from +
+the Adafruit retrocade project; specifically an adaptation I found on +
+philtopia.com: http://www.philtopia.com/?p=1823
 
-    I have the retrocade code (renamed to button-monitor) loading in +
-    rc.local and monitoring GPIO3:
+I have the retrocade code (renamed to button-monitor) loading in +
+rc.local and monitoring GPIO3:
 
-        # Enable the button monitor for graceful shutdown
-        /root/button-monitor &
+----
+# Enable the button monitor for graceful shutdown
+/root/button-monitor &
+----
 
-    It allows me to do a long press to trigger a shutdown (actually calling
-    a bash script called system-down.sh) that flashes the LED and then
-    calls a shutdown.  A trick with GPIO3 is if it's jumpered to Ground when
-    the system is off, it will start the Pi, so the one button can be used
-    for both startup and shutdown. The code I'm using in the shell script
-    is:
+It allows me to do a long press to trigger a shutdown (actually calling
+a bash script called system-down.sh) that flashes the LED and then
+calls a shutdown.  A trick with GPIO3 is if it's jumpered to Ground when
+the system is off, it will start the Pi, so the one button can be used
+for both startup and shutdown. The code I'm using in the shell script
+is:
+----
+#!/bin/bash
+#
+# system-down.sh
+#
+# Shell script that is called by button-monitor to gracefully
+# shut down the pi.  This way, we can make changes to the
+# env, look for error codes, etc and fix things without
+# recompiling all the time.
 
-    #!/bin/bash
-    #
-    # system-down.sh
-    #
-    # Shell script that is called by button-monitor to gracefully
-    # shut down the pi.  This way, we can make changes to the
-    # env, look for error codes, etc and fix things without
-    # recompiling all the time.
+# Change LED to be an output
+echo 14 > /sys/class/gpio/export
+echo 'out' > /sys/class/gpio/gpio14/direction
 
-    # Change LED to be an output
-    echo 14 > /sys/class/gpio/export
-    echo 'out' > /sys/class/gpio/gpio14/direction
+for blink in {1..7}
+do
+    echo 0 > /sys/class/gpio/gpio14/value
+    sleep .2
+    echo 1 > /sys/class/gpio/gpio14/value
+    sleep .2
+done
 
-    for blink in {1..7}
-    do
-      echo 0 > /sys/class/gpio/gpio14/value
-      sleep .2
-      echo 1 > /sys/class/gpio/gpio14/value
-      sleep .2
-    done
+shutdown -h now
+----
 
-    shutdown -h now
-
-
-    We could probably just use GPIO17 in ALT3 to access UART_RTS0; the only reason for needing the
-    UART_CTS0 on GPIO30 (ALT3) seems to be if we were getting COS from a direct repeater
-    connection.  Since we aren't doing that, it isn't needed (and soldering the pins on P5 was
-    likely a waste of time).  Specifically, using SQL_VOX needs only RTS and GND (Pins 11 and 9).
-
-------
-A few notes about finding hardware info and testing:
+**A few notes about finding hardware info and testing:**
     First off, figuring out the actual HW.  If you want to list the output devices, use aplay; if
     you want the input devices, use arecord:
 
