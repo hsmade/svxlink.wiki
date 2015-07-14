@@ -75,8 +75,9 @@ Copyright (c) 2012 Broadcom
 version 52e98d667b8b6ef27a2df8d817807701057bb30d (clean) (release)
 ----
 
+
+READ ALL THE INSTALL DOCS FIRST: link:SvxLink[InstallationInstructions]
 .svxlink software setup
-READ ALL THE INSTALL DOCS FIRST: link:SvxLink[InstallationInstructions] +
 . add svxlink user: sudo useradd -c "Echolink user" -G gpio,audio -d /home/svxlink -m -s /sbin/nologin svxlink
 . install needed libs (for debian-specific example see link:SvxLink[InstallSrcDebian])
         sudo apt-get install cmake libsigc++-2.0-dev libasound2-dev \
