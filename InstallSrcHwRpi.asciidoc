@@ -51,18 +51,29 @@ tmpfs    /var/spool/svxlink    tmpfs    defaults,noatime,nosuid,size=100m    0 0
 ... sudo apt-get remove dphys-swapfile
 .. reboot
 . run rpi-update for firmware updates - This is crucial for USB soundcard support
-.. noticed a funky problem with rpi-update.  It will try to update the tool when it runs.  This could be a problem, so tell it not to update itself when it runs: +
-            sudo UPDATE_SELF=0 rpi-update +
-            precheck (on my Pi B rev 2): +
-                /opt/vc/bin/vcgencmd version +
-                Feb 14 2015 22:17:16 +
-                Copyright (c) 2012 Broadcom +
-                version 7789db485409720b0e523a3d6b86b12ed56fd152 (clean) (release) +
-            post check: +
-                pi@echolink1 ~ $ /opt/vc/bin/vcgencmd version +
-                Apr  6 2015 13:26:19 +
-                Copyright (c) 2012 Broadcom +
-                version 52e98d667b8b6ef27a2df8d817807701057bb30d (clean) (release)
+.. noticed a funky problem with rpi-update.  It will try to update the tool when it runs.  This could be a problem, so tell it not to update itself when it runs: 
++
+----
+sudo UPDATE_SELF=0 rpi-update
+----
++
+precheck (on my Pi B rev 2):
++
+----
+/opt/vc/bin/vcgencmd version
+Feb 14 2015 22:17:16
+Copyright (c) 2012 Broadcom
+version 7789db485409720b0e523a3d6b86b12ed56fd152 (clean) (release)
+----
++
+post check:
++
+----
+pi@echolink1 ~ $ /opt/vc/bin/vcgencmd version
+Apr  6 2015 13:26:19
+Copyright (c) 2012 Broadcom
+version 52e98d667b8b6ef27a2df8d817807701057bb30d (clean) (release)
+----
 
 2. svxlink software setup
     READ ALL THE INSTALL DOCS FIRST: https://github.com/sm0svx/svxlink/wiki/InstallationInstructions
