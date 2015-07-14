@@ -107,6 +107,7 @@ cmake -DCMAKE_INSTALL_PREFIX=/usr -DSYSCONF_INSTALL_DIR=/etc -DLOCAL_STATE_DIR=/
 . under /var/spool, tar up the svxlink directory since this is in memory and the contents will be removed on a reboot
 +
 ----
+cd /var/spool
 tar zcvf svxlink.tgz svxlink
 ----
 +
@@ -129,11 +130,13 @@ we will add stuff to rc.local to put it back at boot time
         PTT_PORT=gpio17
 ----
 +
-    f. configure /etc/svxlink/svxlink.d/ModuleEchoLink.conf
-        CALLSIGN
-        PASSWORD
+. configure /etc/svxlink/svxlink.d/ModuleEchoLink.conf
+CALLSIGN
+PASSWORD
 
-    g. set up /etc/rc.local to set gpio pin for PTT
+. set up /etc/rc.local to set gpio pin for PTT
++
+----
         # Echolink GPIO settings
         # PTT GPIO17 (pin 11) -- I like using pin 11 because pin 9 is GND (and next to 11)
         echo 17 > /sys/class/gpio/export
@@ -143,9 +146,9 @@ we will add stuff to rc.local to put it back at boot time
         #replace /var/spool/svxlink since we put it in tmpfs.
         cd /var/spool
         tar zxvf svxlink.tgz
-
-    h. install language pack
-        i. You want the 16k sounds - https://github.com/sm0svx/svxlink-sounds-en_US-heather/releases
+----
+. install language pack
+.. You want the 16k sounds - https://github.com/sm0svx/svxlink-sounds-en_US-heather/releases
 
 
 =============
