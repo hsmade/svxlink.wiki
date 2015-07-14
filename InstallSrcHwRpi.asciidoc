@@ -75,29 +75,29 @@ Copyright (c) 2012 Broadcom
 version 52e98d667b8b6ef27a2df8d817807701057bb30d (clean) (release)
 ----
 
-2. svxlink software setup
-    READ ALL THE INSTALL DOCS FIRST: https://github.com/sm0svx/svxlink/wiki/InstallationInstructions
-    a. add svxlink user: sudo useradd -c "Echolink user" -G gpio,audio -d /home/svxlink -m -s /sbin/nologin svxlink
-    b. install needed libs (for debian-specific example see https://github.com/sm0svx/svxlink/wiki/InstallSrcDebian)
+.svxlink software setup
+    READ ALL THE INSTALL DOCS FIRST: link:SvxLink[InstallationInstructions]
+. add svxlink user: sudo useradd -c "Echolink user" -G gpio,audio -d /home/svxlink -m -s /sbin/nologin svxlink
+. install needed libs (for debian-specific example see link:SvxLink[InstallSrcDebian])
         sudo apt-get install cmake libsigc++-2.0-dev libasound2-dev \
                             libpopt-dev libgcrypt11-dev tk-dev libgsm1-dev libspeex-dev libopus-dev groff
-    c. grab source from GitHub
-        i. download svxlink-master.zip from main Git Repo page
-            A. There are actually a few options for this:
-                1. Latest stable (but old): https://github.com/sm0svx/svxlink/releases/tag/14.08
-                2. Latest zip/tgz from the main page: http://www.svxlink.org
-                3. Latest master from Git tree (what I used): https://github.com/sm0svx/svxlink
-        ii. expand in /tmp
-        iii. follow INSTALL docs with the following cmake options:
-            cmake -DCMAKE_INSTALL_PREFIX=/usr \
-                    -DSYSCONF_INSTALL_DIR=/etc \
+. grab source from GitHub
+.. download svxlink-master.zip from main Git Repo page
+... There are actually a few options for this:
+.... Latest stable (but old): https://github.com/sm0svx/svxlink/releases/tag/14.08
+.... Latest zip/tgz from the main page: http://www.svxlink.org
+.... Latest master from Git tree (what I used): https://github.com/sm0svx/svxlink
+.. expand in /tmp
+.. follow INSTALL docs with the following cmake options: +
+            cmake -DCMAKE_INSTALL_PREFIX=/usr \ +
+                    -DSYSCONF_INSTALL_DIR=/etc \ +
                     -DLOCAL_STATE_DIR=/var -DUSE_OSS=NO -DUSE_QT=NO ..
-        iv. make && make doc
-        v. as root:  ldconfig && make install
-    d. under /var/spool, tar up the svxlink directory since this is in memory and the contents will be removed on a reboot
-        tar zcvf svxlink.tgz svxlink
-        we will add stuff to rc.local to put it back at boot time
-    e. configure /etc/svxlink/svxlink.conf
+.. make && make doc
+.. as root:  ldconfig && make install
+. under /var/spool, tar up the svxlink directory since this is in memory and the contents will be removed on a reboot
+        tar zcvf svxlink.tgz svxlink +
+        we will add stuff to rc.local to put it back at boot time +
+. configure /etc/svxlink/svxlink.conf
         [GLOBAL] Section
         LOGICS=SimplexLogic
 
@@ -564,4 +564,3 @@ Compile Problems:
     info
 
     FIXED: The current master branch has this updated
-
