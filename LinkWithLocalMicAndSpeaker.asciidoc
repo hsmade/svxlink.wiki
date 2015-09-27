@@ -49,7 +49,7 @@ TYPE=Simplex
 RX=RxMike
 TX=TxSpkr
 CALLSIGN=SM0SVX
-EVENT_HANDLER=/usr/share/svxlink/sounds/events.tcl
+EVENT_HANDLER=/usr/share/svxlink/events.tcl
 ....
 
 A section is needed to define the link between the two logics:
@@ -84,13 +84,15 @@ The "TX" is even more simple to configure:
 TYPE=Local
 AUDIO_DEV=/dev/dsp
 AUDIO_CHANNEL=1
-PTT_PORT=NONE
+PTT_TYPE=NONE
 ....
 
 Since you have defined a new logic core, a corresponding TCL event handler need
 to be added as well. In the default installation the event handler files are
-located in `/usr/share/svxlink/sounds/events.d/`. Copy `SimplexLogic.tcl` to
-`MicSpkrLogic.tcl`. Edit `MicSpkrLogic.tcl` and change "namespace eval
+located in `/usr/share/svxlink/events.d/`. Modifications should not be done
+directly in this directory though but instead should a directory called "local"
+be created under the events.d directory. Copy `SimplexLogic.tcl` to
+`local/MicSpkrLogic.tcl`. Edit `MicSpkrLogic.tcl` and change "namespace eval
 SimplexLogic" to "namespace eval MicSpkrLogic".
 
 After restarting SvxLink, the link between the logics should activate
