@@ -80,6 +80,29 @@ or possibly
 Help on using Qt Linguist is available inside the application so I won't repeat
 any of it here.
 
+=== Testing your work ===
+To test your work you must first process your ts-file into a qm-file. This is
+normally done during the SvxLink build process but Qt linguist can also be used
+to process one single file. In the application menu, select 'File/Release' or
+'File/Release As...' and the qm-file will be created.
+
+For Qtel to find your new translation file it need to be copied to the correct
+directory. Where Qtel look for translation files depend on how it was built.
+It is possible to change the path during the build process. The most common
+paths are:
+
+  /usr/share/qtel/translations
+  /usr/local/share/qtel/translations
+
+If your system is set up to use the language that you just created a
+translation for, Qtel should now automatically use your language file. If you
+are not running your desktop in the language you just created a translation for
+it is possible to force qtel to use a specific language. This is done by
+setting the 'LC_MESSAGES' environment variable before running Qtel. For
+example:
+
+  LC_MESSAGES=sv qtel
+
 === Submitting your work ===
 When you are done, compress the file:
 
