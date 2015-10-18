@@ -111,5 +111,7 @@ When you are done, compress the file:
 Then send it to the mailto:svxlink-devel@lists.sourceforge.net[svxlink-devel
 mailing list].
 
-If you are able to handle Git and GitHub, it is of course also OK to submit the
-new translation file as a pull request. It should then be uncomressed.
+If you are able to handle Git and GitHub, it is of course also OK (or even
+preferable) to submit the new translation file as a pull request. It should
+then be in uncomressed form and put into the 'src/qtel/translations' source
+directory.
