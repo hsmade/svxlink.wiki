@@ -12,7 +12,7 @@ for the project maintainer, expect the process to take a lot of time.
 All new features should be developed using the latest code from Git. The
 forking workflow should be used on GitHub to contribute to the project.
 
-=== GitHub praparations ===
+=== GitHub preparations ===
 To be able to contribute you must have a GitHub account. Head over to
 http://github.com[GitHub] to create an account if you don't already have one.
 
@@ -83,10 +83,10 @@ nothing to commit, working directory clean
 ==== Implement the feature ====
 Now you can start developing the new feature. Committing changes in Git is a
 two step process. First both new and changed files will have to be added to
-something called the index or staging area. It's the files added to the index
-that will later be comitted. In this example the INSTALL file have been changed
-and a README file have been added. Using the status command will look like
-this:
+something called the index, or staging area. It's the files added to the index
+that will later be committed. In this example the INSTALL file has been
+changed and a README file has been added. Using the status command will look
+like this:
 
 ----
 $ git status
@@ -221,6 +221,34 @@ documentation so that all side-effects are well understood. It is of course ok
 to add new commits but just don't change already existing ones.
 
 ==== Create a pull request ====
+Before creating a pull request, inspect the diff so that you are really sure of
+what you are going to submit. Make sure that you have not changed anything
+unintentionally.
+
+----
+$ git fetch upstream
+$ git diff upstream/master..
+----
+
+NOTE: If you believe that the upstream master branch has changed since you
+created your task branch, first do a merge as described in
+<<work_on_pull_request>>. A typical sign of that the master branch have changed
+is that you see deleted code in the diff that you know you did not delete. The
+diff tool will see that the newly added code in the master branch is missing
+from your branch so it assumes you have deleted it.
+
+A common problem is that the editor has automatically stripped away trailing
+spaces.  Even if this normally is a good thing to do it can cause chaos when
+later trying to do a merge. Two branches that would not normally conflict can
+have a lot of conflicts due to the changes in whitespace. Also it is very hard
+to inspect a patch if most of the changes are whitespace changes. The real
+changes will get lost in the "noise".
+
+Another case where unintentional changes may slip into a branch is if the
+master branch has been modified in your own fork of the main repository.  Never
+do ANY changes in your own master branch. It should be an exact copy of the
+upstream master branch.
+
 When you are done with your branch and want to contribute it back to the
 SvxLink main distribution, go to the GitHub web page for your repository. There
 you will find your recently pushed branches and a button next to it saying
@@ -228,6 +256,7 @@ you will find your recently pushed branches and a button next to it saying
 Enter detailed information describing the changes. A notification will now be
 sent to the original repository owner.
 
+[[work_on_pull_request]]
 ==== Work on the pull request ====
 Changes can be discussed in the pull request (PR). Changes can be done to the
 branch until its quality is satisfactory.
