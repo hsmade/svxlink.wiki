@@ -232,10 +232,10 @@ $ git diff upstream/master..
 
 NOTE: If you believe that the upstream master branch has changed since you
 created your task branch, first do a merge as described in
-<<work_on_pull_request>>. A typical sign of that the master branch have changed
-is that you see deleted code in the diff that you know you did not delete. The
-diff tool will see that the newly added code in the master branch is missing
-from your branch so it assumes you have deleted it.
+<<work-on-the-pull-request>>. A typical sign of that the master branch have
+changed is that you see deleted code in the diff that you know you did not
+delete. The diff tool will see that the newly added code in the master branch
+is missing from your branch so it assumes you have deleted it.
 
 A common problem is that the editor has automatically stripped away trailing
 spaces.  Even if this normally is a good thing to do it can cause chaos when
@@ -256,7 +256,6 @@ you will find your recently pushed branches and a button next to it saying
 Enter detailed information describing the changes. A notification will now be
 sent to the original repository owner.
 
-[[work_on_pull_request]]
 ==== Work on the pull request ====
 Changes can be discussed in the pull request (PR). Changes can be done to the
 branch until its quality is satisfactory.
