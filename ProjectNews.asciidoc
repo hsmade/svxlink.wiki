@@ -4,7 +4,7 @@
 :dl_url_base: https://github.com/sm0svx/svxlink/releases/tag
 
 
-[[30Jun2014Version13121released]]
+[[Jun302014Version13121released]]
 == 30 Jun 2014: Version 13.12.1 released ==
 This is a bugfix release which fix a number of bugs that were present in the
 13.12 release. The most fatal bugs that were fixed caused the voter to crash
@@ -15,7 +15,7 @@ Read the full link:{cl_url_base}/13.12.1/src/doc/README-13.12.1.md[ChangeLog]
 and link:{dl_url_base}/13.12.1[download the release].
 
 
-[[29Jun2014ProjectmovedtoGitHub]]
+[[Jun292014ProjectmovedtoGitHub]]
 == 29 Jun 2014: Project moved to GitHub ==
 The SvxLink project has now moved to GitHub from SourceForge. The main reason
 for the move was that it was desired to change the version control system from
@@ -26,7 +26,7 @@ SvxLink also now have its own domain, http://svxlink.org/. The homepage is
 hosted by GitHub Pages.
 
 
-[[01Dec2013Version1312released]]
+[[Dec012013Version1312released]]
 == 01 Dec 2013: Version 13.12 released ==
 The biggest news in this release are: improved logic linking, improved QSO
 recorder, support for squelch on GPIO, improved pre- and deemphasis filters.
@@ -58,7 +58,7 @@ previous release.
 http://sourceforge.net/projects/svxlink/files/sounds/13.12/
 
 
-[[29Jul2013Version1307released]]
+[[Jul292013Version1307released]]
 == 29 Jul 2013: Version 13.07 released ==
 The biggest news in this release is support for link:EchoLink[EchoLink] proxy. While
 implementing that, the handling of server specifications were also improved
@@ -78,7 +78,7 @@ previous release. Only the name of the 8k file was changed.
 http://sourceforge.net/projects/svxlink/files/sounds/13.07/
 
 
-[[06Jun2013Version1306released]]
+[[Jun062013Version1306released]]
 == 06 Jun 2013: Version 13.06 released ==
 One of the most notable changes in this release is that the internal sampling
 rate have gone from 8kHz to 16kHz. This will extend the available theoretical
@@ -102,7 +102,7 @@ previous release:
 http://sourceforge.net/projects/svxlink/files/sounds/13.06/
 
 
-[[08Mar2013Version1303released]]
+[[Mar082013Version1303released]]
 == 08 Mar 2013: Version 13.03 released ==
 SvxLink 13.03 has been released!
 
@@ -128,7 +128,7 @@ previous release:
 http://sourceforge.net/projects/svxlink/files/sounds/13.03/
 
 
-[[14May2011Version1105released]]
+[[May142011Version1105released]]
 == 14 May 2011: Version 11.05 released ==
 After over two years a new version of SvxLink have now been released. During the two years a lot of new features have been added and a lot of bugs have been fixed. The most important changes are:
 
@@ -148,7 +148,7 @@ After over two years a new version of SvxLink have now been released. During the
 The complete ChangeLogs are available on the link:https://sourceforge.net/projects/svxlink/files/svxlink/11.05/[download page].
 
 
-[[26Apr2009Version090426released]]
+[[Apr262009Version090426released]]
 == 26 Apr 2009: Version 090426 released ==
 SvxLink Server now have a new DTMF decoder and also a new tone detector. The SpanDSP library is no longer required. The link:RemoteTrx[RemoteTrx] protocol have been improved with audio compression and authentication.
 
@@ -163,7 +163,7 @@ As usual, be sure to check out the link:http://sourceforge.net/project/shownotes
 '''
 
 
-[[31Jul2008Version080730released]]
+[[Jul312008Version080730released]]
 == 31 Jul 2008: Version 080730 released ==
 This is mostly a bugfix release. That does not mean it isn't important. It fixes a number of serious bugs that was present in the previous release. This one should be much more stable.
 
@@ -174,7 +174,7 @@ As usual, be sure to check out the link:http://sourceforge.net/project/shownotes
 '''
 
 
-[[18May2008Version080518released]]
+[[May182008Version080518released]]
 == 18 May 2008: Version 080518 released ==
 The most important change in this release is internal. Most of the audio handling code in SvxLink has been rewritten. This has made it possible to implement a couple of new features and will make it easier to implement audio related features in the future. Other changes include:
 
@@ -188,7 +188,7 @@ As usual, be sure to check out the link:http://svxlink.sourceforge.net/%C2%A0htt
 '''
 
 
-[[03Jan2008Version080102released]]
+[[Jan032008Version080102released]]
 == 03 Jan 2008: Version 080102 released ==
 This release is a minor update to SvxLink. The most important changes are listed below.
 
@@ -201,7 +201,7 @@ As usual, be sure to check out the link:http://sf.net/project/shownotes.php?rele
 '''
 
 
-[[15Apr2007Version070415released]]
+[[Apr152007Version070415released]]
 == 15 Apr 2007: Version 070415 released ==
 It's been way more than a year since the latest release. That does not mean that it has not happend anything during this time. I have just not found a suitable point in the development process that felt good for a new release. The most important changes are:
 
@@ -225,8 +225,8 @@ As usual, be sure to check out the link:http://sf.net/project/shownotes.php?rele
 '''
 
 
-[[2Dec2005Version051202released]]
-== 2 Dec 2005: Version 051202 released ==
+[[Dec022005Version051202released]]
+== 02 Dec 2005: Version 051202 released ==
 Ok, time for another release. There was just too much small things in the ChangeLogs to wait with a release any longer. Hopefully, this release is bug free ;-)
 
     * Bugfix: The SvxLink server would crash when recording voice mails on other distributions than Fedora.
@@ -240,8 +240,8 @@ Be sure to check out the link:http://sf.net/project/shownotes.php?release_id=375
 '''
 
 
-[[9Oct2005Version051009released]]
-== 9 Oct 2005: Version 051009 released ==
+[[Oct092005Version051009released]]
+== 09 Oct 2005: Version 051009 released ==
 The biggest reason for this release is that a couple of serious bugs have been fixed. The most important changes are:
 
     * Bugfix in the networking code which caused the svxlink server to crash or hang.
@@ -253,7 +253,7 @@ Be sure to check out the link:http://sf.net/project/shownotes.php?release_id=362
 '''
 
 
-[[14Aug2005Version050814released]]
+[[Aug142005Version050814released]]
 == 14 Aug 2005: Version 050814 released ==
 Hmmm... Let's face it. I will not be able to release more than two times per year but I guess you have all noticed that already. Sooo... here is a brand new release for you to play with.
 For all of you running Qtel nothing have happened besides some bugfixes in libraries that are shared between Qtel and the SvxLink server. The SvxLink server is still the focus for my interest. The most important changes are:
@@ -271,7 +271,7 @@ Be sure to check out the link:http://sf.net/project/shownotes.php?release_id=349
 '''
 
 
-[[25Mar2005Version050325released]]
+[[Mar252005Version050325released]]
 == 25 Mar 2005: Version 050325 released ==
 Time for another release. It's been six months since the last release. It didn't happen very much during the end of the last year so there really was no reason to make a new release. The last months I have been working a little bit on the SvxLink server. What's new then:
 
@@ -286,7 +286,7 @@ Check out the link:http://sf.net/project/shownotes.php?release_id=315589[ChangeL
 '''
 
 
-[[26Sep2004Version040926released]]
+[[Sep262004Version040926released]]
 == 26 Sep 2004: Version 040926 released ==
 Hmmm... I aimed at making one release per month. I guess I failed... There was just too much fun stuff to poke around with so the thing would never achive release quality. And there were some bugs that just refused to go away. But now it's here; the best release ever of SvxLink :-)
 
@@ -302,7 +302,7 @@ Qtel didn't change much. The IP-address in the station list have been replaced w
 '''
 
 
-[[27May2004Version040527released]]
+[[May272004Version040527released]]
 == 27 May 2004: Version 040527 released ==
 So, finally I have assembled a new release of SvxLink. One of the news is improved support for Alsa OSS emulation. Binary packages are now also available for Fedora Core 2.
 
@@ -313,7 +313,7 @@ Unfortunately I have no real repeater hardware to try my software on so the repe
 '''
 
 
-[[17Apr2004Goodandbadnews]]
+[[Apr172004Goodandbadnews]]
 == 17 Apr 2004: Good and bad news ==
 The good news are that I'm back from my skiing holiday and no bones are broken.
 
@@ -324,19 +324,19 @@ I also discovered that the DTMF detector is a little sensitive to speech. It det
 '''
 
 
-[[07Apr2004Webpagestouchupandmoredocumentation]]
+[[Apr072004Webpagestouchupandmoredocumentation]]
 == 07 Apr 2004: Web pages touch up and more documentation ==
 Updated the web pages a bit and moved the menus from the top to the left. Also added some user documentation for Qtel and the SvxLink server.
 
 I will be gone skiing for a week now so if I don't answer your mails that's why. I hope to find some mails from people that have tried the SvxLink server or Qtel when I come home :-)
 
 
-[[05Apr2004MoreRPMSanddocumentation]]
+[[Apr052004MoreRPMSanddocumentation]]
 == 05 Apr 2004: More RPMS and documentation ==
 RPMS are now available for Red Hat Linux 9. I have also whipped together some installation documents. No usage document yet though. Try pressing 0# when you have the svxlink server running to get some help.
 
 
-[[04Apr2004Wehavetranscieverconnection]]
+[[Apr042004Wehavetranscieverconnection]]
 == 04 Apr 2004: We have transciever connection! ==
 So, here goes. The first try at link:EchoLink[EchoLink] "sysop mode" grew into a pretty general voice services system for ham radio use. The svxlink server is a standalone server that is connected to a transciever. Voice services modules can then be loaded into the system. Existing modules right now are: a help system, a parrot module that plays back everything you say to it and an link:EchoLink[EchoLink] connection module.
 
@@ -345,37 +345,37 @@ There is a lack of documentation at the moment but I'll try to get some up as so
 '''
 
 
-[[16Mar2004Stillalive]]
+[[Mar162004Stillalive]]
 == 16 Mar 2004: Still alive... ==
 I just want to say that the project is still alive. It is just a little slow. I am now working on a stand alone link daemon. It is operational but there are still some work to be done to make it really usable. I will check in some code some time the following weeks.
 
 
-[[18Nov2003Cleanedupthewebpagesabit]]
+[[Nov182003Cleanedupthewebpagesabit]]
 == 18 Nov 2003: Cleaned up the web pages a bit ==
 The web pages should be operational now. It should be possible to check out from CVS and compile.
 
 
-[[03Jul2003ProjecthasbeenregisteredatSourceForge]]
+[[Jul032003ProjecthasbeenregisteredatSourceForge]]
 == 03 Jul 2003: Project has been registered at SourceForge ==
 The project has now been registered at link:https://sourceforge.net/projects/svxlink/[SourceForge]. I will start moving everything over there as soon as I have figured out how everything works.
 
 '''
 
 
-[[30Jun2003SiteissearchableviaGoogle]]
+[[Jun302003SiteissearchableviaGoogle]]
 == 30 Jun 2003: Site is searchable via Google ==
 I saw that this site has now appeared in the Google search engine. I guess people will start finding this page then. I have not made any announcements yet because of a problem I encountered. The problem is with audio boards/OSS drivers that does not support playing sounds in mono. I have made a fix so that it should work in stereo mode as well. However, when I tested this the mic gain was _very_ high. I could not make it work properly. I have probably made something really stupid but I can't figure out what. Please tell me if you know.
 
 '''
 
 
-[[04May2003Websiteisup]]
+[[May042003Websiteisup]]
 == 04 May 2003: Website is up ==
 Put up the website to prepare for the first release of Qtel.
 
 '''
 
 
-[[08Mar2003Firstrowshacked]]
+[[Mar082003Firstrowshacked]]
 == 08 Mar 2003: First rows hacked ==
 The day when it all began. The first rows of code were written.
