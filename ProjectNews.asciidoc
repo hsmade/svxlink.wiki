@@ -215,7 +215,6 @@ A number of bugs have been fixed.
 
 As usual, be sure to check out the link:http://sourceforge.net/project/shownotes.php?release_id=678472[ChangeLog] for more detailed information.
 
-'''
 
 
 [[Jul312008Version080730released]]
@@ -226,7 +225,6 @@ TCL 8.5 is now supported which seem to be the default on newer distributions lik
 
 As usual, be sure to check out the link:http://sourceforge.net/project/shownotes.php?release_id=616650[ChangeLog] for more detailed information.
 
-'''
 
 
 [[May182008Version080518released]]
@@ -240,7 +238,6 @@ The most important change in this release is internal. Most of the audio handlin
 
 As usual, be sure to check out the link:http://svxlink.sourceforge.net/%C2%A0http://sourceforge.net/project/shownotes.php?release_id=600206[ChangeLog] for more detailed information.
 
-'''
 
 
 [[Jan032008Version080102released]]
@@ -253,7 +250,6 @@ This release is a minor update to SvxLink. The most important changes are listed
 
 As usual, be sure to check out the link:http://sf.net/project/shownotes.php?release_id=565393[ChangeLog] for more detailed information.
 
-'''
 
 
 [[Apr152007Version070415released]]
@@ -277,7 +273,6 @@ It's been way more than a year since the latest release. That does not mean that
 
 As usual, be sure to check out the link:http://sf.net/project/shownotes.php?release_id=501335[ChangeLog] for more detailed information.
 
-'''
 
 
 [[Dec022005Version051202released]]
@@ -292,7 +287,6 @@ Ok, time for another release. There was just too much small things in the Change
 
 Be sure to check out the link:http://sf.net/project/shownotes.php?release_id=375500[ChangeLog] for more detailed information.
 
-'''
 
 
 [[Oct092005Version051009released]]
@@ -305,7 +299,6 @@ The biggest reason for this release is that a couple of serious bugs have been f
 
 Be sure to check out the link:http://sf.net/project/shownotes.php?release_id=362318[ChangeLog] for more detailed information.
 
-'''
 
 
 [[Aug142005Version050814released]]
@@ -323,7 +316,6 @@ For all of you running Qtel nothing have happened besides some bugfixes in libra
 
 Be sure to check out the link:http://sf.net/project/shownotes.php?release_id=349143[ChangeLog] for more detailed information.
 
-'''
 
 
 [[Mar252005Version050325released]]
@@ -338,7 +330,6 @@ Time for another release. It's been six months since the last release. It didn't
 
 Check out the link:http://sf.net/project/shownotes.php?release_id=315589[ChangeLog] for more detailed information.
 
-'''
 
 
 [[Sep262004Version040926released]]
@@ -354,7 +345,6 @@ As with the last release, most effort have gone into the development of the SvxL
 
 Qtel didn't change much. The IP-address in the station list have been replaced with the node ID. This is of more use I think.
 
-'''
 
 
 [[May272004Version040527released]]
@@ -365,7 +355,6 @@ Most work has gone into the development of the SvxLink server. It now can act as
 
 Unfortunately I have no real repeater hardware to try my software on so the repeater logic has not been tested in a real situation. It would be really interesting if someone would want to try it on real hardware.
 
-'''
 
 
 [[Apr172004Goodandbadnews]]
@@ -376,7 +365,6 @@ The bad news is that I found a serious bug in the link:EchoLink[EchoLink] commun
 
 I also discovered that the DTMF detector is a little sensitive to speech. It detects random digits when someone is speaking on the channel.
 
-'''
 
 
 [[Apr072004Webpagestouchupandmoredocumentation]]
@@ -397,7 +385,6 @@ So, here goes. The first try at link:EchoLink[EchoLink] "sysop mode" grew into a
 
 There is a lack of documentation at the moment but I'll try to get some up as soon as I can. Only binary packages for Fedora Core 1 exist at the moment. Source code is of course available as well. Go to the download section to get your hands on the new goodies.
 
-'''
 
 
 [[Mar162004Stillalive]]
@@ -414,21 +401,18 @@ The web pages should be operational now. It should be possible to check out from
 == 03 Jul 2003: Project has been registered at SourceForge ==
 The project has now been registered at link:https://sourceforge.net/projects/svxlink/[SourceForge]. I will start moving everything over there as soon as I have figured out how everything works.
 
-'''
 
 
 [[Jun302003SiteissearchableviaGoogle]]
 == 30 Jun 2003: Site is searchable via Google ==
 I saw that this site has now appeared in the Google search engine. I guess people will start finding this page then. I have not made any announcements yet because of a problem I encountered. The problem is with audio boards/OSS drivers that does not support playing sounds in mono. I have made a fix so that it should work in stereo mode as well. However, when I tested this the mic gain was _very_ high. I could not make it work properly. I have probably made something really stupid but I can't figure out what. Please tell me if you know.
 
-'''
 
 
 [[May042003Websiteisup]]
 == 04 May 2003: Website is up ==
 Put up the website to prepare for the first release of Qtel.
 
-'''
 
 
 [[Mar082003Firstrowshacked]]
