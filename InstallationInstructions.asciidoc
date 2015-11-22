@@ -30,12 +30,26 @@ continue below reading the <<Postinstallstuff,post install stuff chapter>>.
 == Installation from source ==
 If you are not running one of the distributions that there are prebuilt
 binaries for, you will have to build the whole thing from source. SvxLink have
-a few dependencies that you have to satisfy before trying to compile.  That is
-link:http://ftp.gnome.org/pub/GNOME/sources/libsigc{plus}{plus}/[libsigc{plus}{plus} 2], link:http://libgsm.sourcearchive.com/[gsm],
-link:http://rpm5.org/files/popt/[popt], link:http://www.gnupg.org/[libgcrypt],
-link:http://www.alsa-project.org/main/index.php/Download[libasound],
-link:http://www.opus-codec.org/[opus] and
-link:http://www.speex.org/[speex]. You can probably find prebuilt binaries for
+a few dependencies that you have to satisfy before trying to compile. The following are required:
+
+* http://ftp.gnome.org/pub/GNOME/sources/libsigc{plus}{plus}/[libsigc{plus}{plus} 2]
+* http://libgsm.sourcearchive.com/[gsm]
+* http://rpm5.org/files/popt/[popt]
+* http://www.gnupg.org/[libgcrypt]
+
+The following are recommended:
+
+* http://www.alsa-project.org/main/index.php/Download[libasound] -- For ALSA support
+* http://www.speex.org/[speex] -- Improved audio quality for EchoLink and remote transceivers
+
+The following are optional:
+
+* http://www.opus-codec.org/[opus] -- Improved audio quality for remote transceivers
+* http://sdr.osmocom.org/trac/wiki/rtl-sdr[rtl-sdr] -- For native RTL2832U DVB-T USB dongle SDR support
+* http://www.stack.nl/~dimitri/doxygen[Doxygen] -- To generate developer documentation
+* http://www.gnu.org/software/groff[Groff] -- To generate manual pages
+
+You can probably find prebuilt binaries for
 these libs for your distribution. Otherwise you will just have to compile them
 as well.
 
@@ -158,6 +172,14 @@ be played back. Adjust the speaker level to a comfortable level using the Pcm
 and Vol sliders. Press the PTT and say something and listen how it comes back.
 Adjust the Capture slider until the level of what comes back is about at the
 same level as the announcement message.
+
+There is an experimental utility to do audio level calibration for FM based
+systems called devcal.
+The http://www.svxlink.org/doc/man/man1/devcal.1.html[devcal (1) manual page]
+describe how to use that utility. The reason to use that utility is that you
+get repoducible calibrations since the FM deviation for both transmit and
+receive are actually measured. To use the old way of audio level calibration,
+read on.
 
 To adjust the levels for the SvxLink server, first set the PEAK_METER
 configuration variable to 1 in the receiver configuration section. Start the
