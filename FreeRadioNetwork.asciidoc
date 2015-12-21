@@ -1,0 +1,6 @@
+:star: &#42;
+:hash: &#35;
+
+[[FreeRadioNetwork]]
+== link:FreeRadioNetwork[Free Radio Network] ==
+The link:FreeRadioNetwork[Free Radio Network] links a wide range of license-free gateways (such as PMR or FRS) and other users together over the Internet. You can easily join a server by downloading the link:http://www.freeradionetwork.eu/frn_client_user_manual.htm[FRN Client]. The original software is only available for Windows and is closed source. More information can be found on http://www.freeradionetwork.eu/.
