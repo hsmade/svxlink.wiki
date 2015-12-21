@@ -72,6 +72,9 @@ These are the most important features of the SvxLink server application.
       - Possible to limit both incoming and outgoing connections to specified
         stations using regular expressions
       - link:EchoLink[EchoLink] Proxy support
+    * A Free Radio Network module
+      - Count connected clients
+      - Listen-only mode
     * A voice mail module
       - Record voice mail for local users
     * A DTMF repeater module that retransmits received DTMF digits.
