@@ -38,6 +38,7 @@ The system is built up of a core system that handles the transceiver interface. 
  * link:ModuleHelp[ModuleHelp] -- A simple help system
  * link:ModuleParrot[ModuleParrot] -- Echo back what the user is saying
  * link:ModuleEchoLink[ModuleEchoLink] -- Establish link:EchoLink[EchoLink] connections
+ * link:ModuleFrn[ModuleFrn] -- Connect to link:FreeRadioNetwork[Free Radio Network] servers
  * link:ModuleTclVoiceMail[ModuleTclVoiceMail] -- Send and receive voice mails from local node users
  * link:ModuleDtmfRepeater[ModuleDtmfRepeater] -- Retransmit received DTMF digits without interpretation
  * link:ModulePropagationMonitor[ModulePropagationMonitor] -- Announce received propagation alerts from vhfdx.info and/or gooddx.net
