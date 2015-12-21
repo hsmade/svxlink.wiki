@@ -1,0 +1,16 @@
+:star: &#42;
+:hash: &#35;
+
+[[ModuleFrn]]
+== link:ModuleFrn[ModuleFrn] ==
+link:ModuleFrn[ModuleFrn] is used to connect to link:FreeRadioNetwork[Free Radio Network] servers. It participates as any other client in the network. Just activate the module to connect to the server. To exit the module, send a number sign.
+
+
+[[Subcommands]]
+=== Subcommands ===
+There are a couple of subcommands that can be used when link:ModuleFrn[ModuleFrn] has been activated.
+
+    * 0 - Play the help message
+    * 1 - Count all connected clients
+    * 20 - Deactivate listen-only mode
+    * 21 - Activate listen-only mode
