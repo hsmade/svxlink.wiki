@@ -1,7 +1,7 @@
 link:Home[] +
 link:FeatureList[Feature List] +
 link:ProjectNews[Project News] +
-link:ScreenShots[Schreenshots] +
+link:ScreenShots[Screenshots] +
 link:InstallationInstructions[Installation Instructions] +
 link:QtelUserDocs[Qtel User Docs] +
 link:SvxLinkServerUserDocs[SvxLink Server User Docs] +
